@@ -1,167 +1,167 @@
 {
- "generated_ct": "2026-11-29T21:00-06:00",
- "data_run_ct": "2026-11-29T21:00-06:00",
- "date": "2026-11-29",
- "matchup_period": 6,
+ "generated_ct": "2026-11-30T05:32-06:00",
+ "data_run_ct": "2026-11-30T05:32-06:00",
+ "date": "2026-11-30",
+ "matchup_period": 7,
  "period": {
-  "start": "2026-11-23",
-  "end": "2026-11-29",
-  "source": "espn",
-  "days_left": 1,
+  "start": "2026-11-30",
+  "end": "2026-12-06",
+  "source": "espn/inferred:allstar",
+  "days_left": 7,
   "playoffs": false
  },
- "in_progress": true,
+ "in_progress": false,
  "me": {
   "team_id": "4",
   "name": "My team"
  },
  "opponent": {
-  "team_id": "7",
-  "name": "Team 7",
+  "team_id": "3",
+  "name": "Team 3",
   "owners": ""
  },
- "expected_cats": 8.61,
+ "expected_cats": 8.44,
  "player_games_left": {
-  "mine": 8.0,
-  "theirs": 10.0
+  "mine": 56.1,
+  "theirs": 47.3
  },
  "categories": [
   {
    "cat": "FT%",
-   "mine": 0.829,
-   "theirs": 0.817,
-   "now_mine": 0.831,
-   "now_theirs": 0.821,
-   "p": 0.709,
+   "mine": 0.804,
+   "theirs": 0.755,
+   "now_mine": null,
+   "now_theirs": null,
+   "p": 0.817,
    "label": "favored",
-   "weight": 15.32379,
-   "att_mine": 180.7
+   "weight": 4.91929,
+   "att_mine": 199.2
   },
   {
    "cat": "3PT%",
-   "mine": 0.357,
-   "theirs": 0.365,
-   "now_mine": 0.354,
-   "now_theirs": 0.359,
-   "p": 0.383,
-   "label": "underdog",
-   "weight": 15.29316,
-   "att_mine": 255.3
+   "mine": 0.377,
+   "theirs": 0.364,
+   "now_mine": null,
+   "now_theirs": null,
+   "p": 0.593,
+   "label": "toss-up",
+   "weight": 6.74586,
+   "att_mine": 301.4
   },
   {
    "cat": "DD",
-   "mine": 8.1,
-   "theirs": 8.8,
-   "now_mine": 7.0,
-   "now_theirs": 7.0,
-   "p": 0.298,
-   "label": "underdog",
-   "weight": 0.27578,
+   "mine": 8.3,
+   "theirs": 8.7,
+   "now_mine": 0.0,
+   "now_theirs": 0.0,
+   "p": 0.449,
+   "label": "toss-up",
+   "weight": 0.12492,
    "att_mine": null
   },
   {
    "cat": "REB",
-   "mine": 237.6,
-   "theirs": 305.4,
-   "now_mine": 201.0,
-   "now_theirs": 249.0,
-   "p": 0.0,
-   "label": "likely loss",
-   "weight": 0.0,
+   "mine": 278.2,
+   "theirs": 297.3,
+   "now_mine": 0.0,
+   "now_theirs": 0.0,
+   "p": 0.251,
+   "label": "underdog",
+   "weight": 0.01121,
    "att_mine": null
   },
   {
    "cat": "FGM",
-   "mine": 319.8,
-   "theirs": 289.1,
-   "now_mine": 266.0,
-   "now_theirs": 233.0,
-   "p": 0.994,
+   "mine": 334.7,
+   "theirs": 252.6,
+   "now_mine": 0.0,
+   "now_theirs": 0.0,
+   "p": 0.999,
    "label": "safe",
-   "weight": 0.00141,
+   "weight": 0.00016,
    "att_mine": null
   },
   {
    "cat": "FTM",
-   "mine": 149.8,
-   "theirs": 145.0,
-   "now_mine": 123.0,
-   "now_theirs": 119.0,
-   "p": 0.689,
+   "mine": 160.1,
+   "theirs": 137.2,
+   "now_mine": 0.0,
+   "now_theirs": 0.0,
+   "p": 0.837,
    "label": "favored",
-   "weight": 0.03596,
+   "weight": 0.01056,
    "att_mine": null
   },
   {
    "cat": "PTS",
-   "mine": 880.3,
-   "theirs": 805.8,
-   "now_mine": 728.0,
-   "now_theirs": 651.0,
-   "p": 0.985,
+   "mine": 941.7,
+   "theirs": 711.7,
+   "now_mine": 0.0,
+   "now_theirs": 0.0,
+   "p": 0.999,
    "label": "safe",
-   "weight": 0.0011,
+   "weight": 6e-05,
    "att_mine": null
   },
   {
    "cat": "BLK",
-   "mine": 32.3,
-   "theirs": 25.5,
-   "now_mine": 26.0,
-   "now_theirs": 20.0,
-   "p": 0.948,
+   "mine": 36.7,
+   "theirs": 26.7,
+   "now_mine": 0.0,
+   "now_theirs": 0.0,
+   "p": 0.877,
    "label": "safe",
-   "weight": 0.02569,
+   "weight": 0.0237,
    "att_mine": null
   },
   {
    "cat": "3PM",
-   "mine": 91.3,
-   "theirs": 82.4,
-   "now_mine": 73.0,
-   "now_theirs": 66.0,
-   "p": 0.908,
+   "mine": 113.7,
+   "theirs": 69.8,
+   "now_mine": 0.0,
+   "now_theirs": 0.0,
+   "p": 0.998,
    "label": "safe",
-   "weight": 0.02483,
+   "weight": 0.00034,
    "att_mine": null
   },
   {
    "cat": "STL",
-   "mine": 56.7,
-   "theirs": 41.2,
-   "now_mine": 49.0,
-   "now_theirs": 30.0,
-   "p": 1.0,
-   "label": "safe",
-   "weight": 0.00015,
+   "mine": 49.9,
+   "theirs": 43.2,
+   "now_mine": 0.0,
+   "now_theirs": 0.0,
+   "p": 0.777,
+   "label": "favored",
+   "weight": 0.03391,
    "att_mine": null
   },
   {
    "cat": "AST",
-   "mine": 191.4,
-   "theirs": 175.7,
-   "now_mine": 161.0,
-   "now_theirs": 137.0,
-   "p": 0.943,
-   "label": "safe",
-   "weight": 0.01154,
+   "mine": 188.8,
+   "theirs": 191.1,
+   "now_mine": 0.0,
+   "now_theirs": 0.0,
+   "p": 0.461,
+   "label": "toss-up",
+   "weight": 0.01708,
    "att_mine": null
   },
   {
    "cat": "FG%",
-   "mine": 0.484,
-   "theirs": 0.474,
-   "now_mine": 0.486,
-   "now_theirs": 0.468,
-   "p": 0.75,
-   "label": "favored",
-   "weight": 20.78965,
-   "att_mine": 660.2
+   "mine": 0.476,
+   "theirs": 0.487,
+   "now_mine": null,
+   "now_theirs": null,
+   "p": 0.387,
+   "label": "underdog",
+   "weight": 10.24647,
+   "att_mine": 702.5
   }
  ],
  "lineup": {
-  "scoring_period": 41,
-  "date": "2026-11-29",
+  "scoring_period": 42,
+  "date": "2026-11-30",
   "starters": [
    {
     "id": "5104157",
@@ -170,105 +170,78 @@
     "pos": "C",
     "inj": "",
     "rank": 1,
-    "slot": "UT",
-    "opp": "BOS",
-    "tip": "15:00",
-    "home_away": "home",
-    "matchup_value": 0.6031,
+    "slot": "C",
+    "opp": "MIL",
+    "tip": "19:00",
+    "home_away": "away",
+    "matchup_value": 0.4793,
     "line": {
-     "PTS": 29.63,
-     "REB": 12.47,
+     "PTS": 29.65,
+     "REB": 12.48,
      "AST": 3.05,
      "STL": 1.52,
-     "BLK": 3.31,
+     "BLK": 3.32,
      "3PM": 2.23,
      "DD": 0.78
     },
     "helps": [
+     "REB",
      "DD",
-     "FTM",
      "BLK"
     ]
    },
    {
-    "id": "3934672",
-    "name": "Jalen Brunson",
-    "team": "NYK",
-    "pos": "PG",
+    "id": "6583",
+    "name": "Anthony Davis",
+    "team": "WAS",
+    "pos": "PF/C",
     "inj": "",
-    "rank": 32,
-    "slot": "UT",
-    "opp": "ATL",
-    "tip": "17:00",
-    "home_away": "home",
-    "matchup_value": 0.3378,
-    "line": {
-     "PTS": 24.08,
-     "REB": 3.05,
-     "AST": 5.82,
-     "STL": 0.85,
-     "BLK": 0.28,
-     "3PM": 2.72,
-     "DD": 0.05
-    },
-    "helps": [
-     "FTM",
-     "3PM",
-     "AST"
-    ]
-   },
-   {
-    "id": "3908809",
-    "name": "Donovan Mitchell",
-    "team": "CLE",
-    "pos": "PG/SG",
-    "inj": "",
-    "rank": 19,
-    "slot": "UT",
-    "opp": "MIA",
-    "tip": "14:30",
-    "home_away": "home",
-    "matchup_value": 0.3284,
-    "line": {
-     "PTS": 25.3,
-     "REB": 4.09,
-     "AST": 4.96,
-     "STL": 1.71,
-     "BLK": 0.46,
-     "3PM": 2.23,
-     "DD": 0.06
-    },
-    "helps": [
-     "FTM",
-     "AST",
-     "3PM"
-    ]
-   },
-   {
-    "id": "4396907",
-    "name": "Darius Garland",
-    "team": "LAC",
-    "pos": "PG",
-    "inj": "",
-    "rank": 62,
-    "slot": "PG",
-    "opp": "GSW",
-    "tip": "19:30",
+    "rank": 9,
+    "slot": "PF",
+    "opp": "CHA",
+    "tip": "18:00",
     "home_away": "away",
-    "matchup_value": 0.3146,
+    "matchup_value": 0.3454,
     "line": {
-     "PTS": 18.63,
-     "REB": 2.19,
-     "AST": 6.2,
-     "STL": 0.76,
-     "BLK": 0.28,
-     "3PM": 2.52,
-     "DD": 0.08
+     "PTS": 23.63,
+     "REB": 9.62,
+     "AST": 2.1,
+     "STL": 1.14,
+     "BLK": 1.2,
+     "3PM": 0.78,
+     "DD": 0.52
     },
     "helps": [
-     "FTM",
+     "REB",
+     "DD",
+     "FTM"
+    ]
+   },
+   {
+    "id": "4277905",
+    "name": "Trae Young",
+    "team": "WAS",
+    "pos": "PG",
+    "inj": "",
+    "rank": 42,
+    "slot": "G",
+    "opp": "CHA",
+    "tip": "18:00",
+    "home_away": "away",
+    "matchup_value": 0.3187,
+    "line": {
+     "PTS": 15.53,
+     "REB": 2.29,
+     "AST": 8.78,
+     "STL": 1.33,
+     "BLK": 0.09,
+     "3PM": 2.23,
+     "DD": 0.4
+    },
+    "helps": [
      "AST",
-     "3PM"
+     "FTM",
+     "DD"
     ]
    },
    {
@@ -277,25 +250,97 @@
     "team": "NOP",
     "pos": "PG/SG",
     "inj": "",
-    "rank": 100,
-    "slot": "G",
-    "opp": "POR",
-    "tip": "17:00",
+    "rank": 96,
+    "slot": "PG",
+    "opp": "SAC",
+    "tip": "21:00",
     "home_away": "away",
-    "matchup_value": 0.294,
+    "matchup_value": 0.1543,
     "line": {
-     "PTS": 13.92,
+     "PTS": 14.12,
      "REB": 1.71,
-     "AST": 2.86,
+     "AST": 2.77,
      "STL": 0.76,
      "BLK": 0.18,
-     "3PM": 2.14,
+     "3PM": 2.23,
      "DD": 0.0
     },
     "helps": [
+     "AST",
      "FTM",
-     "3PM",
-     "AST"
+     "STL"
+    ]
+   }
+  ],
+  "bench": [],
+  "no_game": [
+   {
+    "id": "3908809",
+    "name": "Donovan Mitchell",
+    "team": "CLE",
+    "pos": "PG/SG",
+    "inj": "",
+    "rank": 19,
+    "why": "no game",
+    "line": {
+     "PTS": 25.32,
+     "REB": 4.1,
+     "AST": 4.96,
+     "STL": 1.71,
+     "BLK": 0.46,
+     "3PM": 2.23,
+     "DD": 0.06
+    },
+    "helps": [
+     "AST",
+     "STL",
+     "FTM"
+    ]
+   },
+   {
+    "id": "3934672",
+    "name": "Jalen Brunson",
+    "team": "NYK",
+    "pos": "PG",
+    "inj": "",
+    "rank": 34,
+    "why": "no game",
+    "line": {
+     "PTS": 24.1,
+     "REB": 3.05,
+     "AST": 5.82,
+     "STL": 0.86,
+     "BLK": 0.28,
+     "3PM": 2.72,
+     "DD": 0.05
+    },
+    "helps": [
+     "AST",
+     "FTM",
+     "REB"
+    ]
+   },
+   {
+    "id": "4396907",
+    "name": "Darius Garland",
+    "team": "LAC",
+    "pos": "PG",
+    "inj": "",
+    "rank": 61,
+    "why": "no game",
+    "line": {
+     "PTS": 18.83,
+     "REB": 2.19,
+     "AST": 6.3,
+     "STL": 0.76,
+     "BLK": 0.28,
+     "3PM": 2.52,
+     "DD": 0.08
+    },
+    "helps": [
+     "AST",
+     "FTM",
+     "STL"
     ]
    },
    {
@@ -304,105 +349,21 @@
     "team": "MEM",
     "pos": "PG/SG",
     "inj": "",
-    "rank": 54,
-    "slot": "SG",
-    "opp": "LAL",
-    "tip": "15:00",
-    "home_away": "home",
-    "matchup_value": 0.2802,
+    "rank": 51,
+    "why": "no game",
     "line": {
-     "PTS": 20.32,
+     "PTS": 20.33,
      "REB": 3.24,
      "AST": 4.96,
-     "STL": 1.23,
+     "STL": 1.24,
      "BLK": 0.18,
      "3PM": 2.72,
      "DD": 0.03
     },
     "helps": [
-     "FTM",
-     "3PM",
-     "AST"
-    ]
-   },
-   {
-    "id": "4702382",
-    "name": "Tristan da Silva",
-    "team": "ORL",
-    "pos": "SF/PF",
-    "inj": "",
-    "rank": 127,
-    "slot": "SF",
-    "opp": "DET",
-    "tip": "17:00",
-    "home_away": "away",
-    "matchup_value": 0.1725,
-    "line": {
-     "PTS": 12.42,
-     "REB": 3.33,
-     "AST": 1.43,
-     "STL": 0.47,
-     "BLK": 0.18,
-     "3PM": 3.01,
-     "DD": 0.03
-    },
-    "helps": [
-     "3PM",
-     "3PT%",
-     "FTM"
-    ]
-   },
-   {
-    "id": "4277919",
-    "name": "Mo Bamba",
-    "team": "UTA",
-    "pos": "C",
-    "inj": "",
-    "rank": 161,
-    "slot": "C",
-    "opp": "PHO",
-    "tip": "16:00",
-    "home_away": "home",
-    "matchup_value": 0.134,
-    "line": {
-     "PTS": 8.0,
-     "REB": 6.57,
-     "AST": 1.14,
-     "STL": 0.38,
-     "BLK": 1.38,
-     "3PM": 0.68,
-     "DD": 0.09
-    },
-    "helps": [
-     "BLK",
-     "FG%",
-     "DD"
-    ]
-   }
-  ],
-  "bench": [],
-  "no_game": [
-   {
-    "id": "4277905",
-    "name": "Trae Young",
-    "team": "WAS",
-    "pos": "PG",
-    "inj": "",
-    "rank": 42,
-    "why": "no game",
-    "line": {
-     "PTS": 15.52,
-     "REB": 2.28,
-     "AST": 8.77,
-     "STL": 1.33,
-     "BLK": 0.09,
-     "3PM": 2.23,
-     "DD": 0.4
-    },
-    "helps": [
-     "FTM",
-     "DD",
-     "AST"
+     "AST",
+     "STL",
+     "REB"
     ]
    },
    {
@@ -411,20 +372,20 @@
     "team": "NOP",
     "pos": "PF/C",
     "inj": "OUT",
-    "rank": 49,
+    "rank": 46,
     "why": "out",
     "line": {
-     "PTS": 21.07,
+     "PTS": 20.99,
      "REB": 5.43,
-     "AST": 2.86,
-     "STL": 1.33,
-     "BLK": 0.55,
-     "3PM": 0.29,
+     "AST": 2.96,
+     "STL": 1.43,
+     "BLK": 0.46,
+     "3PM": 0.19,
      "DD": 0.04
     },
     "helps": [
+     "REB",
      "FTM",
-     "FG%",
      "AST"
     ]
    },
@@ -437,41 +398,64 @@
     "rank": 64,
     "why": "out",
     "line": {
-     "PTS": 18.16,
+     "PTS": 18.17,
      "REB": 4.0,
      "AST": 2.48,
-     "STL": 0.85,
+     "STL": 0.86,
      "BLK": 0.46,
      "3PM": 2.43,
      "DD": 0.0
     },
     "helps": [
-     "FTM",
-     "3PM",
+     "REB",
+     "AST",
+     "FTM"
+    ]
+   },
+   {
+    "id": "4277919",
+    "name": "Mo Bamba",
+    "team": "UTA",
+    "pos": "C",
+    "inj": "",
+    "rank": 166,
+    "why": "no game",
+    "line": {
+     "PTS": 8.0,
+     "REB": 6.57,
+     "AST": 1.14,
+     "STL": 0.38,
+     "BLK": 1.38,
+     "3PM": 0.68,
+     "DD": 0.09
+    },
+    "helps": [
+     "REB",
+     "BLK",
      "AST"
     ]
    },
    {
-    "id": "6583",
-    "name": "Anthony Davis",
-    "team": "WAS",
-    "pos": "PF/C",
+    "id": "4702382",
+    "name": "Tristan da Silva",
+    "team": "ORL",
+    "pos": "SF/PF",
     "inj": "",
-    "rank": 8,
+    "rank": 129,
     "why": "no game",
     "line": {
-     "PTS": 23.61,
-     "REB": 9.61,
-     "AST": 2.1,
-     "STL": 1.14,
-     "BLK": 1.2,
-     "3PM": 0.78,
-     "DD": 0.52
+     "PTS": 12.43,
+     "REB": 3.33,
+     "AST": 1.43,
+     "STL": 0.48,
+     "BLK": 0.18,
+     "3PM": 3.01,
+     "DD": 0.03
     },
     "helps": [
-     "FTM",
-     "DD",
-     "BLK"
+     "REB",
+     "AST",
+     "STL"
     ]
    },
    {
@@ -480,21 +464,21 @@
     "team": "CHI",
     "pos": "SG/SF",
     "inj": "",
-    "rank": 120,
+    "rank": 128,
     "why": "no game",
     "line": {
-     "PTS": 11.48,
+     "PTS": 11.39,
      "REB": 3.24,
-     "AST": 2.29,
+     "AST": 2.38,
      "STL": 0.76,
      "BLK": 0.18,
-     "3PM": 2.82,
+     "3PM": 2.81,
      "DD": 0.0
     },
     "helps": [
-     "3PM",
-     "3PT%",
-     "AST"
+     "AST",
+     "REB",
+     "STL"
     ]
    },
    {
@@ -503,7 +487,7 @@
     "team": "PHL",
     "pos": "PG/SG",
     "inj": "",
-    "rank": 216,
+    "rank": 221,
     "why": "no game",
     "line": {
      "PTS": 11.01,
@@ -515,9 +499,9 @@
      "DD": 0.0
     },
     "helps": [
-     "3PM",
-     "FTM",
-     "AST"
+     "AST",
+     "REB",
+     "STL"
     ]
    }
   ],
@@ -530,17 +514,17 @@
     "inj": "OUT",
     "rank": 12,
     "line": {
-     "PTS": 23.05,
+     "PTS": 23.06,
      "REB": 6.0,
      "AST": 3.15,
-     "STL": 1.8,
+     "STL": 1.81,
      "BLK": 0.55,
      "3PM": 2.23,
      "DD": 0.08
     },
     "helps": [
-     "FTM",
-     "3PM",
+     "REB",
+     "STL",
      "AST"
     ]
    },
@@ -550,24 +534,24 @@
     "team": "NOP",
     "pos": "PG/SG",
     "inj": "OUT",
-    "rank": 75,
+    "rank": 74,
     "line": {
-     "PTS": 15.8,
+     "PTS": 15.81,
      "REB": 4.76,
-     "AST": 5.24,
-     "STL": 1.42,
+     "AST": 5.25,
+     "STL": 1.43,
      "BLK": 0.37,
      "3PM": 1.46,
      "DD": 0.09
     },
     "helps": [
-     "FTM",
      "AST",
-     "3PM"
+     "REB",
+     "STL"
     ]
    }
   ],
-  "open_slots": 2
+  "open_slots": 6
  },
  "roster_room": {
   "empty": 0,
@@ -579,69 +563,69 @@
  "fills": [
   {
    "add": {
-    "id": "4397014",
-    "name": "Quentin Grimes",
-    "team": "LAL",
-    "pos": "SG/SF",
+    "id": "4397424",
+    "name": "Neemias Queta",
+    "team": "BOS",
+    "pos": "C",
     "inj": "",
-    "rank": 101,
-    "matchup_value": 0.233,
+    "rank": 131,
+    "matchup_value": 0.204,
     "line": {
-     "PTS": 13.64,
-     "REB": 3.43,
-     "AST": 2.96,
-     "STL": 0.66,
-     "BLK": 0.28,
-     "3PM": 2.33,
-     "DD": 0.0
+     "PTS": 10.54,
+     "REB": 7.91,
+     "AST": 1.81,
+     "STL": 0.48,
+     "BLK": 1.01,
+     "3PM": 0.19,
+     "DD": 0.19
     },
     "helps": [
-     "FTM",
-     "3PM",
-     "AST"
+     "REB",
+     "AST",
+     "BLK"
     ]
    },
-   "gain": 0.181,
-   "games_left": 1,
+   "gain": 0.463,
+   "games_left": 3,
    "plays_today": true,
    "helps": [
-    "FTM",
-    "3PM",
-    "AST"
+    "REB",
+    "AST",
+    "BLK"
    ],
    "after_ir_move": "Zion Williamson"
   },
   {
    "add": {
-    "id": "4601025",
-    "name": "Pelle Larsson",
-    "team": "MIA",
-    "pos": "SG/SF",
+    "id": "5107199",
+    "name": "Daniss Jenkins",
+    "team": "DET",
+    "pos": "PG",
     "inj": "",
-    "rank": 152,
-    "matchup_value": 0.1706,
+    "rank": 126,
+    "matchup_value": 0.1721,
     "line": {
-     "PTS": 10.63,
-     "REB": 3.05,
-     "AST": 3.15,
-     "STL": 0.95,
-     "BLK": 0.18,
-     "3PM": 1.36,
-     "DD": 0.0
+     "PTS": 12.71,
+     "REB": 3.33,
+     "AST": 4.39,
+     "STL": 1.05,
+     "BLK": 0.09,
+     "3PM": 1.84,
+     "DD": 0.08
     },
     "helps": [
-     "FTM",
      "AST",
-     "3PM"
+     "REB",
+     "STL"
     ]
    },
-   "gain": 0.098,
-   "games_left": 1,
+   "gain": 0.428,
+   "games_left": 3,
    "plays_today": true,
    "helps": [
-    "FTM",
     "AST",
-    "3PM"
+    "REB",
+    "STL"
    ],
    "after_ir_move": "Zach LaVine"
   }
@@ -649,202 +633,202 @@
  "fill_alternatives": [
   {
    "add": {
-    "id": "4601025",
-    "name": "Pelle Larsson",
-    "team": "MIA",
-    "pos": "SG/SF",
+    "id": "5107199",
+    "name": "Daniss Jenkins",
+    "team": "DET",
+    "pos": "PG",
     "inj": "",
-    "rank": 152,
-    "matchup_value": 0.1706,
+    "rank": 126,
+    "matchup_value": 0.1721,
     "line": {
-     "PTS": 10.63,
-     "REB": 3.05,
-     "AST": 3.15,
-     "STL": 0.95,
-     "BLK": 0.18,
-     "3PM": 1.36,
-     "DD": 0.0
+     "PTS": 12.71,
+     "REB": 3.33,
+     "AST": 4.39,
+     "STL": 1.05,
+     "BLK": 0.09,
+     "3PM": 1.84,
+     "DD": 0.08
     },
     "helps": [
-     "FTM",
      "AST",
-     "3PM"
+     "REB",
+     "STL"
     ]
    },
-   "gain": 0.139,
-   "games_left": 1,
+   "gain": 0.338,
+   "games_left": 3,
    "plays_today": true,
    "helps": [
-    "FTM",
     "AST",
-    "3PM"
+    "REB",
+    "STL"
    ]
   },
   {
    "add": {
-    "id": "6475",
-    "name": "Klay Thompson",
-    "team": "MIA",
-    "pos": "SG/SF",
-    "inj": "",
-    "rank": 124,
-    "matchup_value": 0.1902,
-    "line": {
-     "PTS": 12.79,
-     "REB": 1.71,
-     "AST": 2.29,
-     "STL": 0.47,
-     "BLK": 0.64,
-     "3PM": 3.4,
-     "DD": 0.0
-    },
-    "helps": [
-     "3PM",
-     "FTM",
-     "AST"
-    ]
-   },
-   "gain": 0.135,
-   "games_left": 1,
-   "plays_today": true,
-   "helps": [
-    "3PM",
-    "FTM",
-    "AST"
-   ]
-  },
-  {
-   "add": {
-    "id": "5112087",
-    "name": "Jaylen Wells",
-    "team": "MEM",
-    "pos": "SG/SF",
-    "inj": "",
-    "rank": 165,
-    "matchup_value": 0.1573,
-    "line": {
-     "PTS": 10.63,
-     "REB": 3.24,
-     "AST": 1.24,
-     "STL": 0.66,
-     "BLK": 0.18,
-     "3PM": 1.94,
-     "DD": 0.0
-    },
-    "helps": [
-     "FTM",
-     "3PM",
-     "3PT%"
-    ]
-   },
-   "gain": 0.132,
-   "games_left": 1,
-   "plays_today": true,
-   "helps": [
-    "FTM",
-    "3PM",
-    "3PT%"
-   ]
-  },
-  {
-   "add": {
-    "id": "4066648",
-    "name": "Rui Hachimura",
-    "team": "LAC",
+    "id": "4278078",
+    "name": "P.J. Washington",
+    "team": "DAL",
     "pos": "SF/PF",
     "inj": "",
-    "rank": 114,
-    "matchup_value": 0.1621,
+    "rank": 159,
+    "matchup_value": 0.1478,
     "line": {
-     "PTS": 13.55,
-     "REB": 5.81,
-     "AST": 1.81,
-     "STL": 0.66,
-     "BLK": 0.28,
-     "3PM": 2.14,
+     "PTS": 12.43,
+     "REB": 5.91,
+     "AST": 1.43,
+     "STL": 0.67,
+     "BLK": 1.01,
+     "3PM": 1.84,
+     "DD": 0.05
+    },
+    "helps": [
+     "REB",
+     "AST",
+     "BLK"
+    ]
+   },
+   "gain": 0.279,
+   "games_left": 3,
+   "plays_today": true,
+   "helps": [
+    "REB",
+    "AST",
+    "BLK"
+   ]
+  },
+  {
+   "add": {
+    "id": "4395630",
+    "name": "Devin Vassell",
+    "team": "SAS",
+    "pos": "SG/SF",
+    "inj": "",
+    "rank": 163,
+    "matchup_value": 0.1473,
+    "line": {
+     "PTS": 11.11,
+     "REB": 3.81,
+     "AST": 2.58,
+     "STL": 1.33,
+     "BLK": 0.46,
+     "3PM": 1.75,
+     "DD": 0.0
+    },
+    "helps": [
+     "STL",
+     "AST",
+     "REB"
+    ]
+   },
+   "gain": 0.258,
+   "games_left": 3,
+   "plays_today": true,
+   "helps": [
+    "STL",
+    "AST",
+    "REB"
+   ]
+  },
+  {
+   "add": {
+    "id": "5105623",
+    "name": "Kel'el Ware",
+    "team": "MIL",
+    "pos": "C",
+    "inj": "",
+    "rank": 121,
+    "matchup_value": 0.1905,
+    "line": {
+     "PTS": 10.35,
+     "REB": 7.52,
+     "AST": 1.05,
+     "STL": 0.57,
+     "BLK": 1.2,
+     "3PM": 0.97,
+     "DD": 0.24
+    },
+    "helps": [
+     "REB",
+     "DD",
+     "BLK"
+    ]
+   },
+   "gain": 0.249,
+   "games_left": 3,
+   "plays_today": true,
+   "helps": [
+    "REB",
+    "DD",
+    "BLK"
+   ]
+  },
+  {
+   "add": {
+    "id": "4395723",
+    "name": "Keldon Johnson",
+    "team": "SAS",
+    "pos": "SF/PF",
+    "inj": "",
+    "rank": 263,
+    "matchup_value": 0.1355,
+    "line": {
+     "PTS": 8.47,
+     "REB": 5.14,
+     "AST": 2.1,
+     "STL": 0.76,
+     "BLK": 0.0,
+     "3PM": 0.58,
      "DD": 0.07
     },
     "helps": [
-     "FTM",
-     "3PM",
-     "3PT%"
+     "REB",
+     "AST",
+     "STL"
     ]
    },
-   "gain": 0.129,
-   "games_left": 1,
+   "gain": 0.249,
+   "games_left": 3,
    "plays_today": true,
    "helps": [
-    "FTM",
-    "3PM",
-    "3PT%"
-   ]
-  },
-  {
-   "add": {
-    "id": "4280151",
-    "name": "Corey Kispert",
-    "team": "ATL",
-    "pos": "SG/SF",
-    "inj": "",
-    "rank": 222,
-    "matchup_value": 0.1433,
-    "line": {
-     "PTS": 9.12,
-     "REB": 2.38,
-     "AST": 1.43,
-     "STL": 0.28,
-     "BLK": 0.18,
-     "3PM": 1.75,
-     "DD": 0.06
-    },
-    "helps": [
-     "3PM",
-     "FTM",
-     "DD"
-    ]
-   },
-   "gain": 0.127,
-   "games_left": 1,
-   "plays_today": true,
-   "helps": [
-    "3PM",
-    "FTM",
-    "DD"
+    "REB",
+    "AST",
+    "STL"
    ]
   }
  ],
  "moves": [
   {
    "add": {
-    "id": "6475",
-    "name": "Klay Thompson",
-    "team": "MIA",
-    "pos": "SG/SF",
+    "id": "4278078",
+    "name": "P.J. Washington",
+    "team": "DAL",
+    "pos": "SF/PF",
     "inj": "",
-    "rank": 124,
-    "matchup_value": 0.1902,
+    "rank": 159,
+    "matchup_value": 0.1478,
     "line": {
-     "PTS": 12.79,
-     "REB": 1.71,
-     "AST": 2.29,
-     "STL": 0.47,
-     "BLK": 0.64,
-     "3PM": 3.4,
-     "DD": 0.0
+     "PTS": 12.43,
+     "REB": 5.91,
+     "AST": 1.43,
+     "STL": 0.67,
+     "BLK": 1.01,
+     "3PM": 1.84,
+     "DD": 0.05
     },
     "helps": [
-     "3PM",
-     "FTM",
-     "AST"
+     "REB",
+     "AST",
+     "BLK"
     ]
    },
-   "gain": 0.135,
-   "games_left": 1,
+   "gain": 0.422,
+   "games_left": 3,
    "plays_today": true,
    "helps": [
-    "3PM",
-    "FTM",
-    "AST"
+    "REB",
+    "AST",
+    "BLK"
    ],
    "drop": {
     "id": "4351851",
@@ -852,8 +836,8 @@
     "team": "PHL",
     "pos": "PG/SG",
     "inj": "",
-    "rank": 216,
-    "matchup_value": 0.122,
+    "rank": 221,
+    "matchup_value": 0.0624,
     "line": {
      "PTS": 11.01,
      "REB": 1.43,
@@ -864,9 +848,9 @@
      "DD": 0.0
     },
     "helps": [
-     "3PM",
-     "FTM",
-     "AST"
+     "AST",
+     "REB",
+     "STL"
     ]
    }
   }
@@ -874,35 +858,35 @@
  "alternatives": [
   {
    "add": {
-    "id": "5112087",
-    "name": "Jaylen Wells",
-    "team": "MEM",
+    "id": "4395630",
+    "name": "Devin Vassell",
+    "team": "SAS",
     "pos": "SG/SF",
     "inj": "",
-    "rank": 165,
-    "matchup_value": 0.1573,
+    "rank": 163,
+    "matchup_value": 0.1473,
     "line": {
-     "PTS": 10.63,
-     "REB": 3.24,
-     "AST": 1.24,
-     "STL": 0.66,
-     "BLK": 0.18,
-     "3PM": 1.94,
+     "PTS": 11.11,
+     "REB": 3.81,
+     "AST": 2.58,
+     "STL": 1.33,
+     "BLK": 0.46,
+     "3PM": 1.75,
      "DD": 0.0
     },
     "helps": [
-     "FTM",
-     "3PM",
-     "3PT%"
+     "STL",
+     "AST",
+     "REB"
     ]
    },
-   "gain": 0.132,
-   "games_left": 1,
+   "gain": 0.4,
+   "games_left": 3,
    "plays_today": true,
    "helps": [
-    "FTM",
-    "3PM",
-    "3PT%"
+    "STL",
+    "AST",
+    "REB"
    ],
    "drop": {
     "id": "4351851",
@@ -910,8 +894,8 @@
     "team": "PHL",
     "pos": "PG/SG",
     "inj": "",
-    "rank": 216,
-    "matchup_value": 0.122,
+    "rank": 221,
+    "matchup_value": 0.0624,
     "line": {
      "PTS": 11.01,
      "REB": 1.43,
@@ -922,43 +906,43 @@
      "DD": 0.0
     },
     "helps": [
-     "3PM",
-     "FTM",
-     "AST"
+     "AST",
+     "REB",
+     "STL"
     ]
    }
   },
   {
    "add": {
-    "id": "4066648",
-    "name": "Rui Hachimura",
-    "team": "LAC",
+    "id": "4395723",
+    "name": "Keldon Johnson",
+    "team": "SAS",
     "pos": "SF/PF",
     "inj": "",
-    "rank": 114,
-    "matchup_value": 0.1621,
+    "rank": 263,
+    "matchup_value": 0.1355,
     "line": {
-     "PTS": 13.55,
-     "REB": 5.81,
-     "AST": 1.81,
-     "STL": 0.66,
-     "BLK": 0.28,
-     "3PM": 2.14,
+     "PTS": 8.47,
+     "REB": 5.14,
+     "AST": 2.1,
+     "STL": 0.76,
+     "BLK": 0.0,
+     "3PM": 0.58,
      "DD": 0.07
     },
     "helps": [
-     "FTM",
-     "3PM",
-     "3PT%"
+     "REB",
+     "AST",
+     "STL"
     ]
    },
-   "gain": 0.129,
-   "games_left": 1,
+   "gain": 0.397,
+   "games_left": 3,
    "plays_today": true,
    "helps": [
-    "FTM",
-    "3PM",
-    "3PT%"
+    "REB",
+    "AST",
+    "STL"
    ],
    "drop": {
     "id": "4351851",
@@ -966,8 +950,8 @@
     "team": "PHL",
     "pos": "PG/SG",
     "inj": "",
-    "rank": 216,
-    "matchup_value": 0.122,
+    "rank": 221,
+    "matchup_value": 0.0624,
     "line": {
      "PTS": 11.01,
      "REB": 1.43,
@@ -978,43 +962,43 @@
      "DD": 0.0
     },
     "helps": [
-     "3PM",
-     "FTM",
-     "AST"
+     "AST",
+     "REB",
+     "STL"
     ]
    }
   },
   {
    "add": {
-    "id": "4280151",
-    "name": "Corey Kispert",
-    "team": "ATL",
-    "pos": "SG/SF",
+    "id": "5105623",
+    "name": "Kel'el Ware",
+    "team": "MIL",
+    "pos": "C",
     "inj": "",
-    "rank": 222,
-    "matchup_value": 0.1433,
+    "rank": 121,
+    "matchup_value": 0.1905,
     "line": {
-     "PTS": 9.12,
-     "REB": 2.38,
-     "AST": 1.43,
-     "STL": 0.28,
-     "BLK": 0.18,
-     "3PM": 1.75,
-     "DD": 0.06
+     "PTS": 10.35,
+     "REB": 7.52,
+     "AST": 1.05,
+     "STL": 0.57,
+     "BLK": 1.2,
+     "3PM": 0.97,
+     "DD": 0.24
     },
     "helps": [
-     "3PM",
-     "FTM",
-     "DD"
+     "REB",
+     "DD",
+     "BLK"
     ]
    },
-   "gain": 0.127,
-   "games_left": 1,
+   "gain": 0.392,
+   "games_left": 3,
    "plays_today": true,
    "helps": [
-    "3PM",
-    "FTM",
-    "DD"
+    "REB",
+    "DD",
+    "BLK"
    ],
    "drop": {
     "id": "4351851",
@@ -1022,8 +1006,8 @@
     "team": "PHL",
     "pos": "PG/SG",
     "inj": "",
-    "rank": 216,
-    "matchup_value": 0.122,
+    "rank": 221,
+    "matchup_value": 0.0624,
     "line": {
      "PTS": 11.01,
      "REB": 1.43,
@@ -1034,43 +1018,43 @@
      "DD": 0.0
     },
     "helps": [
-     "3PM",
-     "FTM",
-     "AST"
+     "AST",
+     "REB",
+     "STL"
     ]
    }
   },
   {
    "add": {
-    "id": "5105839",
-    "name": "Brice Sensabaugh",
-    "team": "UTA",
-    "pos": "SG/SF",
+    "id": "4278594",
+    "name": "Naji Marshall",
+    "team": "DAL",
+    "pos": "SF/PF",
     "inj": "",
-    "rank": 151,
-    "matchup_value": 0.1495,
+    "rank": 185,
+    "matchup_value": 0.141,
     "line": {
-     "PTS": 11.76,
-     "REB": 3.62,
-     "AST": 1.81,
-     "STL": 0.47,
-     "BLK": 0.28,
-     "3PM": 1.94,
-     "DD": 0.06
+     "PTS": 10.35,
+     "REB": 2.57,
+     "AST": 3.05,
+     "STL": 1.52,
+     "BLK": 0.09,
+     "3PM": 1.07,
+     "DD": 0.0
     },
     "helps": [
-     "3PM",
-     "FTM",
-     "AST"
+     "AST",
+     "STL",
+     "REB"
     ]
    },
-   "gain": 0.125,
-   "games_left": 1,
+   "gain": 0.368,
+   "games_left": 3,
    "plays_today": true,
    "helps": [
-    "3PM",
-    "FTM",
-    "AST"
+    "AST",
+    "STL",
+    "REB"
    ],
    "drop": {
     "id": "4351851",
@@ -1078,8 +1062,8 @@
     "team": "PHL",
     "pos": "PG/SG",
     "inj": "",
-    "rank": 216,
-    "matchup_value": 0.122,
+    "rank": 221,
+    "matchup_value": 0.0624,
     "line": {
      "PTS": 11.01,
      "REB": 1.43,
@@ -1090,9 +1074,9 @@
      "DD": 0.0
     },
     "helps": [
-     "3PM",
-     "FTM",
-     "AST"
+     "AST",
+     "REB",
+     "STL"
     ]
    }
   },
@@ -1103,30 +1087,30 @@
     "team": "SAS",
     "pos": "SF/PF",
     "inj": "",
-    "rank": 164,
-    "matchup_value": 0.1469,
+    "rank": 167,
+    "matchup_value": 0.1242,
     "line": {
      "PTS": 10.82,
-     "REB": 4.66,
+     "REB": 4.67,
      "AST": 1.43,
-     "STL": 0.66,
+     "STL": 0.67,
      "BLK": 0.46,
      "3PM": 2.62,
      "DD": 0.07
     },
     "helps": [
-     "3PM",
-     "FTM",
-     "DD"
+     "REB",
+     "AST",
+     "STL"
     ]
    },
-   "gain": 0.115,
-   "games_left": 1,
+   "gain": 0.36,
+   "games_left": 3,
    "plays_today": true,
    "helps": [
-    "3PM",
-    "FTM",
-    "DD"
+    "REB",
+    "AST",
+    "STL"
    ],
    "drop": {
     "id": "4351851",
@@ -1134,8 +1118,8 @@
     "team": "PHL",
     "pos": "PG/SG",
     "inj": "",
-    "rank": 216,
-    "matchup_value": 0.122,
+    "rank": 221,
+    "matchup_value": 0.0624,
     "line": {
      "PTS": 11.01,
      "REB": 1.43,
@@ -1146,9 +1130,9 @@
      "DD": 0.0
     },
     "helps": [
-     "3PM",
-     "FTM",
-     "AST"
+     "AST",
+     "REB",
+     "STL"
     ]
    }
   }
@@ -1160,21 +1144,47 @@
    "team": "NOP",
    "pos": "PF/C",
    "inj": "OUT",
-   "rank": 49,
+   "rank": 46,
    "line": {
-    "PTS": 21.07,
+    "PTS": 20.99,
     "REB": 5.43,
-    "AST": 2.86,
-    "STL": 1.33,
-    "BLK": 0.55,
-    "3PM": 0.29,
+    "AST": 2.96,
+    "STL": 1.43,
+    "BLK": 0.46,
+    "3PM": 0.19,
     "DD": 0.04
    },
    "helps": [
+    "REB",
     "FTM",
-    "FG%",
     "AST"
-   ]
+   ],
+   "return": {
+    "date": "2026-12-01",
+    "drop": {
+     "id": "4702382",
+     "name": "Tristan da Silva",
+     "team": "ORL",
+     "pos": "SF/PF",
+     "inj": "",
+     "rank": 129,
+     "line": {
+      "PTS": 12.43,
+      "REB": 3.33,
+      "AST": 1.43,
+      "STL": 0.48,
+      "BLK": 0.18,
+      "3PM": 3.01,
+      "DD": 0.03
+     },
+     "helps": [
+      "REB",
+      "AST",
+      "STL"
+     ]
+    },
+    "blocked": false
+   }
   },
   {
    "id": "3064440",
@@ -1184,107 +1194,177 @@
    "inj": "OUT",
    "rank": 64,
    "line": {
-    "PTS": 18.16,
+    "PTS": 18.17,
     "REB": 4.0,
     "AST": 2.48,
-    "STL": 0.85,
+    "STL": 0.86,
     "BLK": 0.46,
     "3PM": 2.43,
     "DD": 0.0
    },
    "helps": [
-    "FTM",
-    "3PM",
-    "AST"
-   ]
+    "REB",
+    "AST",
+    "FTM"
+   ],
+   "return": {
+    "date": "2026-12-01",
+    "drop": {
+     "id": "4702382",
+     "name": "Tristan da Silva",
+     "team": "ORL",
+     "pos": "SF/PF",
+     "inj": "",
+     "rank": 129,
+     "line": {
+      "PTS": 12.43,
+      "REB": 3.33,
+      "AST": 1.43,
+      "STL": 0.48,
+      "BLK": 0.18,
+      "3PM": 3.01,
+      "DD": 0.03
+     },
+     "helps": [
+      "REB",
+      "AST",
+      "STL"
+     ]
+    },
+    "blocked": false
+   }
   }
  ],
  "opp_injuries": [
   {
-   "id": "4396993",
-   "name": "Tyrese Haliburton",
-   "team": "IND",
+   "id": "4871145",
+   "name": "Josh Giddey",
+   "team": "CHI",
    "pos": "PG/SG",
-   "inj": "OUT",
-   "rank": 15,
+   "inj": "DAY_TO_DAY",
+   "rank": 108,
    "line": {
-    "PTS": 18.53,
-    "REB": 3.71,
+    "PTS": 11.01,
+    "REB": 7.14,
     "AST": 9.35,
-    "STL": 1.23,
-    "BLK": 0.64,
-    "3PM": 2.72,
-    "DD": 0.46
+    "STL": 0.48,
+    "BLK": 0.46,
+    "3PM": 1.07,
+    "DD": 0.42
    },
    "helps": [
-    "DD",
     "AST",
+    "REB",
+    "DD"
+   ]
+  },
+  {
+   "id": "5095151",
+   "name": "Caleb Wilson",
+   "team": "CHI",
+   "pos": "SF",
+   "inj": "OUT",
+   "rank": 66,
+   "line": {
+    "PTS": 17.32,
+    "REB": 6.76,
+    "AST": 1.81,
+    "STL": 1.33,
+    "BLK": 1.01,
+    "3PM": 1.46,
+    "DD": 0.19
+   },
+   "helps": [
+    "REB",
+    "STL",
     "FTM"
    ]
   },
   {
-   "id": "4594268",
-   "name": "Anthony Edwards",
-   "team": "MIN",
+   "id": "1966",
+   "name": "LeBron James",
+   "team": "PHL",
+   "pos": "SF/PF",
+   "inj": "DAY_TO_DAY",
+   "rank": 28,
+   "line": {
+    "PTS": 18.17,
+    "REB": 6.38,
+    "AST": 6.68,
+    "STL": 0.86,
+    "BLK": 0.55,
+    "3PM": 1.55,
+    "DD": 0.29
+   },
+   "helps": [
+    "AST",
+    "REB",
+    "DD"
+   ]
+  },
+  {
+   "id": "4683021",
+   "name": "Deni Avdija",
+   "team": "POR",
+   "pos": "SF/PF",
+   "inj": "DAY_TO_DAY",
+   "rank": 22,
+   "line": {
+    "PTS": 22.4,
+    "REB": 6.76,
+    "AST": 5.34,
+    "STL": 0.95,
+    "BLK": 0.46,
+    "3PM": 2.13,
+    "DD": 0.2
+   },
+   "helps": [
+    "AST",
+    "REB",
+    "FTM"
+   ]
+  },
+  {
+   "id": "6430",
+   "name": "Jimmy Butler III",
+   "team": "GSW",
    "pos": "SG/SF",
    "inj": "OUT",
-   "rank": 6,
+   "rank": 36,
    "line": {
-    "PTS": 29.07,
-    "REB": 4.85,
-    "AST": 3.72,
+    "PTS": 18.26,
+    "REB": 5.14,
+    "AST": 4.87,
     "STL": 1.33,
-    "BLK": 0.74,
-    "3PM": 3.69,
+    "BLK": 0.28,
+    "3PM": 0.78,
     "DD": 0.08
    },
    "helps": [
+    "AST",
     "FTM",
-    "3PM",
-    "AST"
+    "REB"
    ]
   },
   {
-   "id": "4432158",
-   "name": "Evan Mobley",
-   "team": "CLE",
-   "pos": "PF/C",
-   "inj": "OUT",
-   "rank": 44,
+   "id": "4278049",
+   "name": "Daniel Gafford",
+   "team": "DAL",
+   "pos": "C",
+   "inj": "DAY_TO_DAY",
+   "rank": 140,
    "line": {
-    "PTS": 16.65,
-    "REB": 7.9,
-    "AST": 3.43,
-    "STL": 0.66,
-    "BLK": 1.2,
-    "3PM": 1.46,
-    "DD": 0.35
+    "PTS": 8.47,
+    "REB": 5.71,
+    "AST": 2.0,
+    "STL": 0.76,
+    "BLK": 1.47,
+    "3PM": 0.1,
+    "DD": 0.1
    },
    "helps": [
-    "DD",
-    "FTM",
-    "AST"
-   ]
-  },
-  {
-   "id": "2595516",
-   "name": "Norman Powell",
-   "team": "CHI",
-   "pos": "SG/SF",
-   "inj": "OUT",
-   "rank": 74,
-   "line": {
-    "PTS": 20.7,
-    "REB": 3.05,
-    "AST": 2.77,
-    "STL": 1.14,
-    "BLK": 0.28,
-    "3PM": 2.52,
-    "DD": 0.0
-   },
-   "helps": [
-    "FTM",
-    "3PM",
+    "REB",
+    "BLK",
     "AST"
    ]
   }
@@ -1292,116 +1372,215 @@
  "ir_activations": [],
  "adds_blocked": false,
  "week_plan": {
-  "date": "2026-11-29",
-  "matchup_period": 6,
+  "date": "2026-11-30",
+  "matchup_period": 7,
   "period": {
-   "start": "2026-11-23",
-   "end": "2026-11-29"
+   "start": "2026-11-30",
+   "end": "2026-12-06"
   },
   "banked_past_days_at_projection": false,
-  "opponent_team_id": "7",
-  "expected_cats_now": 8.61,
+  "opponent_team_id": "3",
+  "expected_cats_now": 4.39,
   "categories": [
    {
     "cat": "FT%",
-    "mine": 0.829,
-    "theirs": 0.817,
-    "p": 0.709,
-    "label": "favored"
+    "mine": 0.817,
+    "theirs": 0.755,
+    "p": 0.863,
+    "label": "safe"
    },
    {
     "cat": "3PT%",
-    "mine": 0.357,
-    "theirs": 0.365,
-    "p": 0.383,
-    "label": "underdog"
+    "mine": 0.375,
+    "theirs": 0.364,
+    "p": 0.572,
+    "label": "toss-up"
    },
    {
     "cat": "DD",
-    "mine": 8.1,
-    "theirs": 8.8,
-    "p": 0.298,
+    "mine": 6.1,
+    "theirs": 8.7,
+    "p": 0.18,
     "label": "underdog"
    },
    {
     "cat": "REB",
-    "mine": 237.6,
-    "theirs": 305.4,
+    "mine": 170.9,
+    "theirs": 297.3,
     "p": 0.0,
     "label": "likely loss"
    },
    {
     "cat": "FGM",
-    "mine": 319.8,
-    "theirs": 289.1,
-    "p": 0.994,
-    "label": "safe"
+    "mine": 242.9,
+    "theirs": 252.6,
+    "p": 0.353,
+    "label": "underdog"
    },
    {
     "cat": "FTM",
-    "mine": 149.8,
-    "theirs": 145.0,
-    "p": 0.689,
-    "label": "favored"
+    "mine": 124.6,
+    "theirs": 137.2,
+    "p": 0.289,
+    "label": "underdog"
    },
    {
     "cat": "PTS",
-    "mine": 880.3,
-    "theirs": 805.8,
-    "p": 0.985,
-    "label": "safe"
+    "mine": 687.1,
+    "theirs": 711.7,
+    "p": 0.366,
+    "label": "underdog"
    },
    {
     "cat": "BLK",
-    "mine": 32.3,
-    "theirs": 25.5,
-    "p": 0.948,
-    "label": "safe"
+    "mine": 24.9,
+    "theirs": 26.7,
+    "p": 0.413,
+    "label": "toss-up"
    },
    {
     "cat": "3PM",
-    "mine": 91.3,
-    "theirs": 82.4,
-    "p": 0.908,
-    "label": "safe"
+    "mine": 77.9,
+    "theirs": 69.8,
+    "p": 0.727,
+    "label": "favored"
    },
    {
     "cat": "STL",
-    "mine": 56.7,
-    "theirs": 41.2,
-    "p": 1.0,
-    "label": "safe"
+    "mine": 36.6,
+    "theirs": 43.2,
+    "p": 0.216,
+    "label": "underdog"
    },
    {
     "cat": "AST",
-    "mine": 191.4,
-    "theirs": 175.7,
-    "p": 0.943,
-    "label": "safe"
+    "mine": 139.9,
+    "theirs": 191.1,
+    "p": 0.011,
+    "label": "likely loss"
    },
    {
     "cat": "FG%",
-    "mine": 0.484,
-    "theirs": 0.474,
-    "p": 0.75,
-    "label": "favored"
+    "mine": 0.477,
+    "theirs": 0.487,
+    "p": 0.401,
+    "label": "toss-up"
    }
   ],
   "days": [
    {
-    "sp": 41,
-    "date": "2026-11-29",
-    "nba_games": 10,
-    "first_tip_ct": "14:30",
-    "my_starters": 8,
+    "sp": 42,
+    "date": "2026-11-30",
+    "nba_games": 7,
+    "first_tip_ct": "18:00",
+    "my_starters": 6,
+    "my_open_slots": [
+     "SF",
+     "F",
+     "UT",
+     "UT"
+    ],
+    "my_no_slot": [],
+    "opp_starters": 7,
+    "opp_open_slots": [
+     "F",
+     "UT",
+     "UT"
+    ],
+    "my_expected_games": 5.7,
+    "opp_expected_games": 6.75,
+    "starters": [
+     {
+      "name": "Victor Wembanyama",
+      "slot": "UT"
+     },
+     {
+      "name": "Anthony Davis",
+      "slot": "C"
+     },
+     {
+      "name": "Trae Young",
+      "slot": "G"
+     },
+     {
+      "name": "Zion Williamson",
+      "slot": "PF"
+     },
+     {
+      "name": "Zach LaVine",
+      "slot": "SG"
+     },
+     {
+      "name": "Jordan Poole",
+      "slot": "PG"
+     }
+    ]
+   },
+   {
+    "sp": 43,
+    "date": "2026-12-01",
+    "nba_games": 8,
+    "first_tip_ct": "18:00",
+    "my_starters": 7,
     "my_open_slots": [
      "PF",
+     "F",
+     "UT"
+    ],
+    "my_no_slot": [],
+    "opp_starters": 6,
+    "opp_open_slots": [
+     "G",
+     "UT",
+     "UT",
+     "UT"
+    ],
+    "my_expected_games": 7.0,
+    "opp_expected_games": 5.5,
+    "starters": [
+     {
+      "name": "Donovan Mitchell",
+      "slot": "UT"
+     },
+     {
+      "name": "Jalen Brunson",
+      "slot": "UT"
+     },
+     {
+      "name": "Ty Jerome",
+      "slot": "SG"
+     },
+     {
+      "name": "Darius Garland",
+      "slot": "G"
+     },
+     {
+      "name": "Buddy Hield",
+      "slot": "SF"
+     },
+     {
+      "name": "Mo Bamba",
+      "slot": "C"
+     },
+     {
+      "name": "Anfernee Simons",
+      "slot": "PG"
+     }
+    ]
+   },
+   {
+    "sp": 44,
+    "date": "2026-12-02",
+    "nba_games": 11,
+    "first_tip_ct": "18:00",
+    "my_starters": 9,
+    "my_open_slots": [
      "F"
     ],
     "my_no_slot": [],
     "opp_starters": 10,
     "opp_open_slots": [],
-    "my_expected_games": 8.0,
+    "my_expected_games": 8.7,
     "opp_expected_games": 10.0,
     "starters": [
      {
@@ -1413,19 +1592,205 @@
       "slot": "UT"
      },
      {
+      "name": "Ty Jerome",
+      "slot": "SG"
+     },
+     {
+      "name": "Darius Garland",
+      "slot": "G"
+     },
+     {
+      "name": "Zion Williamson",
+      "slot": "C"
+     },
+     {
+      "name": "Zach LaVine",
+      "slot": "SF"
+     },
+     {
+      "name": "Jordan Poole",
+      "slot": "UT"
+     },
+     {
+      "name": "Tristan da Silva",
+      "slot": "PF"
+     },
+     {
+      "name": "Anfernee Simons",
+      "slot": "PG"
+     }
+    ]
+   },
+   {
+    "sp": 45,
+    "date": "2026-12-03",
+    "nba_games": 3,
+    "first_tip_ct": "18:30",
+    "my_starters": 5,
+    "my_open_slots": [
+     "SF",
+     "F",
+     "UT",
+     "UT",
+     "UT"
+    ],
+    "my_no_slot": [],
+    "opp_starters": 4,
+    "opp_open_slots": [
+     "C",
+     "G",
+     "F",
+     "UT",
+     "UT",
+     "UT"
+    ],
+    "my_expected_games": 5.0,
+    "opp_expected_games": 4.0,
+    "starters": [
+     {
+      "name": "Anthony Davis",
+      "slot": "PF"
+     },
+     {
       "name": "Donovan Mitchell",
+      "slot": "PG"
+     },
+     {
+      "name": "Trae Young",
+      "slot": "G"
+     },
+     {
+      "name": "Buddy Hield",
+      "slot": "SG"
+     },
+     {
+      "name": "Mo Bamba",
+      "slot": "C"
+     }
+    ]
+   },
+   {
+    "sp": 46,
+    "date": "2026-12-04",
+    "nba_games": 2,
+    "first_tip_ct": "18:00",
+    "my_starters": 2,
+    "my_open_slots": [
+     "SG",
+     "SF",
+     "PF",
+     "G",
+     "F",
+     "UT",
+     "UT",
+     "UT"
+    ],
+    "my_no_slot": [],
+    "opp_starters": 3,
+    "opp_open_slots": [
+     "SF",
+     "PF",
+     "G",
+     "F",
+     "UT",
+     "UT",
+     "UT"
+    ],
+    "my_expected_games": 2.0,
+    "opp_expected_games": 3.0,
+    "starters": [
+     {
+      "name": "Victor Wembanyama",
+      "slot": "C"
+     },
+     {
+      "name": "Anfernee Simons",
+      "slot": "PG"
+     }
+    ]
+   },
+   {
+    "sp": 47,
+    "date": "2026-12-05",
+    "nba_games": 2,
+    "first_tip_ct": "18:30",
+    "my_starters": 1,
+    "my_open_slots": [
+     "SG",
+     "SF",
+     "PF",
+     "C",
+     "G",
+     "F",
+     "UT",
+     "UT",
+     "UT"
+    ],
+    "my_no_slot": [],
+    "opp_starters": 1,
+    "opp_open_slots": [
+     "PG",
+     "SG",
+     "PF",
+     "C",
+     "G",
+     "F",
+     "UT",
+     "UT",
+     "UT"
+    ],
+    "my_expected_games": 1.0,
+    "opp_expected_games": 1.0,
+    "starters": [
+     {
+      "name": "Ty Jerome",
+      "slot": "PG"
+     }
+    ]
+   },
+   {
+    "sp": 48,
+    "date": "2026-12-06",
+    "nba_games": 7,
+    "first_tip_ct": "14:30",
+    "my_starters": 8,
+    "my_open_slots": [
+     "F",
+     "UT"
+    ],
+    "my_no_slot": [],
+    "opp_starters": 6,
+    "opp_open_slots": [
+     "F",
+     "UT",
+     "UT",
+     "UT"
+    ],
+    "my_expected_games": 7.85,
+    "opp_expected_games": 6.0,
+    "starters": [
+     {
+      "name": "Anthony Davis",
+      "slot": "PF"
+     },
+     {
+      "name": "Donovan Mitchell",
+      "slot": "PG"
+     },
+     {
+      "name": "Jalen Brunson",
       "slot": "UT"
      },
      {
       "name": "Darius Garland",
-      "slot": "PG"
+      "slot": "UT"
      },
      {
-      "name": "Jordan Poole",
+      "name": "Trae Young",
       "slot": "G"
      },
      {
-      "name": "Ty Jerome",
+      "name": "Zach LaVine",
       "slot": "SG"
      },
      {
@@ -1439,18 +1804,23 @@
     ]
    }
   ],
-  "light_days": [],
+  "light_days": [
+   "2026-11-30",
+   "2026-12-03",
+   "2026-12-04",
+   "2026-12-05"
+  ],
   "stream_plan": {
    "occupant_now": "Jordan Poole",
-   "expected_cats_keep": 8.61,
+   "expected_cats_keep": 4.39,
    "plans": {
     "daily": {
      "swap_cost_assumed": 0.03,
-     "adds": 0,
-     "expected_cats": 8.61,
+     "adds": 6,
+     "expected_cats": 5.77,
      "days": [
       {
-       "date": "2026-11-29",
+       "date": "2026-11-30",
        "occupant": "Jordan Poole",
        "id": "4277956",
        "team": "NOP",
@@ -1458,46 +1828,143 @@
        "swap": false,
        "drop": null,
        "drop_id": null,
-       "day_gain": 0.294,
-       "plays_vs": "POR",
-       "tip_ct": "17:00",
+       "day_gain": 0.298,
+       "plays_vs": "SAC",
+       "tip_ct": "21:00",
        "helps": [
+        "PTS",
         "FTM",
-        "3PM",
-        "AST"
+        "FGM"
        ],
-       "rank": 100,
+       "rank": 96,
        "line": {
-        "PTS": 13.92,
+        "PTS": 14.12,
         "REB": 1.71,
-        "AST": 2.86,
+        "AST": 2.77,
         "STL": 0.76,
         "BLK": 0.18,
-        "3PM": 2.14,
+        "3PM": 2.23,
         "DD": 0.0
        },
-       "games_left": 1,
+       "games_left": 2,
        "alternatives": [
         {
          "id": "4397014",
          "name": "Quentin Grimes",
          "team": "LAL",
          "pos": "SG/SF",
-         "gain": 0.233,
-         "rank": 101,
+         "gain": 0.28,
+         "rank": 102,
          "line": {
-          "PTS": 13.64,
+          "PTS": 13.65,
           "REB": 3.43,
           "AST": 2.96,
-          "STL": 0.66,
+          "STL": 0.67,
           "BLK": 0.28,
           "3PM": 2.33,
           "DD": 0.0
          },
          "helps": [
-          "FTM",
+          "PTS",
+          "FGM",
+          "3PM"
+         ]
+        },
+        {
+         "id": "4278078",
+         "name": "P.J. Washington",
+         "team": "DAL",
+         "pos": "SF/PF",
+         "gain": 0.258,
+         "rank": 159,
+         "line": {
+          "PTS": 12.43,
+          "REB": 5.91,
+          "AST": 1.43,
+          "STL": 0.67,
+          "BLK": 1.01,
+          "3PM": 1.84,
+          "DD": 0.05
+         },
+         "helps": [
+          "PTS",
+          "FGM",
+          "BLK"
+         ]
+        },
+        {
+         "id": "3157465",
+         "name": "Duncan Robinson",
+         "team": "DET",
+         "pos": "SG/SF",
+         "gain": 0.254,
+         "rank": 97,
+         "line": {
+          "PTS": 14.21,
+          "REB": 2.0,
+          "AST": 2.0,
+          "STL": 0.95,
+          "BLK": 0.18,
+          "3PM": 3.3,
+          "DD": 0.0
+         },
+         "helps": [
           "3PM",
-          "AST"
+          "PTS",
+          "FGM"
+         ]
+        }
+       ]
+      },
+      {
+       "date": "2026-12-01",
+       "occupant": "Matas Buzelis",
+       "id": "4711294",
+       "team": "CHI",
+       "pos": "SF/PF",
+       "swap": true,
+       "drop": "Jordan Poole",
+       "drop_id": "4277956",
+       "day_gain": 0.321,
+       "plays_vs": "NYK",
+       "tip_ct": "19:00",
+       "helps": [
+        "PTS",
+        "FGM",
+        "3PM"
+       ],
+       "rank": 92,
+       "line": {
+        "PTS": 16.38,
+        "REB": 4.95,
+        "AST": 1.53,
+        "STL": 0.57,
+        "BLK": 0.74,
+        "3PM": 2.23,
+        "DD": 0.01
+       },
+       "games_left": 2,
+       "alternatives": [
+        {
+         "id": "4397189",
+         "name": "Jalen Smith",
+         "team": "CHI",
+         "pos": "PF/C",
+         "gain": 0.306,
+         "rank": 72,
+         "line": {
+          "PTS": 12.71,
+          "REB": 7.14,
+          "AST": 2.1,
+          "STL": 0.67,
+          "BLK": 0.92,
+          "3PM": 2.13,
+          "DD": 0.19
+         },
+         "helps": [
+          "FGM",
+          "PTS",
+          "3PM"
          ]
         },
         {
@@ -1505,77 +1972,541 @@
          "name": "Brook Lopez",
          "team": "LAC",
          "pos": "C",
-         "gain": 0.193,
-         "rank": 113,
+         "gain": 0.275,
+         "rank": 114,
          "line": {
-          "PTS": 12.89,
-          "REB": 4.66,
-          "AST": 1.81,
-          "STL": 0.47,
+          "PTS": 12.99,
+          "REB": 4.67,
+          "AST": 1.91,
+          "STL": 0.48,
           "BLK": 0.83,
           "3PM": 1.75,
           "DD": 0.03
          },
          "helps": [
-          "FTM",
-          "3PM",
-          "BLK"
+          "FGM",
+          "PTS",
+          "3PM"
          ]
         },
         {
-         "id": "3914044",
-         "name": "Landry Shamet",
-         "team": "NYK",
-         "pos": "SG",
-         "gain": 0.192,
-         "rank": 138,
+         "id": "3133603",
+         "name": "Kelly Oubre Jr.",
+         "team": "IND",
+         "pos": "SG/SF",
+         "gain": 0.271,
+         "rank": 139,
          "line": {
-          "PTS": 11.19,
+          "PTS": 12.8,
+          "REB": 3.71,
+          "AST": 0.86,
+          "STL": 0.86,
+          "BLK": 0.83,
+          "3PM": 1.36,
+          "DD": 0.01
+         },
+         "helps": [
+          "PTS",
+          "FGM",
+          "BLK"
+         ]
+        }
+       ]
+      },
+      {
+       "date": "2026-12-02",
+       "occupant": "Quentin Grimes",
+       "id": "4397014",
+       "team": "LAL",
+       "pos": "SG/SF",
+       "swap": true,
+       "drop": "Matas Buzelis",
+       "drop_id": "4711294",
+       "day_gain": 0.28,
+       "plays_vs": "NOP",
+       "tip_ct": "19:00",
+       "helps": [
+        "PTS",
+        "FGM",
+        "3PM"
+       ],
+       "rank": 102,
+       "line": {
+        "PTS": 13.65,
+        "REB": 3.43,
+        "AST": 2.96,
+        "STL": 0.67,
+        "BLK": 0.28,
+        "3PM": 2.33,
+        "DD": 0.0
+       },
+       "games_left": 3,
+       "alternatives": [
+        {
+         "id": "4277956",
+         "name": "Jordan Poole",
+         "team": "NOP",
+         "pos": "PG/SG",
+         "gain": 0.298,
+         "rank": 96,
+         "line": {
+          "PTS": 14.12,
+          "REB": 1.71,
+          "AST": 2.77,
+          "STL": 0.76,
+          "BLK": 0.18,
+          "3PM": 2.23,
+          "DD": 0.0
+         },
+         "helps": [
+          "PTS",
+          "FTM",
+          "FGM"
+         ]
+        },
+        {
+         "id": "3448",
+         "name": "Brook Lopez",
+         "team": "LAC",
+         "pos": "C",
+         "gain": 0.275,
+         "rank": 114,
+         "line": {
+          "PTS": 12.99,
+          "REB": 4.67,
+          "AST": 1.91,
+          "STL": 0.48,
+          "BLK": 0.83,
+          "3PM": 1.75,
+          "DD": 0.03
+         },
+         "helps": [
+          "FGM",
+          "PTS",
+          "3PM"
+         ]
+        },
+        {
+         "id": "3133603",
+         "name": "Kelly Oubre Jr.",
+         "team": "IND",
+         "pos": "SG/SF",
+         "gain": 0.271,
+         "rank": 139,
+         "line": {
+          "PTS": 12.8,
+          "REB": 3.71,
+          "AST": 0.86,
+          "STL": 0.86,
+          "BLK": 0.83,
+          "3PM": 1.36,
+          "DD": 0.01
+         },
+         "helps": [
+          "PTS",
+          "FGM",
+          "BLK"
+         ]
+        }
+       ]
+      },
+      {
+       "date": "2026-12-03",
+       "occupant": "Matas Buzelis",
+       "id": "4711294",
+       "team": "CHI",
+       "pos": "SF/PF",
+       "swap": true,
+       "drop": "Quentin Grimes",
+       "drop_id": "4397014",
+       "day_gain": 0.321,
+       "plays_vs": "CLE",
+       "tip_ct": "19:00",
+       "helps": [
+        "PTS",
+        "FGM",
+        "3PM"
+       ],
+       "rank": 92,
+       "line": {
+        "PTS": 16.38,
+        "REB": 4.95,
+        "AST": 1.53,
+        "STL": 0.57,
+        "BLK": 0.74,
+        "3PM": 2.23,
+        "DD": 0.01
+       },
+       "games_left": 2,
+       "alternatives": [
+        {
+         "id": "4397189",
+         "name": "Jalen Smith",
+         "team": "CHI",
+         "pos": "PF/C",
+         "gain": 0.306,
+         "rank": 72,
+         "line": {
+          "PTS": 12.71,
+          "REB": 7.14,
+          "AST": 2.1,
+          "STL": 0.67,
+          "BLK": 0.92,
+          "3PM": 2.13,
+          "DD": 0.19
+         },
+         "helps": [
+          "FGM",
+          "PTS",
+          "3PM"
+         ]
+        },
+        {
+         "id": "4576087",
+         "name": "Peyton Watson",
+         "team": "CLE",
+         "pos": "SF/PF",
+         "gain": 0.261,
+         "rank": 151,
+         "line": {
+          "PTS": 10.82,
+          "REB": 4.67,
+          "AST": 2.1,
+          "STL": 0.76,
+          "BLK": 1.66,
+          "3PM": 1.46,
+          "DD": 0.01
+         },
+         "helps": [
+          "BLK",
+          "FGM",
+          "PTS"
+         ]
+        },
+        {
+         "id": "6475",
+         "name": "Klay Thompson",
+         "team": "MIA",
+         "pos": "SG/SF",
+         "gain": 0.26,
+         "rank": 146,
+         "line": {
+          "PTS": 12.14,
           "REB": 1.81,
-          "AST": 1.53,
+          "AST": 2.19,
           "STL": 0.57,
-          "BLK": 0.09,
-          "3PM": 2.43,
+          "BLK": 0.64,
+          "3PM": 3.2,
           "DD": 0.0
          },
          "helps": [
           "3PM",
-          "FTM",
-          "3PT%"
+          "PTS",
+          "FGM"
+         ]
+        }
+       ]
+      },
+      {
+       "date": "2026-12-04",
+       "occupant": "P.J. Washington",
+       "id": "4278078",
+       "team": "DAL",
+       "pos": "SF/PF",
+       "swap": true,
+       "drop": "Matas Buzelis",
+       "drop_id": "4711294",
+       "day_gain": 0.258,
+       "plays_vs": "SAS",
+       "tip_ct": "20:30",
+       "helps": [
+        "PTS",
+        "FGM",
+        "BLK"
+       ],
+       "rank": 159,
+       "line": {
+        "PTS": 12.43,
+        "REB": 5.91,
+        "AST": 1.43,
+        "STL": 0.67,
+        "BLK": 1.01,
+        "3PM": 1.84,
+        "DD": 0.05
+       },
+       "games_left": 3,
+       "alternatives": [
+        {
+         "id": "4397183",
+         "name": "Aaron Wiggins",
+         "team": "ATL",
+         "pos": "SG/SF",
+         "gain": 0.239,
+         "rank": 142,
+         "line": {
+          "PTS": 12.05,
+          "REB": 2.86,
+          "AST": 2.19,
+          "STL": 0.95,
+          "BLK": 0.18,
+          "3PM": 2.43,
+          "DD": 0.0
+         },
+         "helps": [
+          "FGM",
+          "PTS",
+          "3PM"
+         ]
+        },
+        {
+         "id": "6440",
+         "name": "Tobias Harris",
+         "team": "SAS",
+         "pos": "SF/PF",
+         "gain": 0.235,
+         "rank": 106,
+         "line": {
+          "PTS": 13.65,
+          "REB": 5.43,
+          "AST": 2.48,
+          "STL": 0.95,
+          "BLK": 0.55,
+          "3PM": 1.26,
+          "DD": 0.05
+         },
+         "helps": [
+          "FGM",
+          "PTS",
+          "STL"
+         ]
+        },
+        {
+         "id": "4592479",
+         "name": "Julian Champagnie",
+         "team": "SAS",
+         "pos": "SF/PF",
+         "gain": 0.234,
+         "rank": 167,
+         "line": {
+          "PTS": 10.82,
+          "REB": 4.67,
+          "AST": 1.43,
+          "STL": 0.67,
+          "BLK": 0.46,
+          "3PM": 2.62,
+          "DD": 0.07
+         },
+         "helps": [
+          "3PM",
+          "PTS",
+          "FGM"
+         ]
+        }
+       ]
+      },
+      {
+       "date": "2026-12-05",
+       "occupant": "Duncan Robinson",
+       "id": "3157465",
+       "team": "DET",
+       "pos": "SG/SF",
+       "swap": true,
+       "drop": "P.J. Washington",
+       "drop_id": "4278078",
+       "day_gain": 0.254,
+       "plays_vs": "BOS",
+       "tip_ct": "18:30",
+       "helps": [
+        "3PM",
+        "PTS",
+        "FGM"
+       ],
+       "rank": 97,
+       "line": {
+        "PTS": 14.21,
+        "REB": 2.0,
+        "AST": 2.0,
+        "STL": 0.95,
+        "BLK": 0.18,
+        "3PM": 3.3,
+        "DD": 0.0
+       },
+       "games_left": 3,
+       "alternatives": [
+        {
+         "id": "5107199",
+         "name": "Daniss Jenkins",
+         "team": "DET",
+         "pos": "PG",
+         "gain": 0.247,
+         "rank": 126,
+         "line": {
+          "PTS": 12.71,
+          "REB": 3.33,
+          "AST": 4.39,
+          "STL": 1.05,
+          "BLK": 0.09,
+          "3PM": 1.84,
+          "DD": 0.08
+         },
+         "helps": [
+          "FGM",
+          "PTS",
+          "3PM"
+         ]
+        },
+        {
+         "id": "4397424",
+         "name": "Neemias Queta",
+         "team": "BOS",
+         "pos": "C",
+         "gain": 0.236,
+         "rank": 131,
+         "line": {
+          "PTS": 10.54,
+          "REB": 7.91,
+          "AST": 1.81,
+          "STL": 0.48,
+          "BLK": 1.01,
+          "3PM": 0.19,
+          "DD": 0.19
+         },
+         "helps": [
+          "FGM",
+          "PTS",
+          "BLK"
+         ]
+        },
+        {
+         "id": "5112087",
+         "name": "Jaylen Wells",
+         "team": "MEM",
+         "pos": "SG/SF",
+         "gain": 0.226,
+         "rank": 158,
+         "line": {
+          "PTS": 10.82,
+          "REB": 3.24,
+          "AST": 1.14,
+          "STL": 0.67,
+          "BLK": 0.18,
+          "3PM": 1.94,
+          "DD": 0.0
+         },
+         "helps": [
+          "PTS",
+          "FGM",
+          "3PM"
+         ]
+        }
+       ]
+      },
+      {
+       "date": "2026-12-06",
+       "occupant": "Quentin Grimes",
+       "id": "4397014",
+       "team": "LAL",
+       "pos": "SG/SF",
+       "swap": true,
+       "drop": "Duncan Robinson",
+       "drop_id": "3157465",
+       "day_gain": 0.28,
+       "plays_vs": "OKC",
+       "tip_ct": "18:00",
+       "helps": [
+        "PTS",
+        "FGM",
+        "3PM"
+       ],
+       "rank": 102,
+       "line": {
+        "PTS": 13.65,
+        "REB": 3.43,
+        "AST": 2.96,
+        "STL": 0.67,
+        "BLK": 0.28,
+        "3PM": 2.33,
+        "DD": 0.0
+       },
+       "games_left": 3,
+       "alternatives": [
+        {
+         "id": "3448",
+         "name": "Brook Lopez",
+         "team": "LAC",
+         "pos": "C",
+         "gain": 0.275,
+         "rank": 114,
+         "line": {
+          "PTS": 12.99,
+          "REB": 4.67,
+          "AST": 1.91,
+          "STL": 0.48,
+          "BLK": 0.83,
+          "3PM": 1.75,
+          "DD": 0.03
+         },
+         "helps": [
+          "FGM",
+          "PTS",
+          "3PM"
+         ]
+        },
+        {
+         "id": "4066648",
+         "name": "Rui Hachimura",
+         "team": "LAC",
+         "pos": "SF/PF",
+         "gain": 0.269,
+         "rank": 111,
+         "line": {
+          "PTS": 13.84,
+          "REB": 5.81,
+          "AST": 1.81,
+          "STL": 0.67,
+          "BLK": 0.28,
+          "3PM": 2.23,
+          "DD": 0.07
+         },
+         "helps": [
+          "FGM",
+          "PTS",
+          "3PM"
+         ]
+        },
+        {
+         "id": "4066383",
+         "name": "Miles Bridges",
+         "team": "PHO",
+         "pos": "SF/PF",
+         "gain": 0.265,
+         "rank": 118,
+         "line": {
+          "PTS": 13.55,
+          "REB": 6.76,
+          "AST": 2.96,
+          "STL": 0.76,
+          "BLK": 0.55,
+          "3PM": 1.55,
+          "DD": 0.16
+         },
+         "helps": [
+          "FGM",
+          "PTS",
+          "3PM"
          ]
         }
        ]
       }
-     ],
-     "carry": {
-      "rule": "This week comes first: a next-week move may cost this week at most 0.05 expected categories, and must gain next week more than that cost plus any extra add.",
-      "max_cost": 0.05,
-      "min_net": 0.005,
-      "options_tried": 12,
-      "end_holder_id": "4277956",
-      "end_holder": "Jordan Poole",
-      "changed": false,
-      "monday_holder": {
-       "id": "4277956",
-       "name": "Jordan Poole",
-       "team": "NOP",
-       "pos": "PG/SG",
-       "games_next_week": 2,
-       "helps_next_week": [
-        "AST",
-        "REB",
-        "FTM"
-       ]
-      }
-     }
+     ]
     },
     "low_effort": {
      "swap_cost_assumed": 0.1,
-     "adds": 0,
-     "expected_cats": 8.61,
+     "adds": 5,
+     "expected_cats": 5.73,
      "days": [
       {
-       "date": "2026-11-29",
+       "date": "2026-11-30",
        "occupant": "Jordan Poole",
        "id": "4277956",
        "team": "NOP",
@@ -1583,729 +2514,747 @@
        "swap": false,
        "drop": null,
        "drop_id": null,
-       "day_gain": 0.294,
-       "plays_vs": "POR",
-       "tip_ct": "17:00",
+       "day_gain": 0.298,
+       "plays_vs": "SAC",
+       "tip_ct": "21:00",
        "helps": [
+        "PTS",
         "FTM",
-        "3PM",
-        "AST"
+        "FGM"
        ],
-       "rank": 100,
+       "rank": 96,
        "line": {
-        "PTS": 13.92,
+        "PTS": 14.12,
         "REB": 1.71,
-        "AST": 2.86,
+        "AST": 2.77,
         "STL": 0.76,
         "BLK": 0.18,
-        "3PM": 2.14,
+        "3PM": 2.23,
         "DD": 0.0
        },
-       "games_left": 1,
+       "games_left": 2,
        "alternatives": [
         {
          "id": "4397014",
          "name": "Quentin Grimes",
          "team": "LAL",
          "pos": "SG/SF",
-         "gain": 0.233,
-         "rank": 101,
+         "gain": 0.28,
+         "rank": 102,
          "line": {
-          "PTS": 13.64,
+          "PTS": 13.65,
           "REB": 3.43,
           "AST": 2.96,
-          "STL": 0.66,
+          "STL": 0.67,
           "BLK": 0.28,
           "3PM": 2.33,
           "DD": 0.0
          },
          "helps": [
-          "FTM",
-          "3PM",
-          "AST"
+          "PTS",
+          "FGM",
+          "3PM"
          ]
         },
+        {
+         "id": "4278078",
+         "name": "P.J. Washington",
+         "team": "DAL",
+         "pos": "SF/PF",
+         "gain": 0.258,
+         "rank": 159,
+         "line": {
+          "PTS": 12.43,
+          "REB": 5.91,
+          "AST": 1.43,
+          "STL": 0.67,
+          "BLK": 1.01,
+          "3PM": 1.84,
+          "DD": 0.05
+         },
+         "helps": [
+          "PTS",
+          "FGM",
+          "BLK"
+         ]
+        },
+        {
+         "id": "3157465",
+         "name": "Duncan Robinson",
+         "team": "DET",
+         "pos": "SG/SF",
+         "gain": 0.254,
+         "rank": 97,
+         "line": {
+          "PTS": 14.21,
+          "REB": 2.0,
+          "AST": 2.0,
+          "STL": 0.95,
+          "BLK": 0.18,
+          "3PM": 3.3,
+          "DD": 0.0
+         },
+         "helps": [
+          "3PM",
+          "PTS",
+          "FGM"
+         ]
+        }
+       ]
+      },
+      {
+       "date": "2026-12-01",
+       "occupant": "Brook Lopez",
+       "id": "3448",
+       "team": "LAC",
+       "pos": "C",
+       "swap": true,
+       "drop": "Jordan Poole",
+       "drop_id": "4277956",
+       "day_gain": 0.275,
+       "plays_vs": "PHO",
+       "tip_ct": "20:00",
+       "helps": [
+        "FGM",
+        "PTS",
+        "3PM"
+       ],
+       "rank": 114,
+       "line": {
+        "PTS": 12.99,
+        "REB": 4.67,
+        "AST": 1.91,
+        "STL": 0.48,
+        "BLK": 0.83,
+        "3PM": 1.75,
+        "DD": 0.03
+       },
+       "games_left": 3,
+       "alternatives": [
+        {
+         "id": "4711294",
+         "name": "Matas Buzelis",
+         "team": "CHI",
+         "pos": "SF/PF",
+         "gain": 0.321,
+         "rank": 92,
+         "line": {
+          "PTS": 16.38,
+          "REB": 4.95,
+          "AST": 1.53,
+          "STL": 0.57,
+          "BLK": 0.74,
+          "3PM": 2.23,
+          "DD": 0.01
+         },
+         "helps": [
+          "PTS",
+          "FGM",
+          "3PM"
+         ]
+        },
+        {
+         "id": "4397189",
+         "name": "Jalen Smith",
+         "team": "CHI",
+         "pos": "PF/C",
+         "gain": 0.306,
+         "rank": 72,
+         "line": {
+          "PTS": 12.71,
+          "REB": 7.14,
+          "AST": 2.1,
+          "STL": 0.67,
+          "BLK": 0.92,
+          "3PM": 2.13,
+          "DD": 0.19
+         },
+         "helps": [
+          "FGM",
+          "PTS",
+          "3PM"
+         ]
+        },
+        {
+         "id": "3133603",
+         "name": "Kelly Oubre Jr.",
+         "team": "IND",
+         "pos": "SG/SF",
+         "gain": 0.271,
+         "rank": 139,
+         "line": {
+          "PTS": 12.8,
+          "REB": 3.71,
+          "AST": 0.86,
+          "STL": 0.86,
+          "BLK": 0.83,
+          "3PM": 1.36,
+          "DD": 0.01
+         },
+         "helps": [
+          "PTS",
+          "FGM",
+          "BLK"
+         ]
+        }
+       ]
+      },
+      {
+       "date": "2026-12-02",
+       "occupant": "Brook Lopez",
+       "id": "3448",
+       "team": "LAC",
+       "pos": "C",
+       "swap": false,
+       "drop": null,
+       "drop_id": null,
+       "day_gain": 0.275,
+       "plays_vs": "MIN",
+       "tip_ct": "21:30",
+       "helps": [
+        "FGM",
+        "PTS",
+        "3PM"
+       ],
+       "rank": 114,
+       "line": {
+        "PTS": 12.99,
+        "REB": 4.67,
+        "AST": 1.91,
+        "STL": 0.48,
+        "BLK": 0.83,
+        "3PM": 1.75,
+        "DD": 0.03
+       },
+       "games_left": 3,
+       "alternatives": [
+        {
+         "id": "4277956",
+         "name": "Jordan Poole",
+         "team": "NOP",
+         "pos": "PG/SG",
+         "gain": 0.298,
+         "rank": 96,
+         "line": {
+          "PTS": 14.12,
+          "REB": 1.71,
+          "AST": 2.77,
+          "STL": 0.76,
+          "BLK": 0.18,
+          "3PM": 2.23,
+          "DD": 0.0
+         },
+         "helps": [
+          "PTS",
+          "FTM",
+          "FGM"
+         ]
+        },
+        {
+         "id": "4397014",
+         "name": "Quentin Grimes",
+         "team": "LAL",
+         "pos": "SG/SF",
+         "gain": 0.28,
+         "rank": 102,
+         "line": {
+          "PTS": 13.65,
+          "REB": 3.43,
+          "AST": 2.96,
+          "STL": 0.67,
+          "BLK": 0.28,
+          "3PM": 2.33,
+          "DD": 0.0
+         },
+         "helps": [
+          "PTS",
+          "FGM",
+          "3PM"
+         ]
+        },
+        {
+         "id": "3133603",
+         "name": "Kelly Oubre Jr.",
+         "team": "IND",
+         "pos": "SG/SF",
+         "gain": 0.271,
+         "rank": 139,
+         "line": {
+          "PTS": 12.8,
+          "REB": 3.71,
+          "AST": 0.86,
+          "STL": 0.86,
+          "BLK": 0.83,
+          "3PM": 1.36,
+          "DD": 0.01
+         },
+         "helps": [
+          "PTS",
+          "FGM",
+          "BLK"
+         ]
+        }
+       ]
+      },
+      {
+       "date": "2026-12-03",
+       "occupant": "Matas Buzelis",
+       "id": "4711294",
+       "team": "CHI",
+       "pos": "SF/PF",
+       "swap": true,
+       "drop": "Brook Lopez",
+       "drop_id": "3448",
+       "day_gain": 0.321,
+       "plays_vs": "CLE",
+       "tip_ct": "19:00",
+       "helps": [
+        "PTS",
+        "FGM",
+        "3PM"
+       ],
+       "rank": 92,
+       "line": {
+        "PTS": 16.38,
+        "REB": 4.95,
+        "AST": 1.53,
+        "STL": 0.57,
+        "BLK": 0.74,
+        "3PM": 2.23,
+        "DD": 0.01
+       },
+       "games_left": 2,
+       "alternatives": [
+        {
+         "id": "4397189",
+         "name": "Jalen Smith",
+         "team": "CHI",
+         "pos": "PF/C",
+         "gain": 0.306,
+         "rank": 72,
+         "line": {
+          "PTS": 12.71,
+          "REB": 7.14,
+          "AST": 2.1,
+          "STL": 0.67,
+          "BLK": 0.92,
+          "3PM": 2.13,
+          "DD": 0.19
+         },
+         "helps": [
+          "FGM",
+          "PTS",
+          "3PM"
+         ]
+        },
+        {
+         "id": "4576087",
+         "name": "Peyton Watson",
+         "team": "CLE",
+         "pos": "SF/PF",
+         "gain": 0.261,
+         "rank": 151,
+         "line": {
+          "PTS": 10.82,
+          "REB": 4.67,
+          "AST": 2.1,
+          "STL": 0.76,
+          "BLK": 1.66,
+          "3PM": 1.46,
+          "DD": 0.01
+         },
+         "helps": [
+          "BLK",
+          "FGM",
+          "PTS"
+         ]
+        },
+        {
+         "id": "6475",
+         "name": "Klay Thompson",
+         "team": "MIA",
+         "pos": "SG/SF",
+         "gain": 0.26,
+         "rank": 146,
+         "line": {
+          "PTS": 12.14,
+          "REB": 1.81,
+          "AST": 2.19,
+          "STL": 0.57,
+          "BLK": 0.64,
+          "3PM": 3.2,
+          "DD": 0.0
+         },
+         "helps": [
+          "3PM",
+          "PTS",
+          "FGM"
+         ]
+        }
+       ]
+      },
+      {
+       "date": "2026-12-04",
+       "occupant": "P.J. Washington",
+       "id": "4278078",
+       "team": "DAL",
+       "pos": "SF/PF",
+       "swap": true,
+       "drop": "Matas Buzelis",
+       "drop_id": "4711294",
+       "day_gain": 0.258,
+       "plays_vs": "SAS",
+       "tip_ct": "20:30",
+       "helps": [
+        "PTS",
+        "FGM",
+        "BLK"
+       ],
+       "rank": 159,
+       "line": {
+        "PTS": 12.43,
+        "REB": 5.91,
+        "AST": 1.43,
+        "STL": 0.67,
+        "BLK": 1.01,
+        "3PM": 1.84,
+        "DD": 0.05
+       },
+       "games_left": 3,
+       "alternatives": [
+        {
+         "id": "4397183",
+         "name": "Aaron Wiggins",
+         "team": "ATL",
+         "pos": "SG/SF",
+         "gain": 0.239,
+         "rank": 142,
+         "line": {
+          "PTS": 12.05,
+          "REB": 2.86,
+          "AST": 2.19,
+          "STL": 0.95,
+          "BLK": 0.18,
+          "3PM": 2.43,
+          "DD": 0.0
+         },
+         "helps": [
+          "FGM",
+          "PTS",
+          "3PM"
+         ]
+        },
+        {
+         "id": "6440",
+         "name": "Tobias Harris",
+         "team": "SAS",
+         "pos": "SF/PF",
+         "gain": 0.235,
+         "rank": 106,
+         "line": {
+          "PTS": 13.65,
+          "REB": 5.43,
+          "AST": 2.48,
+          "STL": 0.95,
+          "BLK": 0.55,
+          "3PM": 1.26,
+          "DD": 0.05
+         },
+         "helps": [
+          "FGM",
+          "PTS",
+          "STL"
+         ]
+        },
+        {
+         "id": "4592479",
+         "name": "Julian Champagnie",
+         "team": "SAS",
+         "pos": "SF/PF",
+         "gain": 0.234,
+         "rank": 167,
+         "line": {
+          "PTS": 10.82,
+          "REB": 4.67,
+          "AST": 1.43,
+          "STL": 0.67,
+          "BLK": 0.46,
+          "3PM": 2.62,
+          "DD": 0.07
+         },
+         "helps": [
+          "3PM",
+          "PTS",
+          "FGM"
+         ]
+        }
+       ]
+      },
+      {
+       "date": "2026-12-05",
+       "occupant": "Duncan Robinson",
+       "id": "3157465",
+       "team": "DET",
+       "pos": "SG/SF",
+       "swap": true,
+       "drop": "P.J. Washington",
+       "drop_id": "4278078",
+       "day_gain": 0.254,
+       "plays_vs": "BOS",
+       "tip_ct": "18:30",
+       "helps": [
+        "3PM",
+        "PTS",
+        "FGM"
+       ],
+       "rank": 97,
+       "line": {
+        "PTS": 14.21,
+        "REB": 2.0,
+        "AST": 2.0,
+        "STL": 0.95,
+        "BLK": 0.18,
+        "3PM": 3.3,
+        "DD": 0.0
+       },
+       "games_left": 3,
+       "alternatives": [
+        {
+         "id": "5107199",
+         "name": "Daniss Jenkins",
+         "team": "DET",
+         "pos": "PG",
+         "gain": 0.247,
+         "rank": 126,
+         "line": {
+          "PTS": 12.71,
+          "REB": 3.33,
+          "AST": 4.39,
+          "STL": 1.05,
+          "BLK": 0.09,
+          "3PM": 1.84,
+          "DD": 0.08
+         },
+         "helps": [
+          "FGM",
+          "PTS",
+          "3PM"
+         ]
+        },
+        {
+         "id": "4397424",
+         "name": "Neemias Queta",
+         "team": "BOS",
+         "pos": "C",
+         "gain": 0.236,
+         "rank": 131,
+         "line": {
+          "PTS": 10.54,
+          "REB": 7.91,
+          "AST": 1.81,
+          "STL": 0.48,
+          "BLK": 1.01,
+          "3PM": 0.19,
+          "DD": 0.19
+         },
+         "helps": [
+          "FGM",
+          "PTS",
+          "BLK"
+         ]
+        },
+        {
+         "id": "5112087",
+         "name": "Jaylen Wells",
+         "team": "MEM",
+         "pos": "SG/SF",
+         "gain": 0.226,
+         "rank": 158,
+         "line": {
+          "PTS": 10.82,
+          "REB": 3.24,
+          "AST": 1.14,
+          "STL": 0.67,
+          "BLK": 0.18,
+          "3PM": 1.94,
+          "DD": 0.0
+         },
+         "helps": [
+          "PTS",
+          "FGM",
+          "3PM"
+         ]
+        }
+       ]
+      },
+      {
+       "date": "2026-12-06",
+       "occupant": "Quentin Grimes",
+       "id": "4397014",
+       "team": "LAL",
+       "pos": "SG/SF",
+       "swap": true,
+       "drop": "Duncan Robinson",
+       "drop_id": "3157465",
+       "day_gain": 0.28,
+       "plays_vs": "OKC",
+       "tip_ct": "18:00",
+       "helps": [
+        "PTS",
+        "FGM",
+        "3PM"
+       ],
+       "rank": 102,
+       "line": {
+        "PTS": 13.65,
+        "REB": 3.43,
+        "AST": 2.96,
+        "STL": 0.67,
+        "BLK": 0.28,
+        "3PM": 2.33,
+        "DD": 0.0
+       },
+       "games_left": 3,
+       "alternatives": [
         {
          "id": "3448",
          "name": "Brook Lopez",
          "team": "LAC",
          "pos": "C",
-         "gain": 0.193,
-         "rank": 113,
+         "gain": 0.275,
+         "rank": 114,
          "line": {
-          "PTS": 12.89,
-          "REB": 4.66,
-          "AST": 1.81,
-          "STL": 0.47,
+          "PTS": 12.99,
+          "REB": 4.67,
+          "AST": 1.91,
+          "STL": 0.48,
           "BLK": 0.83,
           "3PM": 1.75,
           "DD": 0.03
          },
          "helps": [
-          "FTM",
-          "3PM",
-          "BLK"
+          "FGM",
+          "PTS",
+          "3PM"
          ]
         },
         {
-         "id": "3914044",
-         "name": "Landry Shamet",
-         "team": "NYK",
-         "pos": "SG",
-         "gain": 0.192,
-         "rank": 138,
+         "id": "4066648",
+         "name": "Rui Hachimura",
+         "team": "LAC",
+         "pos": "SF/PF",
+         "gain": 0.269,
+         "rank": 111,
          "line": {
-          "PTS": 11.19,
-          "REB": 1.81,
-          "AST": 1.53,
-          "STL": 0.57,
-          "BLK": 0.09,
-          "3PM": 2.43,
-          "DD": 0.0
+          "PTS": 13.84,
+          "REB": 5.81,
+          "AST": 1.81,
+          "STL": 0.67,
+          "BLK": 0.28,
+          "3PM": 2.23,
+          "DD": 0.07
          },
          "helps": [
-          "3PM",
-          "FTM",
-          "3PT%"
+          "FGM",
+          "PTS",
+          "3PM"
+         ]
+        },
+        {
+         "id": "4066383",
+         "name": "Miles Bridges",
+         "team": "PHO",
+         "pos": "SF/PF",
+         "gain": 0.265,
+         "rank": 118,
+         "line": {
+          "PTS": 13.55,
+          "REB": 6.76,
+          "AST": 2.96,
+          "STL": 0.76,
+          "BLK": 0.55,
+          "3PM": 1.55,
+          "DD": 0.16
+         },
+         "helps": [
+          "FGM",
+          "PTS",
+          "3PM"
          ]
         }
        ]
       }
-     ],
-     "carry": {
-      "rule": "This week comes first: a next-week move may cost this week at most 0.05 expected categories, and must gain next week more than that cost plus any extra add.",
-      "max_cost": 0.05,
-      "min_net": 0.005,
-      "options_tried": 12,
-      "end_holder_id": "4277956",
-      "end_holder": "Jordan Poole",
-      "changed": false,
-      "monday_holder": {
-       "id": "4277956",
-       "name": "Jordan Poole",
-       "team": "NOP",
-       "pos": "PG/SG",
-       "games_next_week": 2,
-       "helps_next_week": [
-        "AST",
-        "REB",
-        "FTM"
-       ]
-      }
-     }
+     ]
     }
    },
    "second_spot": {
-    "drop": "Zach LaVine",
-    "drop_weekly_cost_cats": 0.0,
-    "expected_cats_with_two_spots": 8.79,
-    "net_gain_vs_one_spot": 0.177,
+    "drop": "Buddy Hield",
+    "drop_weekly_cost_cats": 0.425,
+    "expected_cats_with_two_spots": 6.89,
+    "net_gain_vs_one_spot": 1.118,
     "days": [
      {
-      "date": "2026-11-29",
-      "occupant": "Quentin Grimes",
-      "team": "LAL",
+      "date": "2026-11-30",
+      "occupant": "Kel'el Ware",
+      "team": "MIL",
+      "pos": "C",
+      "day_gain": 0.252
+     },
+     {
+      "date": "2026-12-01",
+      "occupant": "Jalen Smith",
+      "team": "CHI",
+      "pos": "PF/C",
+      "day_gain": 0.306
+     },
+     {
+      "date": "2026-12-02",
+      "occupant": "Brook Lopez",
+      "team": "LAC",
+      "pos": "C",
+      "day_gain": 0.275
+     },
+     {
+      "date": "2026-12-03",
+      "occupant": "Jalen Smith",
+      "team": "CHI",
+      "pos": "PF/C",
+      "day_gain": 0.306
+     },
+     {
+      "date": "2026-12-04",
+      "occupant": "Aaron Wiggins",
+      "team": "ATL",
       "pos": "SG/SF",
-      "day_gain": 0.233
+      "day_gain": 0.239
+     },
+     {
+      "date": "2026-12-05",
+      "occupant": "Daniss Jenkins",
+      "team": "DET",
+      "pos": "PG",
+      "day_gain": 0.247
+     },
+     {
+      "date": "2026-12-06",
+      "occupant": "Brook Lopez",
+      "team": "LAC",
+      "pos": "C",
+      "day_gain": 0.275
      }
     ]
    }
   },
-  "next_opponent": {
-   "matchup_period": 7,
-   "period": {
-    "start": "2026-11-30",
-    "end": "2026-12-06"
-   },
-   "opponent_team_id": "3",
-   "forecast": {
-    "expected_cats": 9.37,
-    "player_games": {
-     "mine": 59.8,
-     "theirs": 45.8
-    },
-    "categories": [
-     {
-      "cat": "FT%",
-      "mine": 0.806,
-      "theirs": 0.76,
-      "p": 0.806,
-      "label": "favored"
-     },
-     {
-      "cat": "3PT%",
-      "mine": 0.383,
-      "theirs": 0.369,
-      "p": 0.598,
-      "label": "toss-up"
-     },
-     {
-      "cat": "DD",
-      "mine": 8.3,
-      "theirs": 7.9,
-      "p": 0.552,
-      "label": "toss-up"
-     },
-     {
-      "cat": "REB",
-      "mine": 287.5,
-      "theirs": 279.7,
-      "p": 0.611,
-      "label": "favored"
-     },
-     {
-      "cat": "FGM",
-      "mine": 347.8,
-      "theirs": 241.9,
-      "p": 1.0,
-      "label": "safe"
-     },
-     {
-      "cat": "FTM",
-      "mine": 170.1,
-      "theirs": 133.9,
-      "p": 0.938,
-      "label": "safe"
-     },
-     {
-      "cat": "PTS",
-      "mine": 988.5,
-      "theirs": 686.3,
-      "p": 1.0,
-      "label": "safe"
-     },
-     {
-      "cat": "BLK",
-      "mine": 38.2,
-      "theirs": 25.3,
-      "p": 0.937,
-      "label": "safe"
-     },
-     {
-      "cat": "3PM",
-      "mine": 124.4,
-      "theirs": 68.9,
-      "p": 1.0,
-      "label": "safe"
-     },
-     {
-      "cat": "STL",
-      "mine": 52.4,
-      "theirs": 42.0,
-      "p": 0.881,
-      "label": "safe"
-     },
-     {
-      "cat": "AST",
-      "mine": 197.5,
-      "theirs": 186.8,
-      "p": 0.677,
-      "label": "favored"
-     },
-     {
-      "cat": "FG%",
-      "mine": 0.476,
-      "theirs": 0.488,
-      "p": 0.374,
-      "label": "underdog"
-     }
-    ],
-    "basis": "Both rosters as they stand entering Monday (your streaming spot included), each team starting its best players every day. Next week's streaming is not counted."
-   },
-   "days": [
-    {
-     "date": "2026-11-30",
-     "nba_games": 7,
-     "my_expected_games": 5.7,
-     "opp_expected_games": 6.8,
-     "my_open_slots": 4,
-     "opp_open_slots": 3
-    },
-    {
-     "date": "2026-12-01",
-     "nba_games": 8,
-     "my_expected_games": 7.0,
-     "opp_expected_games": 5.5,
-     "my_open_slots": 3,
-     "opp_open_slots": 4
-    },
-    {
-     "date": "2026-12-02",
-     "nba_games": 11,
-     "my_expected_games": 8.7,
-     "opp_expected_games": 10.0,
-     "my_open_slots": 1,
-     "opp_open_slots": 0
-    },
-    {
-     "date": "2026-12-03",
-     "nba_games": 3,
-     "my_expected_games": 5.0,
-     "opp_expected_games": 4.0,
-     "my_open_slots": 5,
-     "opp_open_slots": 6
-    },
-    {
-     "date": "2026-12-04",
-     "nba_games": 2,
-     "my_expected_games": 2.0,
-     "opp_expected_games": 3.0,
-     "my_open_slots": 8,
-     "opp_open_slots": 7
-    },
-    {
-     "date": "2026-12-05",
-     "nba_games": 2,
-     "my_expected_games": 1.0,
-     "opp_expected_games": 1.0,
-     "my_open_slots": 9,
-     "opp_open_slots": 9
-    },
-    {
-     "date": "2026-12-06",
-     "nba_games": 7,
-     "my_expected_games": 7.8,
-     "opp_expected_games": 6.0,
-     "my_open_slots": 2,
-     "opp_open_slots": 4
-    }
-   ],
-   "form": {
-    "this_week": {
-     "teams_ranked": 8,
-     "record": {
-      "vs_team_id": "8",
-      "won": 11,
-      "lost": 1,
-      "tied": 0
-     },
-     "categories": [
-      {
-       "cat": "FT%",
-       "value": 0.739,
-       "rank": 7
-      },
-      {
-       "cat": "3PT%",
-       "value": 0.406,
-       "rank": 1
-      },
-      {
-       "cat": "DD",
-       "value": 12.0,
-       "rank": 1
-      },
-      {
-       "cat": "REB",
-       "value": 259.0,
-       "rank": 2
-      },
-      {
-       "cat": "FGM",
-       "value": 250.0,
-       "rank": 3
-      },
-      {
-       "cat": "FTM",
-       "value": 139.0,
-       "rank": 1
-      },
-      {
-       "cat": "PTS",
-       "value": 710.0,
-       "rank": 3
-      },
-      {
-       "cat": "BLK",
-       "value": 13.0,
-       "rank": 7
-      },
-      {
-       "cat": "3PM",
-       "value": 71.0,
-       "rank": 4
-      },
-      {
-       "cat": "STL",
-       "value": 38.0,
-       "rank": 4
-      },
-      {
-       "cat": "AST",
-       "value": 190.0,
-       "rank": 1
-      },
-      {
-       "cat": "FG%",
-       "value": 0.511,
-       "rank": 1
-      }
-     ],
-     "strong": [
-      "3PT%",
-      "DD",
-      "REB",
-      "FTM",
-      "AST",
-      "FG%"
-     ],
-     "weak": [
-      "FT%",
-      "BLK"
-     ]
-    },
-    "vs_projection": {
-     "games": 281,
-     "through": "2026-11-29",
-     "categories": [
-      {
-       "cat": "PTS",
-       "actual": 4670.0,
-       "projected": 5268.9,
-       "pct_of_projection": 0.89
-      },
-      {
-       "cat": "REB",
-       "actual": 1889.0,
-       "projected": 1970.8,
-       "pct_of_projection": 0.96
-      },
-      {
-       "cat": "AST",
-       "actual": 1314.0,
-       "projected": 1393.6,
-       "pct_of_projection": 0.94
-      },
-      {
-       "cat": "3PM",
-       "actual": 422.0,
-       "projected": 432.3,
-       "pct_of_projection": 0.98
-      },
-      {
-       "cat": "STL",
-       "actual": 285.0,
-       "projected": 298.4,
-       "pct_of_projection": 0.96
-      },
-      {
-       "cat": "BLK",
-       "actual": 171.0,
-       "projected": 201.7,
-       "pct_of_projection": 0.85
-      },
-      {
-       "cat": "FGM",
-       "actual": 1686.0,
-       "projected": 1907.9,
-       "pct_of_projection": 0.88
-      },
-      {
-       "cat": "FTM",
-       "actual": 876.0,
-       "projected": 1019.4,
-       "pct_of_projection": 0.86
-      },
-      {
-       "cat": "DD",
-       "actual": 57.0,
-       "projected": 77.8,
-       "pct_of_projection": 0.73
-      },
-      {
-       "cat": "FG%",
-       "actual": 0.492,
-       "projected": 0.506,
-       "diff": -0.014
-      },
-      {
-       "cat": "FT%",
-       "actual": 0.737,
-       "projected": 0.764,
-       "diff": -0.027
-      },
-      {
-       "cat": "3PT%",
-       "actual": 0.354,
-       "projected": 0.36,
-       "diff": -0.006
-      }
-     ],
-     "hot": [
-      {
-       "id": "4431671",
-       "name": "Jaden McDaniels",
-       "team": "MIN",
-       "games": 20,
-       "delta": 0.076,
-       "actual": {
-        "PTS": 18.9,
-        "REB": 6.5,
-        "AST": 3.7,
-        "3PM": 1.7,
-        "STL": 1.2,
-        "BLK": 0.9
-       },
-       "projected": {
-        "PTS": 14.2,
-        "REB": 4.4,
-        "AST": 2.5,
-        "3PM": 1.4,
-        "STL": 1.1,
-        "BLK": 1.0
-       }
-      },
-      {
-       "id": "3032977",
-       "name": "Giannis Antetokounmpo",
-       "team": "MIA",
-       "games": 17,
-       "delta": 0.021,
-       "actual": {
-        "PTS": 28.1,
-        "REB": 13.3,
-        "AST": 5.2,
-        "3PM": 0.5,
-        "STL": 0.9,
-        "BLK": 1.2
-       },
-       "projected": {
-        "PTS": 32.1,
-        "REB": 11.4,
-        "AST": 6.3,
-        "3PM": 0.5,
-        "STL": 1.1,
-        "BLK": 0.8
-       }
-      },
-      {
-       "id": "4900671",
-       "name": "Ajay Mitchell",
-       "team": "OKC",
-       "games": 18,
-       "delta": 0.011,
-       "actual": {
-        "PTS": 17.6,
-        "REB": 3.6,
-        "AST": 3.7,
-        "3PM": 1.1,
-        "STL": 1.1,
-        "BLK": 0.3
-       },
-       "projected": {
-        "PTS": 11.8,
-        "REB": 3.1,
-        "AST": 3.4,
-        "3PM": 0.9,
-        "STL": 1.1,
-        "BLK": 0.3
-       }
-      }
-     ],
-     "cold": [
-      {
-       "id": "4871145",
-       "name": "Josh Giddey",
-       "team": "CHI",
-       "games": 18,
-       "delta": -0.113,
-       "actual": {
-        "PTS": 10.4,
-        "REB": 6.4,
-        "AST": 9.2,
-        "3PM": 1.1,
-        "STL": 0.4,
-        "BLK": 0.6
-       },
-       "projected": {
-        "PTS": 18.5,
-        "REB": 9.2,
-        "AST": 9.6,
-        "3PM": 2.0,
-        "STL": 1.2,
-        "BLK": 0.6
-       }
-      },
-      {
-       "id": "3032976",
-       "name": "Rudy Gobert",
-       "team": "MIN",
-       "games": 19,
-       "delta": -0.109,
-       "actual": {
-        "PTS": 7.9,
-        "REB": 10.1,
-        "AST": 1.8,
-        "3PM": 0.0,
-        "STL": 0.7,
-        "BLK": 0.9
-       },
-       "projected": {
-        "PTS": 11.9,
-        "REB": 11.7,
-        "AST": 1.6,
-        "3PM": 0.0,
-        "STL": 0.7,
-        "BLK": 1.7
-       }
-      },
-      {
-       "id": "3992",
-       "name": "James Harden",
-       "team": "CLE",
-       "games": 18,
-       "delta": -0.084,
-       "actual": {
-        "PTS": 19.1,
-        "REB": 4.7,
-        "AST": 6.1,
-        "3PM": 2.8,
-        "STL": 0.8,
-        "BLK": 0.5
-       },
-       "projected": {
-        "PTS": 20.6,
-        "REB": 5.0,
-        "AST": 8.1,
-        "3PM": 2.8,
-        "STL": 1.2,
-        "BLK": 0.6
-       }
-      }
-     ]
-    }
-   },
-   "roster": {
-    "key_players": [
-     {
-      "name": "Giannis Antetokounmpo",
-      "team": "MIA",
-      "pos": "PF/C",
-      "rank": 4,
-      "inj": "",
-      "games_next_week": 2.0,
-      "scheduled_games": 2
-     },
-     {
-      "name": "Deni Avdija",
-      "team": "POR",
-      "pos": "SF/PF",
-      "rank": 22,
-      "inj": "DAY_TO_DAY",
-      "games_next_week": 2.8,
-      "scheduled_games": 3
-     },
-     {
-      "name": "Jaden McDaniels",
-      "team": "MIN",
-      "pos": "SF/PF",
-      "rank": 26,
-      "inj": "",
-      "games_next_week": 3.0,
-      "scheduled_games": 3
-     },
-     {
-      "name": "James Harden",
-      "team": "CLE",
-      "pos": "PG/SG",
-      "rank": 28,
-      "inj": "",
-      "games_next_week": 3.0,
-      "scheduled_games": 3
-     },
-     {
-      "name": "Domantas Sabonis",
-      "team": "SAC",
-      "pos": "PF/C",
-      "rank": 31,
-      "inj": "",
-      "games_next_week": 3.0,
-      "scheduled_games": 3
-     },
-     {
-      "name": "Stephon Castle",
-      "team": "SAS",
-      "pos": "PG/SG",
-      "rank": 36,
-      "inj": "",
-      "games_next_week": 3.0,
-      "scheduled_games": 3
-     }
-    ],
-    "injuries": [
-     {
-      "name": "Deni Avdija",
-      "team": "POR",
-      "status": "DAY_TO_DAY",
-      "return_date": "2026-12-01",
-      "rank": 22,
-      "scheduled_games": 3,
-      "games_missed": 0,
-      "comment": "Avdija will not return to Sunday's game against the Pelicans due to a right quad contusion."
-     },
-     {
-      "name": "LeBron James",
-      "team": "PHL",
-      "status": "DAY_TO_DAY",
-      "return_date": "2026-12-01",
-      "rank": 29,
-      "scheduled_games": 3,
-      "games_missed": 0,
-      "comment": "James (back injury management) won't be available for Saturday's game against the Rockets, according to Kris Rhim of ESPN."
-     },
-     {
-      "name": "Jimmy Butler III",
-      "team": "GSW",
-      "status": "OUT",
-      "return_date": "2027-01-02",
-      "rank": 33,
-      "scheduled_games": 1,
-      "games_missed": 1,
-      "comment": "Butler (knee) could return sometime between January and February as he continues recovering from a torn right ACL, Anthony Slater of ESPN reports."
-     },
-     {
-      "name": "Caleb Wilson",
-      "team": "CHI",
-      "status": "OUT",
-      "return_date": "2026-12-13",
-      "rank": 66,
-      "scheduled_games": 2,
-      "games_missed": 2,
-      "comment": "Wilson (hand) is expected to miss four to six weeks, Shams Charania of ESPN reports."
-     },
-     {
-      "name": "Josh Giddey",
-      "team": "CHI",
-      "status": "DAY_TO_DAY",
-      "return_date": "2026-12-01",
-      "rank": 108,
-      "scheduled_games": 2,
-      "games_missed": 0,
-      "comment": "Giddey (ankle) won't play in Saturday's game against the Pacers."
-     },
-     {
-      "name": "Daniel Gafford",
-      "team": "DAL",
-      "status": "DAY_TO_DAY",
-      "return_date": "2026-11-30",
-      "rank": 144,
-      "scheduled_games": 3,
-      "games_missed": 0,
-      "comment": "Gafford (shoulder) is questionable for Monday's game against the Celtics."
-     }
-    ]
-   },
-   "window_days": 3
-  },
+  "next_opponent": null,
   "trades": {
    "baseline_cats_per_week": {
-    "1": 6.39,
-    "2": 3.93,
-    "3": 7.72,
-    "4": 8.51,
-    "5": 6.25,
-    "6": 5.16,
-    "7": 6.07,
+    "1": 6.11,
+    "2": 3.95,
+    "3": 7.79,
+    "4": 8.4,
+    "5": 6.66,
+    "6": 4.84,
+    "7": 6.26,
     "8": 3.98
    },
    "offers": [],
@@ -2321,7 +3270,7 @@
     "theirs": 0.1
    },
    "horizon": {
-    "lands_by": "2026-12-03",
+    "lands_by": "2026-12-04",
     "matchups": [
      9,
      10,
@@ -2354,8 +3303,8 @@
     ],
     "days": 119
    },
-   "n_checked": 6560,
-   "n_candidates": 183,
+   "n_checked": 6754,
+   "n_candidates": 176,
    "n_rescored": 80,
    "my_returns": {
     "activated": [
@@ -2383,40 +3332,29 @@
     ],
     "fill_spots": 4,
     "fill_line": {
-     "PTS": 12.1,
-     "REB": 4.67,
+     "PTS": 12.13,
+     "REB": 5.11,
      "AST": 2.33,
-     "STL": 0.64,
-     "BLK": 0.53,
-     "3PM": 1.86,
-     "DD": 0.09
+     "STL": 0.63,
+     "BLK": 0.56,
+     "3PM": 1.7,
+     "DD": 0.1
     },
     "stream_share": {
-     "1": 0.07,
-     "2": 0.03,
-     "3": 0.29,
-     "5": 0.27,
-     "6": 0.23,
-     "7": 0.12,
-     "8": 0.01
+     "1": 0.06,
+     "2": 0.0,
+     "3": 0.33,
+     "5": 0.36,
+     "6": 0.17,
+     "7": 0.18,
+     "8": 0.03
     }
    },
    "top": [],
    "near": [
     {
-     "partner_team_id": "2",
+     "partner_team_id": "6",
      "give": [
-      {
-       "id": "4395628",
-       "name": "Zion Williamson",
-       "pos": "PF/C",
-       "team": "NOP",
-       "rank": 49,
-       "age": "26",
-       "inj": "OUT",
-       "ret": "2026-11-30",
-       "young": false
-      },
       {
        "id": "3064440",
        "name": "Zach LaVine",
@@ -2431,108 +3369,276 @@
      ],
      "gets": [
       {
-       "id": "3917376",
-       "name": "Jaylen Brown",
-       "pos": "SG/SF",
-       "team": "PHL",
-       "rank": 55,
-       "age": "29",
-       "inj": "DAY_TO_DAY",
+       "id": "6606",
+       "name": "Damian Lillard",
+       "pos": "PG",
+       "team": "POR",
+       "rank": 65,
+       "age": "36",
+       "inj": "OUT",
        "ret": "2026-12-01",
        "young": false
       },
       {
-       "id": "4600663",
-       "name": "Zach Edey",
+       "id": "3133628",
+       "name": "Myles Turner",
        "pos": "C",
-       "team": "MEM",
-       "rank": 122,
-       "age": "24",
+       "team": "MIL",
+       "rank": 130,
+       "age": "30",
        "inj": "OUT",
-       "ret": "2026-12-01",
-       "young": true
+       "ret": "2026-12-02",
+       "young": false
       }
      ],
      "get": {
-      "id": "3917376",
-      "name": "Jaylen Brown",
-      "pos": "SG/SF",
-      "team": "PHL",
-      "rank": 55,
-      "age": "29",
-      "inj": "DAY_TO_DAY",
+      "id": "6606",
+      "name": "Damian Lillard",
+      "pos": "PG",
+      "team": "POR",
+      "rank": 65,
+      "age": "36",
+      "inj": "OUT",
       "ret": "2026-12-01",
       "young": false
      },
-     "shape": "2-for-2",
-     "my_cats_per_week": 0.223,
-     "their_cats_per_week": 0.087,
-     "my_playoff_cats_per_week": 0.145,
-     "their_playoff_cats_per_week": 0.195,
+     "shape": "1-for-2",
+     "my_cats_per_week": 0.121,
+     "their_cats_per_week": 0.335,
+     "my_playoff_cats_per_week": 0.096,
+     "their_playoff_cats_per_week": 0.246,
      "my_categories": [
       {
-       "cat": "AST",
-       "delta": 0.13
+       "cat": "FTM",
+       "delta": 0.086
       },
       {
-       "cat": "DD",
+       "cat": "AST",
        "delta": 0.078
       },
       {
-       "cat": "STL",
-       "delta": 0.039
-      },
-      {
-       "cat": "REB",
-       "delta": 0.036
+       "cat": "FT%",
+       "delta": 0.073
       },
       {
        "cat": "3PT%",
-       "delta": -0.03
+       "delta": -0.044
       },
       {
        "cat": "FG%",
-       "delta": -0.07
+       "delta": -0.08
       }
      ],
      "their_categories": [
       {
-       "cat": "PTS",
-       "delta": 0.056
-      },
-      {
        "cat": "FGM",
-       "delta": 0.051
+       "delta": 0.099
       },
       {
-       "cat": "STL",
-       "delta": 0.046
-      },
-      {
-       "cat": "FTM",
-       "delta": 0.043
-      },
-      {
-       "cat": "3PM",
-       "delta": 0.035
-      },
-      {
-       "cat": "BLK",
-       "delta": -0.046
+       "cat": "FG%",
+       "delta": 0.098
       },
       {
        "cat": "REB",
-       "delta": -0.048
+       "delta": 0.082
+      },
+      {
+       "cat": "3PT%",
+       "delta": 0.077
+      },
+      {
+       "cat": "STL",
+       "delta": 0.063
+      },
+      {
+       "cat": "PTS",
+       "delta": 0.054
+      },
+      {
+       "cat": "3PM",
+       "delta": 0.039
       },
       {
        "cat": "DD",
-       "delta": -0.068
+       "delta": 0.03
+      },
+      {
+       "cat": "AST",
+       "delta": -0.038
+      },
+      {
+       "cat": "FT%",
+       "delta": -0.085
+      },
+      {
+       "cat": "FTM",
+       "delta": -0.09
       }
      ],
-     "value_given": 9.9,
-     "value_got": 5.5,
-     "value_label": "they get more",
-     "my_drop": null,
+     "value_given": 3.9,
+     "value_got": 3.8,
+     "value_label": "even",
+     "my_drop": {
+      "id": "4702382",
+      "name": "Tristan da Silva",
+      "pos": "SF/PF",
+      "team": "ORL",
+      "rank": 129,
+      "age": "25",
+      "inj": "",
+      "ret": "",
+      "young": false
+     },
+     "their_drop": null,
+     "my_add": null,
+     "gets_extra_spot": false,
+     "fill_spot": false,
+     "keeper": {
+      "mine": 0.0,
+      "theirs": 0.0,
+      "my_four_in": [],
+      "my_four_out": [],
+      "their_four_in": [],
+      "their_four_out": []
+     }
+    },
+    {
+     "partner_team_id": "6",
+     "give": [
+      {
+       "id": "3907497",
+       "name": "Dejounte Murray",
+       "pos": "PG/SG",
+       "team": "NOP",
+       "rank": 74,
+       "age": "30",
+       "inj": "OUT",
+       "ret": "2026-12-07",
+       "young": false
+      }
+     ],
+     "gets": [
+      {
+       "id": "6606",
+       "name": "Damian Lillard",
+       "pos": "PG",
+       "team": "POR",
+       "rank": 65,
+       "age": "36",
+       "inj": "OUT",
+       "ret": "2026-12-01",
+       "young": false
+      },
+      {
+       "id": "3133628",
+       "name": "Myles Turner",
+       "pos": "C",
+       "team": "MIL",
+       "rank": 130,
+       "age": "30",
+       "inj": "OUT",
+       "ret": "2026-12-02",
+       "young": false
+      }
+     ],
+     "get": {
+      "id": "6606",
+      "name": "Damian Lillard",
+      "pos": "PG",
+      "team": "POR",
+      "rank": 65,
+      "age": "36",
+      "inj": "OUT",
+      "ret": "2026-12-01",
+      "young": false
+     },
+     "shape": "1-for-2",
+     "my_cats_per_week": 0.108,
+     "their_cats_per_week": 0.38,
+     "my_playoff_cats_per_week": 0.081,
+     "their_playoff_cats_per_week": 0.335,
+     "my_categories": [
+      {
+       "cat": "FTM",
+       "delta": 0.087
+      },
+      {
+       "cat": "FT%",
+       "delta": 0.072
+      },
+      {
+       "cat": "AST",
+       "delta": 0.061
+      },
+      {
+       "cat": "3PM",
+       "delta": 0.03
+      },
+      {
+       "cat": "3PT%",
+       "delta": -0.038
+      },
+      {
+       "cat": "FG%",
+       "delta": -0.075
+      }
+     ],
+     "their_categories": [
+      {
+       "cat": "STL",
+       "delta": 0.126
+      },
+      {
+       "cat": "REB",
+       "delta": 0.099
+      },
+      {
+       "cat": "FGM",
+       "delta": 0.085
+      },
+      {
+       "cat": "FG%",
+       "delta": 0.07
+      },
+      {
+       "cat": "AST",
+       "delta": 0.056
+      },
+      {
+       "cat": "DD",
+       "delta": 0.053
+      },
+      {
+       "cat": "3PT%",
+       "delta": 0.04
+      },
+      {
+       "cat": "PTS",
+       "delta": 0.037
+      },
+      {
+       "cat": "FT%",
+       "delta": -0.081
+      },
+      {
+       "cat": "FTM",
+       "delta": -0.094
+      }
+     ],
+     "value_given": 3.2,
+     "value_got": 3.8,
+     "value_label": "even",
+     "my_drop": {
+      "id": "4702382",
+      "name": "Tristan da Silva",
+      "pos": "SF/PF",
+      "team": "ORL",
+      "rank": 129,
+      "age": "25",
+      "inj": "",
+      "ret": "",
+      "young": false
+     },
      "their_drop": null,
      "my_add": null,
      "gets_extra_spot": false,
@@ -2554,7 +3660,7 @@
        "name": "Ty Jerome",
        "pos": "PG/SG",
        "team": "MEM",
-       "rank": 54,
+       "rank": 51,
        "age": "29",
        "inj": "",
        "ret": "",
@@ -2567,7 +3673,7 @@
        "name": "Ja Morant",
        "pos": "PG",
        "team": "POR",
-       "rank": 57,
+       "rank": 55,
        "age": "27",
        "inj": "",
        "ret": "",
@@ -2578,7 +3684,7 @@
        "name": "Myles Turner",
        "pos": "C",
        "team": "MIL",
-       "rank": 128,
+       "rank": 130,
        "age": "30",
        "inj": "OUT",
        "ret": "2026-12-02",
@@ -2590,33 +3696,33 @@
       "name": "Ja Morant",
       "pos": "PG",
       "team": "POR",
-      "rank": 57,
+      "rank": 55,
       "age": "27",
       "inj": "",
       "ret": "",
       "young": false
      },
      "shape": "1-for-2",
-     "my_cats_per_week": 0.114,
-     "their_cats_per_week": 0.323,
-     "my_playoff_cats_per_week": -0.021,
-     "their_playoff_cats_per_week": 0.37,
+     "my_cats_per_week": 0.102,
+     "their_cats_per_week": 0.318,
+     "my_playoff_cats_per_week": -0.03,
+     "their_playoff_cats_per_week": 0.35,
      "my_categories": [
       {
        "cat": "AST",
-       "delta": 0.095
+       "delta": 0.096
       },
       {
        "cat": "DD",
-       "delta": 0.081
+       "delta": 0.076
       },
       {
        "cat": "FTM",
-       "delta": 0.037
+       "delta": 0.041
       },
       {
        "cat": "3PM",
-       "delta": -0.063
+       "delta": -0.074
       }
      ],
      "their_categories": [
@@ -2626,50 +3732,50 @@
       },
       {
        "cat": "FGM",
-       "delta": 0.09
+       "delta": 0.078
       },
       {
        "cat": "PTS",
-       "delta": 0.081
-      },
-      {
-       "cat": "STL",
-       "delta": 0.065
+       "delta": 0.072
       },
       {
        "cat": "REB",
-       "delta": 0.063
+       "delta": 0.059
+      },
+      {
+       "cat": "STL",
+       "delta": 0.059
       },
       {
        "cat": "3PT%",
-       "delta": 0.057
-      },
-      {
-       "cat": "FTM",
-       "delta": -0.03
+       "delta": 0.058
       },
       {
        "cat": "DD",
-       "delta": -0.04
+       "delta": -0.034
       },
       {
-       "cat": "AST",
-       "delta": -0.068
+       "cat": "FTM",
+       "delta": -0.035
       },
       {
        "cat": "BLK",
-       "delta": -0.075
+       "delta": -0.05
+      },
+      {
+       "cat": "AST",
+       "delta": -0.077
       }
      ],
-     "value_given": 5.6,
-     "value_got": 5.5,
+     "value_given": 5.5,
+     "value_got": 5.4,
      "value_label": "even",
      "my_drop": {
       "id": "4702382",
       "name": "Tristan da Silva",
       "pos": "SF/PF",
       "team": "ORL",
-      "rank": 127,
+      "rank": 129,
       "age": "25",
       "inj": "",
       "ret": "",
@@ -2691,139 +3797,60 @@
        "Ja Morant"
       ]
      }
-    },
-    {
-     "partner_team_id": "2",
-     "give": [
-      {
-       "id": "4395628",
-       "name": "Zion Williamson",
-       "pos": "PF/C",
-       "team": "NOP",
-       "rank": 49,
-       "age": "26",
-       "inj": "OUT",
-       "ret": "2026-11-30",
-       "young": false
-      },
-      {
-       "id": "3064440",
-       "name": "Zach LaVine",
-       "pos": "SG/SF",
-       "team": "SAC",
-       "rank": 64,
-       "age": "31",
-       "inj": "OUT",
-       "ret": "2026-11-30",
-       "young": false
-      }
-     ],
-     "gets": [
-      {
-       "id": "3917376",
-       "name": "Jaylen Brown",
-       "pos": "SG/SF",
-       "team": "PHL",
-       "rank": 55,
-       "age": "29",
-       "inj": "DAY_TO_DAY",
-       "ret": "2026-12-01",
-       "young": false
-      }
-     ],
-     "get": {
-      "id": "3917376",
-      "name": "Jaylen Brown",
-      "pos": "SG/SF",
-      "team": "PHL",
-      "rank": 55,
-      "age": "29",
-      "inj": "DAY_TO_DAY",
-      "ret": "2026-12-01",
-      "young": false
-     },
-     "shape": "2-for-1",
-     "my_cats_per_week": 0.209,
-     "their_cats_per_week": 0.094,
-     "my_playoff_cats_per_week": 0.138,
-     "their_playoff_cats_per_week": 0.123,
-     "my_categories": [
-      {
-       "cat": "AST",
-       "delta": 0.131
-      },
-      {
-       "cat": "DD",
-       "delta": 0.076
-      },
-      {
-       "cat": "STL",
-       "delta": 0.042
-      },
-      {
-       "cat": "REB",
-       "delta": 0.035
-      },
-      {
-       "cat": "3PT%",
-       "delta": -0.031
-      },
-      {
-       "cat": "FG%",
-       "delta": -0.078
-      }
-     ],
-     "their_categories": [
-      {
-       "cat": "FG%",
-       "delta": 0.068
-      },
-      {
-       "cat": "FTM",
-       "delta": 0.061
-      },
-      {
-       "cat": "PTS",
-       "delta": 0.032
-      },
-      {
-       "cat": "3PT%",
-       "delta": 0.031
-      },
-      {
-       "cat": "DD",
-       "delta": -0.043
-      }
-     ],
-     "value_given": 9.9,
-     "value_got": 5.5,
-     "value_label": "they get more",
-     "my_drop": null,
-     "their_drop": {
-      "id": "3147657",
-      "name": "Mikal Bridges",
-      "pos": "SG/SF",
-      "team": "NYK",
-      "rank": 182,
-      "age": "30",
-      "inj": "",
-      "ret": "",
-      "young": false
-     },
-     "my_add": null,
-     "gets_extra_spot": true,
-     "fill_spot": true,
-     "keeper": {
-      "mine": 0.0,
-      "theirs": 0.0,
-      "my_four_in": [],
-      "my_four_out": [],
-      "their_four_in": [],
-      "their_four_out": []
-     }
     }
    ]
   }
  },
- "ir_returns_later": []
+ "ir_returns_later": [
+  {
+   "player": {
+    "id": "6450",
+    "name": "Kawhi Leonard",
+    "team": "TOR",
+    "pos": "SF/PF",
+    "inj": "OUT",
+    "rank": 12,
+    "line": {
+     "PTS": 23.06,
+     "REB": 6.0,
+     "AST": 3.15,
+     "STL": 1.81,
+     "BLK": 0.55,
+     "3PM": 2.23,
+     "DD": 0.08
+    },
+    "helps": [
+     "REB",
+     "FTM",
+     "STL"
+    ]
+   },
+   "date": "2026-12-03",
+   "drop": {
+    "id": "4702382",
+    "name": "Tristan da Silva",
+    "team": "ORL",
+    "pos": "SF/PF",
+    "inj": "",
+    "rank": 129,
+    "line": {
+     "PTS": 12.43,
+     "REB": 3.33,
+     "AST": 1.43,
+     "STL": 0.48,
+     "BLK": 0.18,
+     "3PM": 3.01,
+     "DD": 0.03
+    },
+    "helps": [
+     "REB",
+     "AST",
+     "3PM"
+    ]
+   },
+   "gain": 0.071,
+   "blocked": false,
+   "options": []
+  }
+ ]
 }

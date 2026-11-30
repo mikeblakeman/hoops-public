@@ -1,16 +1,16 @@
 {
- "updated_ct": "2026-11-29T05:32-06:00",
+ "updated_ct": "2026-11-30T05:33-06:00",
  "control": "current",
  "active": "fill_all",
  "since": "2026-11-23",
  "rule": "A test is flagged when it has 4+ weeks of evidence (2+ live), wins 0.5+ more categories a week than the previous plan, is 90% likely to be better, not lucky, and also wins 0.5+ more a week than the plan in use.",
  "week": {
-  "matchup_period": 6,
-  "days_scored": 5,
-  "opponent_team_id": "7",
-  "opponent": "Team 7"
+  "matchup_period": 7,
+  "days_scored": 0,
+  "opponent_team_id": "3",
+  "opponent": "Team 3"
  },
- "decided": "2026-11-29",
+ "decided": "2026-11-30",
  "decision_mode": "live",
  "strategies": [
   {
@@ -20,13 +20,13 @@
    "effort": "About 1 add a day",
    "is_control": true,
    "week": {
-    "cats_won": 3.0,
-    "days": 5
+    "cats_won": null,
+    "days": 0
    },
    "season": {
     "weeks": 4,
     "live_weeks": 2,
-    "avg_cats_won": 8.12,
+    "avg_cats_won": 7.38,
     "edge": 0.0,
     "confidence": null,
     "smooth_edge": 0.0,
@@ -35,9 +35,10 @@
    "adds_per_day": 1.0,
    "status": "control",
    "today": [
-    "Drop Danny Wolf, then move Dejounte Murray off IR",
-    "Move Dejounte Murray to IR",
-    "Add Quentin Grimes"
+    "Move Zion Williamson to IR",
+    "Move Zach LaVine to IR",
+    "Add Quentin Grimes",
+    "Add Peyton Watson"
    ]
   },
   {
@@ -47,24 +48,29 @@
    "effort": "2 to 5 adds a day",
    "is_control": false,
    "week": {
-    "cats_won": 9.0,
-    "days": 5
+    "cats_won": null,
+    "days": 0
    },
    "season": {
     "weeks": 4,
     "live_weeks": 2,
-    "avg_cats_won": 9.88,
-    "edge": 1.75,
-    "confidence": 0.965,
-    "smooth_edge": 1.599,
+    "avg_cats_won": 8.88,
+    "edge": 1.5,
+    "confidence": 0.968,
+    "smooth_edge": 1.534,
     "worst_week": 0.5
    },
-   "adds_per_day": 3.26,
+   "adds_per_day": 3.23,
    "status": "proven",
    "today": [
-    "Drop Day'Ron Sharpe, then move Dejounte Murray off IR",
-    "Add Jordan Poole for Danny Wolf",
-    "Add Quentin Grimes for Buddy Hield"
+    "Move Zion Williamson to IR",
+    "Move Zach LaVine to IR",
+    "Add Neemias Queta",
+    "Add Kel'el Ware",
+    "Add Brayden Burries for Tristan da Silva",
+    "Add Daniss Jenkins for Buddy Hield",
+    "Add Tari Eason for Anfernee Simons",
+    "Add Quentin Grimes for Mo Bamba"
    ]
   },
   {
@@ -74,22 +80,29 @@
    "effort": "1 to 3 adds a day",
    "is_control": false,
    "week": {
-    "cats_won": 9.0,
-    "days": 5
+    "cats_won": null,
+    "days": 0
    },
    "season": {
     "weeks": 4,
     "live_weeks": 2,
-    "avg_cats_won": 8.12,
-    "edge": 0.0,
-    "confidence": 0.69,
-    "smooth_edge": 0.504,
+    "avg_cats_won": 6.75,
+    "edge": -0.62,
+    "confidence": 0.652,
+    "smooth_edge": 0.344,
     "worst_week": -5.0
    },
-   "adds_per_day": 1.84,
-   "status": "testing",
+   "adds_per_day": 1.79,
+   "status": "behind",
    "today": [
-    "Drop Nic Claxton, then move Dejounte Murray off IR"
+    "Move Zion Williamson to IR",
+    "Move Zach LaVine to IR",
+    "Add Quentin Grimes",
+    "Add Kel'el Ware",
+    "Add P.J. Washington for Tristan da Silva",
+    "Add De'Andre Hunter for Buddy Hield",
+    "Add Daniss Jenkins for Anfernee Simons",
+    "Add Tari Eason for Mo Bamba"
    ]
   },
   {
@@ -99,25 +112,26 @@
    "effort": "About 2 adds a day",
    "is_control": false,
    "week": {
-    "cats_won": 3.0,
-    "days": 5
+    "cats_won": null,
+    "days": 0
    },
    "season": {
     "weeks": 4,
     "live_weeks": 2,
-    "avg_cats_won": 8.62,
-    "edge": 0.5,
-    "confidence": 0.997,
-    "smooth_edge": 0.356,
-    "worst_week": 0.0
+    "avg_cats_won": 7.62,
+    "edge": 0.25,
+    "confidence": 0.929,
+    "smooth_edge": 0.217,
+    "worst_week": -1.0
    },
-   "adds_per_day": 1.42,
-   "status": "trails_active",
+   "adds_per_day": 1.41,
+   "status": "ahead",
    "today": [
-    "Drop Danny Wolf, then move Dejounte Murray off IR",
-    "Move Dejounte Murray to IR",
+    "Move Zion Williamson to IR",
+    "Move Zach LaVine to IR",
     "Add Quentin Grimes",
-    "Spot B: add Klay Thompson"
+    "Add Peyton Watson",
+    "Spot B: add Kel'el Ware for Anfernee Simons"
    ]
   },
   {
@@ -127,17 +141,17 @@
    "effort": "1 to 3 adds a week",
    "is_control": false,
    "week": {
-    "cats_won": 3.0,
-    "days": 1
+    "cats_won": null,
+    "days": 0
    },
    "season": {
     "weeks": 4,
     "live_weeks": 2,
     "avg_cats_won": 6.25,
-    "edge": -1.88,
-    "confidence": 0.094,
-    "smooth_edge": -0.862,
-    "worst_week": -5.0
+    "edge": -1.12,
+    "confidence": 0.099,
+    "smooth_edge": -0.838,
+    "worst_week": -3.0
    },
    "adds_per_day": 0.68,
    "status": "retired",
@@ -150,31 +164,32 @@
    "effort": "Under 1 add a week",
    "is_control": false,
    "week": {
-    "cats_won": 6.0,
-    "days": 5
+    "cats_won": null,
+    "days": 0
    },
    "season": {
     "weeks": 4,
     "live_weeks": 2,
-    "avg_cats_won": 6.12,
-    "edge": -2.0,
-    "confidence": 0.008,
-    "smooth_edge": -1.117,
-    "worst_week": -3.5
+    "avg_cats_won": 6.25,
+    "edge": -1.12,
+    "confidence": 0.026,
+    "smooth_edge": -0.743,
+    "worst_week": -3.0
    },
-   "adds_per_day": 0.32,
+   "adds_per_day": 0.33,
    "status": "reference",
    "today": [
-    "Drop Tristan da Silva, then move Dejounte Murray off IR",
-    "Move Dejounte Murray to IR",
-    "Add Quentin Grimes"
+    "Move Zion Williamson to IR",
+    "Move Zach LaVine to IR",
+    "Add Quentin Grimes",
+    "Add Peyton Watson"
    ]
   }
  ],
  "ready": null,
  "switch_back": null,
  "notes": [
-  "Weeks 1, 2, 3 were replayed from saved data (backtest). At most 2 backtest weeks count as evidence.",
+  "Weeks 1, 2, 3, 6 were replayed from saved data (backtest). At most 2 backtest weeks count as evidence.",
   "Limits: other managers do not react to paper moves, paper teams cannot react to late news the way the 5:03 PM check can, and paper totals will differ from your real results. These apply to every paper team equally, so the comparison stays fair."
  ]
 }
