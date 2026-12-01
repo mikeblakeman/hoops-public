@@ -1,16 +1,16 @@
 {
- "updated_ct": "2026-11-30T05:33-06:00",
+ "updated_ct": "2026-12-01T01:47-06:00",
  "control": "current",
  "active": "fill_all",
  "since": "2026-11-23",
  "rule": "A test is flagged when it has 4+ weeks of evidence (2+ live), wins 0.5+ more categories a week than the previous plan, is 90% likely to be better, not lucky, and also wins 0.5+ more a week than the plan in use.",
  "week": {
   "matchup_period": 7,
-  "days_scored": 0,
+  "days_scored": 1,
   "opponent_team_id": "3",
   "opponent": "Team 3"
  },
- "decided": "2026-11-30",
+ "decided": "2026-12-01",
  "decision_mode": "live",
  "strategies": [
   {
@@ -20,8 +20,8 @@
    "effort": "About 1 add a day",
    "is_control": true,
    "week": {
-    "cats_won": null,
-    "days": 0
+    "cats_won": 3.5,
+    "days": 1
    },
    "season": {
     "weeks": 4,
@@ -32,13 +32,11 @@
     "smooth_edge": 0.0,
     "worst_week": 0.0
    },
-   "adds_per_day": 1.0,
+   "adds_per_day": 1.02,
    "status": "control",
    "today": [
-    "Move Zion Williamson to IR",
-    "Move Zach LaVine to IR",
-    "Add Quentin Grimes",
-    "Add Peyton Watson"
+    "Drop Jordan Poole, then move Zion Williamson off IR",
+    "Add Miles Bridges for Peyton Watson"
    ]
   },
   {
@@ -48,8 +46,8 @@
    "effort": "2 to 5 adds a day",
    "is_control": false,
    "week": {
-    "cats_won": null,
-    "days": 0
+    "cats_won": 6.0,
+    "days": 1
    },
    "season": {
     "weeks": 4,
@@ -60,17 +58,15 @@
     "smooth_edge": 1.534,
     "worst_week": 0.5
    },
-   "adds_per_day": 3.23,
+   "adds_per_day": 3.3,
    "status": "proven",
    "today": [
-    "Move Zion Williamson to IR",
-    "Move Zach LaVine to IR",
-    "Add Neemias Queta",
-    "Add Kel'el Ware",
-    "Add Brayden Burries for Tristan da Silva",
-    "Add Daniss Jenkins for Buddy Hield",
-    "Add Tari Eason for Anfernee Simons",
-    "Add Quentin Grimes for Mo Bamba"
+    "Drop Jordan Poole, then move Zion Williamson off IR",
+    "Add Jakob Poeltl for Brayden Burries",
+    "Add Charles Bassey for Daniss Jenkins",
+    "Add Mo Bamba for Neemias Queta",
+    "Add Miles Bridges for Quentin Grimes",
+    "Add Rui Hachimura for Kel'el Ware"
    ]
   },
   {
@@ -80,8 +76,8 @@
    "effort": "1 to 3 adds a day",
    "is_control": false,
    "week": {
-    "cats_won": null,
-    "days": 0
+    "cats_won": 5.0,
+    "days": 1
    },
    "season": {
     "weeks": 4,
@@ -92,17 +88,15 @@
     "smooth_edge": 0.344,
     "worst_week": -5.0
    },
-   "adds_per_day": 1.79,
+   "adds_per_day": 1.9,
    "status": "behind",
    "today": [
-    "Move Zion Williamson to IR",
-    "Move Zach LaVine to IR",
-    "Add Quentin Grimes",
-    "Add Kel'el Ware",
-    "Add P.J. Washington for Tristan da Silva",
-    "Add De'Andre Hunter for Buddy Hield",
-    "Add Daniss Jenkins for Anfernee Simons",
-    "Add Tari Eason for Mo Bamba"
+    "Drop Jordan Poole, then move Zion Williamson off IR",
+    "Add Miles Bridges for P.J. Washington",
+    "Add Brook Lopez for De'Andre Hunter",
+    "Add Jonathan Kuminga for Daniss Jenkins",
+    "Add Rui Hachimura for Quentin Grimes",
+    "Add Jakob Poeltl for Kel'el Ware"
    ]
   },
   {
@@ -112,8 +106,8 @@
    "effort": "About 2 adds a day",
    "is_control": false,
    "week": {
-    "cats_won": null,
-    "days": 0
+    "cats_won": 7.0,
+    "days": 1
    },
    "season": {
     "weeks": 4,
@@ -124,14 +118,12 @@
     "smooth_edge": 0.217,
     "worst_week": -1.0
    },
-   "adds_per_day": 1.41,
+   "adds_per_day": 1.45,
    "status": "ahead",
    "today": [
-    "Move Zion Williamson to IR",
-    "Move Zach LaVine to IR",
-    "Add Quentin Grimes",
-    "Add Peyton Watson",
-    "Spot B: add Kel'el Ware for Anfernee Simons"
+    "Drop Jordan Poole, then move Zion Williamson off IR",
+    "Add Tre Jones for Peyton Watson",
+    "Spot B: add Miles Bridges for Kel'el Ware"
    ]
   },
   {
@@ -164,8 +156,8 @@
    "effort": "Under 1 add a week",
    "is_control": false,
    "week": {
-    "cats_won": null,
-    "days": 0
+    "cats_won": 3.5,
+    "days": 1
    },
    "season": {
     "weeks": 4,
@@ -176,13 +168,10 @@
     "smooth_edge": -0.743,
     "worst_week": -3.0
    },
-   "adds_per_day": 0.33,
+   "adds_per_day": 0.38,
    "status": "reference",
    "today": [
-    "Move Zion Williamson to IR",
-    "Move Zach LaVine to IR",
-    "Add Quentin Grimes",
-    "Add Peyton Watson"
+    "Drop Jordan Poole, then move Zion Williamson off IR"
    ]
   }
  ],
