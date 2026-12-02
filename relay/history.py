@@ -74,6 +74,23 @@ def save_proj(snap, day):
     return True
 
 
+def save_injury(snap, day):
+    """Keep each player's injury status as it stood before the day's games (first run of the day). Lets the
+    playing-time rate (relay.matchup.play_rates) tell a healthy player who sat from an injured one. Started Dec 2
+    2026; earlier days were backfilled from the repo's valuations.csv history."""
+    snap = Path(snap)
+    dest = snap / "history" / "injury" / f"{day}.csv"
+    if dest.exists() or not (snap / "valuations.csv").exists():
+        return False
+    dest.parent.mkdir(parents=True, exist_ok=True)
+    with dest.open("w", newline="") as fh:
+        w = csv.writer(fh)
+        w.writerow(["player_id", "injury_status"])
+        for r in rows(snap / "valuations.csv"):
+            w.writerow([r["player_id"], r.get("injury_status", "")])
+    return True
+
+
 def proj_for(snap, day):
     """(projection by player id, exact). exact=False when the day's own file was never
     saved and the current valuations stand in (slightly contaminated by later games)."""

@@ -498,6 +498,13 @@ def trade_search(D, X, top_n=6, today=None, fill=None, offers=None, accepted_tx=
                 new_mine.append(fa_best)
         return new_mine, their_new, my_drop, their_drop
 
+    def cap_blocked(ot, ra):
+        """ESPN refuses a trade that leaves either roster over the default-position cap (5 C in this league)."""
+        fa_id = fa_best["id"] if fa_best else None   # the model's generic free-agent pickup is not a real player
+        return bool(MU.cap_problems(D, [p["id"] for p in teams[me]], [p["id"] for p in ra[0] if p["id"] != fa_id])
+                    or MU.cap_problems(D, [p["id"] for p in teams[ot]],
+                                       [p["id"] for p in ra[1] if p["id"] != fa_id]))
+
     k4 = {t: keeper_four(D, pl) for t, pl in teams.items()}
 
     def keeper_info(ot, new_mine, their_new):
@@ -531,7 +538,7 @@ def trade_search(D, X, top_n=6, today=None, fill=None, offers=None, accepted_tx=
                         if not quick_fair(D, outs, give_v, get_v, floor):
                             continue
                         ra = rosters_after(ot, outs, ins)
-                        if not ra:
+                        if not ra or cap_blocked(ot, ra):
                             continue
                         # the partner also weighs his 2028 keeper four: losing a young keeper costs him extra
                         dk = keeper_four(D, ra[1])[0] - k4[ot][0]
@@ -839,8 +846,12 @@ def plan(snap, today=None, D=None, with_trades=True, with_next=True, my_roster=N
     occupant = occupant_of(D, active)
     occ_id = occupant["id"] if occupant else None
     base = [p for p in active if p["id"] != occ_id]
+    # the streaming spot holds one player at a time: a candidate must fit ESPN's default-position cap on the roster
+    # without the spot's current player
+    whole = [i for i in MU.my_roster_ids(D) if i != occ_id]
     fa_pool = [p for pid, v in D.vals.items() if v.get("status") in ("FREEAGENT", "WAIVERS")
-               for p in [mk(D, X, pid)] if p and any(avail_on(p, D.sp_dates[sp]) > 0 and MU.plays(D, p, sp) for sp in sps)]
+               for p in [mk(D, X, pid)] if p and any(avail_on(p, D.sp_dates[sp]) > 0 and MU.plays(D, p, sp) for sp in sps)
+               and not MU.cap_problems(D, whole, whole + [p["id"]])]
     gain1, obj1, top1 = candidate_gains(D, sps, base, {}, key_fn, fa_pool + ([occupant] if occupant else []))
 
     def exact(base_roster, paths, objs):

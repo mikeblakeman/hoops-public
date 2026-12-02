@@ -70,6 +70,114 @@ def Phi(x):
 # ---------------------------------------------------------------- inputs
 FREE = ("FREEAGENT", "WAIVERS")
 
+# ---------------------------------------------------------------- roster rules and playing time
+# ESPN caps how many players a roster may hold by DEFAULT position (this league: at most 5 whose default position is
+# C; eligibility does not count, so Draymond Green, a PF with C eligibility, is not one). ESPN keys positionLimits
+# by default position id (1=PG ... 5=C). Before Dec 2 2026 relay/normalize.py read those keys as lineup slots and
+# wrote {"SG": -1, "SF": -1, "PF": -1, "C": -1, "G": 5}, and nothing enforced the cap, so fill_all recommended a
+# sixth C (Aday Mara for Draymond Green) and ESPN refused the add. Old snapshots are read through LEGACY_LIMIT_KEYS.
+DEFAULT_POSITIONS = ("PG", "SG", "SF", "PF", "C")
+LEGACY_LIMIT_KEYS = {"SG": "PG", "SF": "SG", "PF": "SF", "C": "PF", "G": "C"}
+
+# Playing time. A per-game line only counts games a player played, so a big who sits healthy half the time looked
+# like a sure full game (Dec 1 2026: Clint Capela, healthy and out of Houston's rotation for 8 straight games in
+# November, and Mo Bamba both started for Mike and logged no game). `play` = the share of his team's games he
+# played while listed healthy that morning (history/injury), over the last PLAY_WINDOW_DAYS, shrunk toward 1 by
+# PLAY_PRIOR games. It scales availability everywhere (lineups, adds, forecasts, both teams). A free agent with no
+# game this season after his team has played UNPROVEN_TEAM_GAMES gets 0: his line is only a projection.
+PLAY_WINDOW_DAYS = 30
+PLAY_PRIOR = 2.0
+UNPROVEN_TEAM_GAMES = 5
+_PLAY_CACHE = {}
+
+
+def pos_caps(settings):
+    """{default position: most allowed on a roster} for every capped position (none when the league has no cap)."""
+    lim = (settings or {}).get("position_limits") or {}
+    if (settings or {}).get("position_limits_by") != "default_position":
+        lim = {LEGACY_LIMIT_KEYS.get(k, k): v for k, v in lim.items()}
+    return {k: int(v) for k, v in lim.items()
+            if k in DEFAULT_POSITIONS and isinstance(v, (int, float)) and v > 0}
+
+
+def cap_problems(D, before_ids, after_ids):
+    """Default positions where roster `after_ids` breaks ESPN's limit AND holds more of them than `before_ids` (a
+    roster already over a limit is never blamed on a move that does not add to it). [] means ESPN allows it."""
+    caps = getattr(D, "pos_caps", None) or {}
+    if not caps:
+        return []
+    dpos = getattr(D, "dpos", {}) or {}
+
+    def count(ids):
+        out = {}
+        for i in ids:
+            k = dpos.get(str(i), "")
+            out[k] = out.get(k, 0) + 1
+        return out
+    b, a = count(before_ids), count(after_ids)
+    return sorted(k for k, n in caps.items() if a.get(k, 0) > n and a.get(k, 0) > b.get(k, 0))
+
+
+def my_roster_ids(D):
+    return [r["player_id"] for r in D.roster if r["team_id"] == D.my_tid]
+
+
+def play_rates(snap, vals, sched):
+    """({player id: play rate} for players below 1, {team: games played so far}). Empty without history/injury."""
+    hist = Path(snap) / "history"
+    tot_files = sorted((hist / "totals").glob("*.csv"))
+    inj_files = {fp.stem: fp for fp in (hist / "injury").glob("*.csv")} if (hist / "injury").exists() else {}
+    if not tot_files:
+        return {}, {}
+    last = tot_files[-1].stem
+    team_gp = {}
+    for g in sched:
+        if g["date_ct"] < last:
+            team_gp[g["team"]] = team_gp.get(g["team"], 0) + 1
+    if not inj_files:
+        return {}, team_gp
+    start = (date.fromisoformat(last) - timedelta(days=PLAY_WINDOW_DAYS + 1)).isoformat()
+    tot_files = [fp for fp in tot_files if fp.stem >= start]
+    key = tuple(str(fp.resolve()) for fp in tot_files) + tuple(sorted(str(fp.resolve()) for fp in inj_files.values()))
+    if key in _PLAY_CACHE:
+        return _PLAY_CACHE[key], team_gp
+    gp = {fp.stem: {r["player_id"]: _num(r.get("GP")) for r in _rows(fp)} for fp in tot_files}
+    days = sorted(gp)
+    games = {(g["date_ct"], g["team"]) for g in sched}
+    k, n, traded = {}, {}, set()
+    for a, b in zip(days, days[1:]):
+        if date.fromisoformat(b) - date.fromisoformat(a) != timedelta(days=1) or a not in inj_files:
+            continue
+        status = {r["player_id"]: (r.get("injury_status") or "").upper() for r in _rows(inj_files[a])}
+        # a game missed while listed healthy that morning but hurt the next morning was a late injury scratch, not
+        # a coach's decision: it does not count against his playing time
+        after = {r["player_id"]: (r.get("injury_status") or "").upper() for r in _rows(inj_files[b])} \
+            if b in inj_files else {}
+        for pid, v in vals.items():
+            played = gp[b].get(pid, 0.0) - gp[a].get(pid, 0.0) >= 1
+            on_team = (a, v.get("pro_team")) in games
+            if played and not on_team:
+                traded.add(pid)          # played for another team in the window: no fair count
+                continue
+            if not on_team or status.get(pid) != "ACTIVE":
+                continue                 # no game, injured or resting by report, or unknown
+            if not played and gp[a].get(pid, 0.0) <= 0:
+                continue                 # has not debuted yet this season
+            if not played and after.get(pid, "ACTIVE") != "ACTIVE":
+                continue                 # late injury scratch
+            n[pid] = n.get(pid, 0) + 1
+            k[pid] = k.get(pid, 0) + (1 if played else 0)
+    rates = {}
+    for pid, m in n.items():
+        if pid in traded:
+            continue
+        r = (k.get(pid, 0) + PLAY_PRIOR) / (m + PLAY_PRIOR)
+        if r < 0.999:
+            rates[pid] = round(r, 3)
+    _PLAY_CACHE.clear()
+    _PLAY_CACHE[key] = rates
+    return rates, team_gp
+
 
 def scores_by_stat(comp):
     """Component totals ({PTS, REB, ..., FGA, FTA, 3PA}) as ESPN's scoreByStat dict ({stat_id: score})."""
@@ -109,6 +217,16 @@ class Data:
         cs = snap / "current_scores.json"
         self.scores = json.loads(cs.read_text()) if cs.exists() else {}
         self.cats = [i["stat"] for i in self.settings["scoring_items"]]
+        # default positions (ESPN's roster cap counts these, not eligibility) and playing-time rates
+        self.pos_caps = pos_caps(self.settings)
+        self.dpos = {r["player_id"]: r.get("pos", "") for r in _rows(snap / "players.csv") if r.get("pos")}
+        for r in self.roster:
+            if r.get("pos") and r["player_id"] not in self.dpos:
+                self.dpos[r["player_id"]] = r["pos"]
+        try:
+            self.play, self.team_gp = play_rates(snap, self.vals, self.sched)
+        except Exception:  # noqa: BLE001  a playing-time problem must never stop the brief
+            self.play, self.team_gp = {}, {}
         self.slots = []
         for s in SLOT_ORDER:
             self.slots += [s] * int(self.settings["lineup_slots"].get(s, 0))
@@ -184,7 +302,12 @@ HARD_OUT = {"OUT", "SUSPENSION", "INJURY_RESERVE"}
 
 
 def avail_on(p, d):
-    """Availability on ISO date d, using the injury report's return date when there is one."""
+    """Availability on ISO date d, using the injury report's return date when there is one, times his playing-time
+    rate (`play`, 1 when unknown)."""
+    return _avail_status(p, d) * p.get("play", 1.0)
+
+
+def _avail_status(p, d):
     st = (p.get("inj") or "").upper()
     if not st:
         return 1.0
@@ -196,15 +319,25 @@ def avail_on(p, d):
     return AVAIL.get(st, 1.0)
 
 
+def play_rate(D, pid, v):
+    """Playing-time rate for a valuations row: 0 for an unproven free agent, else the measured rate (1 unknown)."""
+    if v.get("status") in FREE and _num(v.get("season_gp")) <= 0 \
+            and (getattr(D, "team_gp", {}) or {}).get(v.get("pro_team"), 0) >= UNPROVEN_TEAM_GAMES:
+        return 0.0
+    return (getattr(D, "play", {}) or {}).get(str(pid), 1.0)
+
+
 def make_player(D, pid, slot=None):
     v = D.vals.get(str(pid))
     if not v:
         return unvalued_player(D, pid, slot)
     inj = v.get("injury_status") or ""
+    play = play_rate(D, pid, v)
     return {"id": str(pid), "name": v["name"], "team": v["pro_team"],
             "pos": set((v.get("eligible") or "").split("/")) - {""},
-            "eligible": v.get("eligible") or "", "line": calibrated(D, player_line(v)),
-            "avail": availability(inj), "inj": inj if inj not in ("ACTIVE", "NORMAL") else "",
+            "eligible": v.get("eligible") or "", "dpos": (getattr(D, "dpos", {}) or {}).get(str(pid), ""),
+            "line": calibrated(D, player_line(v)), "play": play,
+            "avail": availability(inj) * play, "inj": inj if inj not in ("ACTIVE", "NORMAL") else "",
             "value": _num(v.get("value"), -99), "rank": int(_num(v.get("rank"), 999)),
             "slot": slot, "status": v.get("status"), "ret": getattr(D, "ret", {}).get(str(pid), "")}
 
@@ -220,7 +353,8 @@ def unvalued_player(D, pid, slot=None):
         return None
     elig = (r.get("eligible") or r.get("pos") or "").replace(",", "/")
     return {"id": str(pid), "name": r.get("name") or str(pid), "team": r.get("pro_team") or "FA",
-            "pos": set(elig.split("/")) - {""}, "eligible": elig, "line": player_line({}), "avail": 0.0, "inj": "",
+            "pos": set(elig.split("/")) - {""}, "eligible": elig, "dpos": r.get("pos") or "",
+            "line": player_line({}), "avail": 0.0, "inj": "",
             "value": -99.0, "rank": 999, "slot": slot if slot is not None else r.get("slot"), "status": "ONTEAM",
             "ret": "", "unvalued": True}
 
@@ -942,7 +1076,10 @@ def build(snap, today=None, n_fa=60, n_moves=5, max_fills=4, D=None, with_trades
     roster_f, base_f, pool = list(mine), base_exp, list(fa)
     for via_ir in spots:
         scored = []
+        ids_f = [p["id"] for p in roster_f]
         for x in pool:
+            if cap_problems(D, ids_f, ids_f + [x["id"]]):
+                continue                 # ESPN refuses it: one more than the league allows at his default position
             O2, _, _ = outlook(D, roster_f + [x], opp_sim, sps, key, cur_m, cur_o, True)
             scored.append((sum(o["p"] for o in O2.values()) - base_f, x))
         scored.sort(key=lambda t: -t[0])
@@ -967,6 +1104,8 @@ def build(snap, today=None, n_fa=60, n_moves=5, max_fills=4, D=None, with_trades
         best = None
         for d in drops:
             roster2 = [p for p in mine if p is not d] + [x]
+            if cap_problems(D, [p["id"] for p in mine], [p["id"] for p in roster2]):
+                continue
             O2, _, _ = outlook(D, roster2, opp_sim, sps, key, cur_m, cur_o, True)
             gain = sum(o["p"] for o in O2.values()) - base_exp
             if best is None or gain > best[0]:
@@ -1073,6 +1212,8 @@ def _r(x, c):
 def _pinfo(p, O, slot=None, game=None, mv=None, why=None):
     d = {"id": p["id"], "name": p["name"], "team": p["team"], "pos": p["eligible"], "inj": p["inj"],
          "rank": p["rank"]}
+    if p.get("play", 1.0) < 0.999:
+        d["play"] = round(p["play"], 2)   # share of healthy team games he played lately (relay.matchup.play_rates)
     if slot:
         d["slot"] = slot
     if game:

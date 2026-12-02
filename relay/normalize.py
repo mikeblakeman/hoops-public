@@ -58,8 +58,12 @@ def settings_summary(league):
         "lineup_lock": roster.get("lineupLocktimeType"),
         "roster_lock": roster.get("rosterLocktimeType"),
         "move_limit": roster.get("moveLimit"),
-        "position_limits": {SLOT_MAP.get(int(k), k): v
+        # ESPN keys positionLimits by DEFAULT position id (1=PG ... 5=C), not by lineup slot. Read as slots before
+        # Dec 2 2026, this league's "at most 5 default-position C" was written as "G": 5 (relay.matchup.pos_caps
+        # still reads those old snapshots).
+        "position_limits": {DEFAULT_POS_MAP.get(int(k), k): v
                             for k, v in (roster.get("positionLimits", {}) or {}).items() if v},
+        "position_limits_by": "default_position",
         "acquisition": {
             "season_limit": acq.get("acquisitionLimit"),
             "matchup_limit": acq.get("matchupAcquisitionLimit"),

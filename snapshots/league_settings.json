@@ -95,12 +95,13 @@
   "roster_lock": "FIRSTGAME_SCORINGPERIOD",
   "move_limit": -1,
   "position_limits": {
+    "PG": -1,
     "SG": -1,
     "SF": -1,
     "PF": -1,
-    "C": -1,
-    "G": 5
+    "C": 5
   },
+  "position_limits_by": "default_position",
   "acquisition": {
     "season_limit": -1,
     "matchup_limit": -1.0,

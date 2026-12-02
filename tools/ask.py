@@ -166,6 +166,10 @@ class Ctx:
             if n > cap:
                 self.notes.append(f"That leaves {n} active players; ESPN allows {cap}, so someone must be dropped "
                                   "first. Pass --dropped NAME for the player you cut.")
+        over = MU.cap_problems(self.D, [], MU.my_roster_ids(self.D))
+        if over:
+            self.notes.append(f"That roster has more than {self.D.pos_caps[over[0]]} players with default position "
+                              f"{over[0]}; ESPN refuses it. Pass --dropped NAME for the {over[0]} you cut.")
         self._auto_activate()
 
     def _auto_activate(self):
@@ -502,9 +506,19 @@ def cmd_fa(C, a, exclude=(), title=None, drop=None, why=None):
     if drop is None and why is None:
         drop, why = drop_choice(C, S, a)
     pool = fa_pool(C, S, day_only=not a.week, pos=a.pos, exclude=exclude)
+    # ESPN's default-position cap (5 C in this league): leave out adds it would refuse with this drop
+    ids = MU.my_roster_ids(C.D)
+    after = [i for i in ids if not drop or i != drop["id"]]
+    blocked = [x for x in pool if MU.cap_problems(C.D, ids, after + [x["id"]])]
+    pool = [x for x in pool if x not in blocked]
     keep, ranked = compare(C, S, drop, pool)
     out = [C.data_line(), matchup_line(C, S),
            title or f"Best adds for {day_label(C.day.isoformat())} {why} (keeping everyone: {keep:.2f} of 12):"]
+    if blocked:
+        caps = MU.cap_problems(C.D, ids, after + [blocked[0]["id"]])
+        out.append(f"Left out {len(blocked)} player(s) ESPN would refuse: you would have more than "
+                   f"{C.D.pos_caps[caps[0]]} with default position {caps[0]}. To add one, drop a {caps[0]} "
+                   f"(--for NAME).")
     for i, (g, x) in enumerate(ranked[:a.n], 1):
         out.append(cand_line(C, S, i, g, x))
     if not ranked:

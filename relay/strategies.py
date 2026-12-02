@@ -173,36 +173,53 @@ def _fill(ctx, protected, smart):
         st, _, free = MU.assign(playing(roster), D.slots, key, True)
         if not free:
             break
-        # free agents who would actually take an open slot today, best first
+        need_drop = sum(1 for p in roster if p["slot"] != "IR") >= cap_active
+        idle = [p for p in churnable(roster, protected) if not (p["avail"] > 0 and MU.plays(D, p, sp0))]
+        idle.sort(key=lambda p: (games_left(D, p, sps), p["value"]))
+        ids = [_id(p) for p in roster]
+
+        def drop_for(x):
+            """(legal, drop): the usual idle drop, but ESPN's default-position cap must hold after the move, so a
+            sixth C needs an idle C going out (Dec 2 2026: Aday Mara for Draymond Green was refused)."""
+            if not need_drop and not MU.cap_problems(D, ids, ids + [_id(x)]):
+                return True, None
+            for d in idle:
+                if not MU.cap_problems(D, ids, [i for i in ids if i != _id(d)] + [_id(x)]):
+                    return True, d
+            return False, None
+
+        # free agents who would actually take an open slot today and that ESPN would accept, best first
         fits = []
         for x in pool:
             if x in adds:
                 continue
             st2, _, _ = MU.assign(playing(roster) + [x], D.slots, key, True)
             if len(st2) > len(st):
-                fits.append(x)
-                if len(fits) >= (8 if smart else 1 + 4 * BACKUPS):   # spares: later adds and other adds' backups use some
-                    break
+                ok, d = drop_for(x)
+                if ok:
+                    fits.append((x, d))
+                    if len(fits) >= (8 if smart else 1 + 4 * BACKUPS):   # spares: later adds and other adds' backups
+                        break
         if not fits:
             break
-        drop = None
-        if sum(1 for p in roster if p["slot"] != "IR") >= cap_active:
-            idle = [p for p in churnable(roster, protected) if not (p["avail"] > 0 and MU.plays(D, p, sp0))]
-            idle.sort(key=lambda p: (games_left(D, p, sps), p["value"]))
-            if not idle:
-                break
-            drop = idle[0]
-        r0 = [p for p in roster if p is not drop]
+
+        def legal_with(y, d):
+            after = [i for i in ids if d is None or i != _id(d)] + [_id(y)]
+            return not MU.cap_problems(D, ids, after)
+
         if smart:
-            scored = sorted(((exp(r0 + [x]) - base, x) for x in fits), key=lambda t: -t[0])
-            gain, x = scored[0]
+            scored = sorted(((exp([p for p in roster if p is not d] + [x]) - base, x, d) for x, d in fits),
+                            key=lambda t: -t[0])
+            gain, x, drop = scored[0]
             if gain < SMART_MIN_GAIN:
                 notes.append(f"no add gains {SMART_MIN_GAIN:.2f}+ (best {x['name']} {gain:+.3f})")
                 break
             base += gain
-            alts = [y for _g, y in scored[1:]]
+            alts = [y for _g, y, _d in scored[1:] if legal_with(y, drop)]
         else:
-            x, alts = fits[0], fits[1:]
+            x, drop = fits[0]
+            alts = [y for y, _d in fits[1:] if legal_with(y, drop)]   # a backup goes in with the same drop
+        r0 = [p for p in roster if p is not drop]
         backups[_id(x)] = [_id(y) for y in alts]
         roster = r0 + [x]
         adds.append(x)
