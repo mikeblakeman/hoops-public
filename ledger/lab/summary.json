@@ -1,16 +1,16 @@
 {
- "updated_ct": "2026-12-02T00:11-06:00",
+ "updated_ct": "2026-12-03T03:05-06:00",
  "control": "current",
  "active": "fill_all",
  "since": "2026-11-23",
  "rule": "A test is flagged when it has 4+ weeks of evidence (2+ live), wins 0.5+ more categories a week than the previous plan, is 90% likely to be better, not lucky, and also wins 0.5+ more a week than the plan in use.",
  "week": {
   "matchup_period": 7,
-  "days_scored": 2,
+  "days_scored": 3,
   "opponent_team_id": "3",
   "opponent": "Team 3"
  },
- "decided": "2026-12-02",
+ "decided": "2026-12-03",
  "decision_mode": "live",
  "strategies": [
   {
@@ -20,8 +20,8 @@
    "effort": "About 1 add a day",
    "is_control": true,
    "week": {
-    "cats_won": 3.0,
-    "days": 2
+    "cats_won": 5.0,
+    "days": 3
    },
    "season": {
     "weeks": 4,
@@ -35,7 +35,7 @@
    "adds_per_day": 1.02,
    "status": "control",
    "today": [
-    "Add Kevin Porter Jr. for Miles Bridges"
+    "Add Peyton Watson for Kevin Porter Jr."
    ]
   },
   {
@@ -45,8 +45,8 @@
    "effort": "2 to 5 adds a day",
    "is_control": false,
    "week": {
-    "cats_won": 9.0,
-    "days": 2
+    "cats_won": 10.0,
+    "days": 3
    },
    "season": {
     "weeks": 4,
@@ -57,11 +57,14 @@
     "smooth_edge": 1.534,
     "worst_week": 0.5
    },
-   "adds_per_day": 3.34,
+   "adds_per_day": 3.31,
    "status": "proven",
    "today": [
-    "Add Aday Mara for Charles Bassey",
-    "Add Maxime Raynaud for Tari Eason"
+    "Add Tre Jones for Jakob Poeltl",
+    "Add Pelle Larsson for Maxime Raynaud",
+    "Add Klay Thompson for Aday Mara",
+    "Add Peyton Watson for Miles Bridges",
+    "Add Buddy Hield for Rui Hachimura"
    ]
   },
   {
@@ -71,8 +74,8 @@
    "effort": "1 to 3 adds a day",
    "is_control": false,
    "week": {
-    "cats_won": 10.0,
-    "days": 2
+    "cats_won": 11.5,
+    "days": 3
    },
    "season": {
     "weeks": 4,
@@ -83,9 +86,16 @@
     "smooth_edge": 0.344,
     "worst_week": -5.0
    },
-   "adds_per_day": 1.98,
+   "adds_per_day": 1.93,
    "status": "behind",
-   "today": []
+   "today": [
+    "Add Scoot Henderson for Jakob Poeltl",
+    "Add Meleek Thomas for Tari Eason",
+    "Add Peyton Watson for Jonathan Kuminga",
+    "Add Cam Thomas for Miles Bridges",
+    "Add Sam Merrill for Rui Hachimura",
+    "Add Jaylon Tyson for Brook Lopez"
+   ]
   },
   {
    "id": "two_spots",
@@ -94,8 +104,8 @@
    "effort": "About 2 adds a day",
    "is_control": false,
    "week": {
-    "cats_won": 4.5,
-    "days": 2
+    "cats_won": 6.0,
+    "days": 3
    },
    "season": {
     "weeks": 4,
@@ -106,11 +116,11 @@
     "smooth_edge": 0.217,
     "worst_week": -1.0
    },
-   "adds_per_day": 1.46,
+   "adds_per_day": 1.48,
    "status": "ahead",
    "today": [
-    "Add Kevin Porter Jr. for Tre Jones",
-    "Spot B: add Grayson Allen for Miles Bridges"
+    "Add Peyton Watson for Kevin Porter Jr.",
+    "Spot B: add Klay Thompson for Grayson Allen"
    ]
   },
   {
@@ -143,8 +153,8 @@
    "effort": "Under 1 add a week",
    "is_control": false,
    "week": {
-    "cats_won": 2.5,
-    "days": 2
+    "cats_won": 5.5,
+    "days": 3
    },
    "season": {
     "weeks": 4,
@@ -155,7 +165,7 @@
     "smooth_edge": -0.743,
     "worst_week": -3.0
    },
-   "adds_per_day": 0.37,
+   "adds_per_day": 0.36,
    "status": "reference",
    "today": []
   }
