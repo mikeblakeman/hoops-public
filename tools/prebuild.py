@@ -17,6 +17,7 @@ Writes to <out_dir>:
                     ("hold:<player id>"), so a news-driven change needs no code to redraw the lineup card.
   call_values.csv     realized per-game value for every player over 1, 7 and 14 days from each recent start
                       date, plus call_values_meta.json (replacement value), for grading expert calls by lookup.
+  season.json         the Season Overview page's data (relay/season.py).
   status.json         what was built and any errors.
 
 Built from the PUBLIC snapshot copy, so team names come out as "Team <id>" and "My team"; the scheduled task
@@ -163,6 +164,22 @@ def call_values(snap, out):
     return n
 
 
+def season_doc(snap, out, now):
+    """prebuilt/season.json: the season overview (relay/season.py), built from the public snapshot copy."""
+    from relay import season
+    lab = snap.parent / "ledger" / "lab" / "summary.json"
+    if not lab.exists():
+        lab = ROOT / "ledger" / "lab" / "summary.json"
+    try:
+        doc = season.build(snap, lab)
+    except season.NotReady as e:
+        return {"skipped": str(e), "model_error": None}
+    doc = dict({"built_ct": now.isoformat(timespec="minutes")}, **doc)
+    (out / "season.json").write_text(json.dumps(doc, separators=(",", ":")))
+    return {"through_week": doc["through_week"], "live_week": doc["live_week"], "model": doc["model"]["type"],
+            "model_error": doc["model"]["error"], "match_rate": doc["validation"]["match_rate"]}
+
+
 def main(snap, out, now=None):
     snap, out = Path(snap), Path(out)
     out.mkdir(parents=True, exist_ok=True)
@@ -184,6 +201,13 @@ def main(snap, out, now=None):
         status["call_values_rows"] = call_values(snap, out)
     except Exception:
         status["errors"].append(f"call_values: {traceback.format_exc(limit=3)}")
+    try:
+        status["season"] = season_doc(snap, out, now)
+        if status["season"]["model_error"]:
+            status["errors"].append(f"season: engine projection failed, used the fallback: "
+                                    f"{status['season']['model_error']}")
+    except Exception:  # the season page must never block the mirror or the briefs
+        status["errors"].append(f"season: {traceback.format_exc(limit=3)}")
     (out / "status.json").write_text(json.dumps(status, indent=1))
     return status
 
