@@ -1,8 +1,8 @@
 {
- "date": "2026-12-07",
+ "date": "2026-12-08",
  "kind": "prelock",
- "generated_ct": "2026-12-07T23:45-06:00",
- "data_run_ct": "2026-12-07T23:43-06:00",
+ "generated_ct": "2026-12-08T00:17-06:00",
+ "data_run_ct": "2026-12-08T00:16-06:00",
  "headline": "",
  "summary": "",
  "matchup": {
@@ -11,7 +11,7 @@
    "start": "2026-12-07",
    "end": "2026-12-13",
    "source": "espn/inferred:allstar",
-   "days_left": 7,
+   "days_left": 6,
    "playoffs": false
   },
   "in_progress": false,
@@ -24,396 +24,341 @@
    "name": "Team 8",
    "owners": ""
   },
-  "expected_cats": 10.45,
+  "expected_cats": 9.05,
   "player_games_left": {
-   "mine": 44.3,
-   "theirs": 28.3
+   "mine": 30.1,
+   "theirs": 26.2
   },
   "categories": [
    {
     "cat": "FT%",
-    "mine": 0.775,
-    "theirs": 0.785,
+    "mine": 0.782,
+    "theirs": 0.784,
     "now_mine": null,
     "now_theirs": null,
-    "p": 0.443,
+    "p": 0.487,
     "label": "toss-up",
-    "weight": 5.65261,
-    "att_mine": 152.2
+    "weight": 5.25577,
+    "att_mine": 117.1
    },
    {
     "cat": "3PT%",
-    "mine": 0.368,
-    "theirs": 0.345,
+    "mine": 0.363,
+    "theirs": 0.35,
     "now_mine": null,
     "now_theirs": null,
-    "p": 0.622,
-    "label": "favored",
-    "weight": 5.06862,
-    "att_mine": 167.2
+    "p": 0.563,
+    "label": "toss-up",
+    "weight": 4.79085,
+    "att_mine": 122.4
    },
    {
     "cat": "DD",
-    "mine": 7.4,
-    "theirs": 3.9,
+    "mine": 5.8,
+    "theirs": 3.6,
     "now_mine": 0.0,
     "now_theirs": 0.0,
-    "p": 0.908,
-    "label": "safe",
-    "weight": 0.06344,
+    "p": 0.84,
+    "label": "favored",
+    "weight": 0.10672,
     "att_mine": null
    },
    {
     "cat": "REB",
-    "mine": 231.2,
-    "theirs": 154.7,
+    "mine": 159.5,
+    "theirs": 144.1,
     "now_mine": 0.0,
     "now_theirs": 0.0,
-    "p": 1.0,
-    "label": "safe",
-    "weight": 5e-05,
+    "p": 0.78,
+    "label": "favored",
+    "weight": 0.0148,
     "att_mine": null
    },
    {
     "cat": "FGM",
-    "mine": 235.7,
-    "theirs": 160.9,
+    "mine": 173.1,
+    "theirs": 143.8,
     "now_mine": 0.0,
     "now_theirs": 0.0,
-    "p": 0.999,
+    "p": 0.92,
     "label": "safe",
-    "weight": 9e-05,
+    "weight": 0.00713,
     "att_mine": null
    },
    {
     "cat": "FTM",
-    "mine": 118.0,
-    "theirs": 72.0,
+    "mine": 91.6,
+    "theirs": 64.1,
     "now_mine": 0.0,
     "now_theirs": 0.0,
-    "p": 0.994,
+    "p": 0.946,
     "label": "safe",
-    "weight": 0.00092,
+    "weight": 0.0064,
     "att_mine": null
    },
    {
     "cat": "PTS",
-    "mine": 651.4,
-    "theirs": 433.1,
+    "mine": 482.4,
+    "theirs": 388.6,
     "now_mine": 0.0,
     "now_theirs": 0.0,
-    "p": 1.0,
+    "p": 0.95,
     "label": "safe",
-    "weight": 1e-05,
+    "weight": 0.00181,
     "att_mine": null
    },
    {
     "cat": "BLK",
-    "mine": 34.4,
-    "theirs": 18.1,
+    "mine": 24.3,
+    "theirs": 16.2,
     "now_mine": 0.0,
     "now_theirs": 0.0,
-    "p": 0.984,
+    "p": 0.88,
     "label": "safe",
-    "weight": 0.00534,
+    "weight": 0.02875,
     "att_mine": null
    },
    {
     "cat": "3PM",
-    "mine": 61.5,
-    "theirs": 39.4,
+    "mine": 44.5,
+    "theirs": 37.1,
     "now_mine": 0.0,
     "now_theirs": 0.0,
-    "p": 0.981,
-    "label": "safe",
-    "weight": 0.00437,
+    "p": 0.779,
+    "label": "favored",
+    "weight": 0.03085,
     "att_mine": null
    },
    {
     "cat": "STL",
-    "mine": 46.4,
-    "theirs": 33.1,
+    "mine": 32.4,
+    "theirs": 30.0,
     "now_mine": 0.0,
     "now_theirs": 0.0,
-    "p": 0.931,
-    "label": "safe",
-    "weight": 0.01475,
+    "p": 0.617,
+    "label": "favored",
+    "weight": 0.04766,
     "att_mine": null
    },
    {
     "cat": "AST",
-    "mine": 151.4,
-    "theirs": 117.9,
+    "mine": 117.0,
+    "theirs": 106.5,
     "now_mine": 0.0,
     "now_theirs": 0.0,
-    "p": 0.955,
-    "label": "safe",
-    "weight": 0.00478,
+    "p": 0.716,
+    "label": "favored",
+    "weight": 0.01835,
     "att_mine": null
    },
    {
     "cat": "FG%",
-    "mine": 0.492,
-    "theirs": 0.476,
+    "mine": 0.486,
+    "theirs": 0.477,
     "now_mine": null,
     "now_theirs": null,
-    "p": 0.637,
-    "label": "favored",
-    "weight": 8.21812,
-    "att_mine": 479.5
+    "p": 0.569,
+    "label": "toss-up",
+    "weight": 7.7989,
+    "att_mine": 355.9
    }
   ],
-  "trend": []
+  "trend": [
+   {
+    "date": "2026-12-07",
+    "expected_cats": 10.45,
+    "p": {
+     "FT%": 0.443,
+     "3PT%": 0.622,
+     "DD": 0.908,
+     "REB": 1.0,
+     "FGM": 0.999,
+     "FTM": 0.994,
+     "PTS": 1.0,
+     "BLK": 0.984,
+     "3PM": 0.981,
+     "STL": 0.931,
+     "AST": 0.955,
+     "FG%": 0.637
+    }
+   },
+   {
+    "date": "2026-12-08",
+    "expected_cats": 9.05,
+    "p": {
+     "FT%": 0.487,
+     "3PT%": 0.563,
+     "DD": 0.84,
+     "REB": 0.78,
+     "FGM": 0.92,
+     "FTM": 0.946,
+     "PTS": 0.95,
+     "BLK": 0.88,
+     "3PM": 0.779,
+     "STL": 0.617,
+     "AST": 0.716,
+     "FG%": 0.569
+    }
+   }
+  ]
  },
  "actions": [
   {
+   "kind": "add",
+   "text": "Add Julian Champagnie (SAS), drop Jalen Slawson.",
+   "why": "Fill every slot strategy (approved 2026-11-23): fills an empty lineup slot today. If he is taken: Baylor Scheierman (BOS), Taylor Hendricks (MEM), Sam Hauser (BOS).",
+   "player_id": "4592479",
+   "backups": [
+    {
+     "id": "4593841",
+     "name": "Baylor Scheierman",
+     "team": "BOS",
+     "gain": null
+    },
+    {
+     "id": "4684806",
+     "name": "Taylor Hendricks",
+     "team": "MEM",
+     "gain": null
+    },
+    {
+     "id": "4065804",
+     "name": "Sam Hauser",
+     "team": "BOS",
+     "gain": null
+    }
+   ]
+  },
+  {
+   "kind": "add",
+   "text": "Add Jaylen Wells (MEM), drop Draymond Green.",
+   "why": "Fill every slot strategy (approved 2026-11-23): fills an empty lineup slot today. If he is taken: Kris Murray (MEM), Corey Kispert (ATL).",
+   "player_id": "5112087",
+   "backups": [
+    {
+     "id": "4594326",
+     "name": "Kris Murray",
+     "team": "MEM",
+     "gain": null
+    },
+    {
+     "id": "4280151",
+     "name": "Corey Kispert",
+     "team": "ATL",
+     "gain": null
+    }
+   ]
+  },
+  {
+   "kind": "add",
+   "text": "Add Javon Small (MEM), drop Nic Claxton.",
+   "why": "Fill every slot strategy (approved 2026-11-23): fills an empty lineup slot today. If he is taken: Mitchell Robinson (BOS), Luke Kornet (SAS), Jordan Walsh (BOS).",
+   "player_id": "4781746",
+   "backups": [
+    {
+     "id": "4351852",
+     "name": "Mitchell Robinson",
+     "team": "BOS",
+     "gain": null
+    },
+    {
+     "id": "3064560",
+     "name": "Luke Kornet",
+     "team": "SAS",
+     "gain": null
+    },
+    {
+     "id": "4683689",
+     "name": "Jordan Walsh",
+     "team": "BOS",
+     "gain": null
+    }
+   ]
+  },
+  {
+   "kind": "add",
+   "text": "Add Isaiah Stewart (MEM), drop Charles Bassey.",
+   "why": "Fill every slot strategy (approved 2026-11-23): fills an empty lineup slot today. If he is taken: Zuby Ejiofor (ATL).",
+   "player_id": "4432810",
+   "backups": [
+    {
+     "id": "5106262",
+     "name": "Zuby Ejiofor",
+     "team": "ATL",
+     "gain": null
+    }
+   ]
+  },
+  {
+   "kind": "add",
+   "text": "Add Kingston Flemings (ATL), drop Collin Murray-Boyles.",
+   "why": "Fill every slot strategy (approved 2026-11-23): fills an empty lineup slot today. If he is taken: Hugo Gonzalez (BOS).",
+   "player_id": "5149077",
+   "backups": [
+    {
+     "id": "5175647",
+     "name": "Hugo Gonzalez",
+     "team": "BOS",
+     "gain": null
+    }
+   ]
+  },
+  {
+   "kind": "add",
+   "text": "Add Keldon Johnson (SAS), drop De'Anthony Melton.",
+   "why": "Fill every slot strategy (approved 2026-11-23): fills an empty lineup slot today. If he is taken: Carter Bryant (SAS).",
+   "player_id": "4395723",
+   "backups": [
+    {
+     "id": "5061568",
+     "name": "Carter Bryant",
+     "team": "SAS",
+     "gain": null
+    }
+   ]
+  },
+  {
+   "kind": "add",
+   "text": "Add Jock Landale (ATL), drop Jakob Poeltl.",
+   "why": "Fill every slot strategy (approved 2026-11-23): fills an empty lineup slot today. If he is taken: Luka Garza (BOS).",
+   "player_id": "3146557",
+   "backups": [
+    {
+     "id": "4277951",
+     "name": "Luka Garza",
+     "team": "BOS",
+     "gain": null
+    }
+   ]
+  },
+  {
    "kind": "watch",
    "text": "Plan ahead: Fill every slot picks each day's adds that morning.",
-   "why": "Light days: Tue 12/8 (2 games, 9 slots empty), Wed 12/9 (0 games, 10 slots empty), Fri 12/11 (0 games, 10 slots empty). Expect adds into the empty slots on those days. Make each add in the morning, before the day's first tip. Each day has backups in case another manager takes the planned player first.",
+   "why": "Light days: Wed 12/9 (0 games, 10 slots empty), Fri 12/11 (0 games, 10 slots empty), Sun 12/13 (6 games, 4 slots empty). Expect adds into the empty slots on those days. Make each add in the morning, before the day's first tip. Each day has backups in case another manager takes the planned player first.",
    "plan": []
   },
   {
    "kind": "watch",
-   "text": "Plan ahead: Thu 12/10: Dejounte Murray is expected back. Drop Nic Claxton, then move him off IR.",
+   "text": "Plan ahead: Thu 12/10: Dejounte Murray is expected back. Drop Javon Small, then move him off IR.",
    "why": "ESPN blocks every add while a healthy player sits on IR. Check his status that morning; if he is still out, leave him on IR.",
    "returns": "2026-12-10"
   },
   {
    "kind": "watch",
-   "text": "Plan ahead: Sun 12/13: Kawhi Leonard is expected back. Drop Charles Bassey, then move him off IR.",
+   "text": "Plan ahead: Sun 12/13: Kawhi Leonard is expected back. Drop Jaylen Wells, then move him off IR.",
    "why": "ESPN blocks every add while a healthy player sits on IR. Check his status that morning; if he is still out, leave him on IR.",
    "returns": "2026-12-13"
   },
   {
    "kind": "watch",
    "text": "2 lineup spots empty today (only 8 of your players have games).",
-   "why": "Your roster is full and no add is worth a drop today, so leave them open."
+   "why": "Your roster is full, so filling them means dropping someone. The add above is the only drop worth it today; the lineup below already includes it."
   }
  ],
  "lineup": {
-  "scoring_period": 49,
-  "date": "2026-12-07",
+  "scoring_period": 50,
+  "date": "2026-12-08",
   "starters": [
-   {
-    "id": "4395628",
-    "name": "Zion Williamson",
-    "team": "NOP",
-    "pos": "PF/C",
-    "inj": "",
-    "rank": 23,
-    "slot": "PF",
-    "opp": "GSW",
-    "tip": "19:00",
-    "home_away": "home",
-    "matchup_value": 0.063,
-    "line": {
-     "PTS": 22.6,
-     "REB": 6.12,
-     "AST": 3.26,
-     "STL": 1.24,
-     "BLK": 0.93,
-     "3PM": 0.49,
-     "DD": 0.12
-    },
-    "helps": [
-     "FG%",
-     "STL",
-     "AST"
-    ]
-   },
-   {
-    "id": "3134908",
-    "name": "Jakob Poeltl",
-    "team": "TOR",
-    "pos": "C",
-    "inj": "",
-    "rank": 91,
-    "slot": "UT",
-    "opp": "CHA",
-    "tip": "18:30",
-    "home_away": "home",
-    "matchup_value": 0.0628,
-    "line": {
-     "PTS": 10.97,
-     "REB": 7.74,
-     "AST": 2.3,
-     "STL": 0.96,
-     "BLK": 1.02,
-     "3PM": 0.0,
-     "DD": 0.31
-    },
-    "helps": [
-     "DD",
-     "STL",
-     "FG%"
-    ]
-   },
-   {
-    "id": "4397886",
-    "name": "Charles Bassey",
-    "team": "GSW",
-    "pos": "C",
-    "inj": "",
-    "rank": 165,
-    "slot": "UT",
-    "opp": "NOP",
-    "tip": "19:00",
-    "home_away": "away",
-    "matchup_value": 0.0419,
-    "line": {
-     "PTS": 9.27,
-     "REB": 6.59,
-     "AST": 1.05,
-     "STL": 0.57,
-     "BLK": 0.74,
-     "3PM": 0.0,
-     "DD": 0.2
-    },
-    "helps": [
-     "FG%",
-     "DD",
-     "STL"
-    ]
-   },
-   {
-    "id": "4066436",
-    "name": "De'Anthony Melton",
-    "team": "GSW",
-    "pos": "PG/SG",
-    "inj": "",
-    "rank": 136,
-    "slot": "PG",
-    "opp": "NOP",
-    "tip": "19:00",
-    "home_away": "away",
-    "matchup_value": 0.0412,
-    "line": {
-     "PTS": 9.83,
-     "REB": 3.73,
-     "AST": 3.64,
-     "STL": 1.63,
-     "BLK": 0.46,
-     "3PM": 2.14,
-     "DD": 0.0
-    },
-    "helps": [
-     "STL",
-     "AST",
-     "3PM"
-    ]
-   },
-   {
-    "id": "5093267",
-    "name": "Collin Murray-Boyles",
-    "team": "TOR",
-    "pos": "PF",
-    "inj": "",
-    "rank": 141,
-    "slot": "UT",
-    "opp": "CHA",
-    "tip": "18:30",
-    "home_away": "home",
-    "matchup_value": 0.0311,
-    "line": {
-     "PTS": 9.55,
-     "REB": 5.26,
-     "AST": 1.34,
-     "STL": 1.72,
-     "BLK": 1.02,
-     "3PM": 0.39,
-     "DD": 0.01
-    },
-    "helps": [
-     "STL",
-     "AST",
-     "BLK"
-    ]
-   },
-   {
-    "id": "6589",
-    "name": "Draymond Green",
-    "team": "GSW",
-    "pos": "PF/C",
-    "inj": "",
-    "rank": 235,
-    "slot": "F",
-    "opp": "NOP",
-    "tip": "19:00",
-    "home_away": "away",
-    "matchup_value": 0.0279,
-    "line": {
-     "PTS": 5.11,
-     "REB": 4.87,
-     "AST": 5.27,
-     "STL": 0.77,
-     "BLK": 0.56,
-     "3PM": 0.97,
-     "DD": 0.01
-    },
-    "helps": [
-     "AST",
-     "STL",
-     "3PM"
-    ]
-   },
-   {
-    "id": "4278067",
-    "name": "Nic Claxton",
-    "team": "CHI",
-    "pos": "C",
-    "inj": "",
-    "rank": 194,
-    "slot": "C",
-    "opp": "BKN",
-    "tip": "19:00",
-    "home_away": "home",
-    "matchup_value": 0.0259,
-    "line": {
-     "PTS": 8.7,
-     "REB": 4.97,
-     "AST": 1.82,
-     "STL": 0.57,
-     "BLK": 1.02,
-     "3PM": 0.0,
-     "DD": 0.06
-    },
-    "helps": [
-     "AST",
-     "STL",
-     "FG%"
-    ]
-   },
-   {
-    "id": "4398207",
-    "name": "Jalen Slawson",
-    "team": "IND",
-    "pos": "SF",
-    "inj": "",
-    "rank": 256,
-    "play": 0.87,
-    "slot": "SF",
-    "opp": "MIA",
-    "tip": "18:00",
-    "home_away": "home",
-    "matchup_value": 0.0219,
-    "line": {
-     "PTS": 4.82,
-     "REB": 3.54,
-     "AST": 1.34,
-     "STL": 0.57,
-     "BLK": 0.93,
-     "3PM": 0.39,
-     "DD": 0.09
-    },
-    "helps": [
-     "STL",
-     "AST",
-     "DD"
-    ]
-   }
-  ],
-  "bench": [],
-  "no_game": [
    {
     "id": "5104157",
     "name": "Victor Wembanyama",
@@ -421,22 +366,218 @@
     "pos": "C",
     "inj": "",
     "rank": 1,
-    "why": "no game",
+    "slot": "UT",
+    "opp": "MEM",
+    "tip": "20:30",
+    "home_away": "away",
+    "matchup_value": 0.7212,
     "line": {
      "PTS": 30.73,
      "REB": 11.56,
-     "AST": 3.07,
+     "AST": 3.06,
      "STL": 1.53,
      "BLK": 3.16,
      "3PM": 2.14,
-     "DD": 0.71
+     "DD": 0.72
     },
     "helps": [
-     "DD",
-     "STL",
-     "BLK"
+     "REB",
+     "BLK",
+     "FGM"
     ]
    },
+   {
+    "id": "4592479",
+    "name": "Julian Champagnie",
+    "team": "SAS",
+    "pos": "SF/PF",
+    "inj": "",
+    "rank": 130,
+    "slot": "SF",
+    "opp": "MEM",
+    "tip": "20:30",
+    "home_away": "away",
+    "matchup_value": 0.3023,
+    "line": {
+     "PTS": 10.87,
+     "REB": 4.68,
+     "AST": 1.72,
+     "STL": 0.86,
+     "BLK": 0.65,
+     "3PM": 2.62,
+     "DD": 0.07
+    },
+    "helps": [
+     "3PM",
+     "REB",
+     "STL"
+    ]
+   },
+   {
+    "id": "5112087",
+    "name": "Jaylen Wells",
+    "team": "MEM",
+    "pos": "SG/SF",
+    "inj": "",
+    "rank": 184,
+    "slot": "SG",
+    "opp": "SAS",
+    "tip": "20:30",
+    "home_away": "home",
+    "matchup_value": 0.2344,
+    "line": {
+     "PTS": 10.4,
+     "REB": 3.34,
+     "AST": 1.15,
+     "STL": 0.57,
+     "BLK": 0.28,
+     "3PM": 1.94,
+     "DD": 0.0
+    },
+    "helps": [
+     "3PM",
+     "REB",
+     "STL"
+    ]
+   },
+   {
+    "id": "4781746",
+    "name": "Javon Small",
+    "team": "MEM",
+    "pos": "PG",
+    "inj": "",
+    "rank": 238,
+    "slot": "G",
+    "opp": "SAS",
+    "tip": "20:30",
+    "home_away": "home",
+    "matchup_value": 0.2072,
+    "line": {
+     "PTS": 7.56,
+     "REB": 2.68,
+     "AST": 3.25,
+     "STL": 0.76,
+     "BLK": 0.09,
+     "3PM": 1.07,
+     "DD": 0.03
+    },
+    "helps": [
+     "AST",
+     "REB",
+     "STL"
+    ]
+   },
+   {
+    "id": "4432810",
+    "name": "Isaiah Stewart",
+    "team": "MEM",
+    "pos": "PF/C",
+    "inj": "",
+    "rank": 218,
+    "slot": "PF",
+    "opp": "SAS",
+    "tip": "20:30",
+    "home_away": "home",
+    "matchup_value": 0.2046,
+    "line": {
+     "PTS": 9.93,
+     "REB": 4.59,
+     "AST": 0.77,
+     "STL": 0.19,
+     "BLK": 1.02,
+     "3PM": 0.87,
+     "DD": 0.01
+    },
+    "helps": [
+     "REB",
+     "BLK",
+     "FGM"
+    ]
+   },
+   {
+    "id": "5149077",
+    "name": "Kingston Flemings",
+    "team": "ATL",
+    "pos": "SG/PG",
+    "inj": "",
+    "rank": 283,
+    "slot": "PG",
+    "opp": "BOS",
+    "tip": "18:00",
+    "home_away": "home",
+    "matchup_value": 0.1956,
+    "line": {
+     "PTS": 6.71,
+     "REB": 3.25,
+     "AST": 4.4,
+     "STL": 0.67,
+     "BLK": 0.28,
+     "3PM": 0.39,
+     "DD": 0.0
+    },
+    "helps": [
+     "AST",
+     "REB",
+     "STL"
+    ]
+   },
+   {
+    "id": "4395723",
+    "name": "Keldon Johnson",
+    "team": "SAS",
+    "pos": "SF/PF",
+    "inj": "",
+    "rank": 261,
+    "slot": "F",
+    "opp": "MEM",
+    "tip": "20:30",
+    "home_away": "away",
+    "matchup_value": 0.1955,
+    "line": {
+     "PTS": 8.41,
+     "REB": 4.87,
+     "AST": 1.91,
+     "STL": 0.57,
+     "BLK": 0.09,
+     "3PM": 0.58,
+     "DD": 0.03
+    },
+    "helps": [
+     "REB",
+     "AST",
+     "STL"
+    ]
+   },
+   {
+    "id": "3146557",
+    "name": "Jock Landale",
+    "team": "ATL",
+    "pos": "C",
+    "inj": "",
+    "rank": 271,
+    "slot": "C",
+    "opp": "BOS",
+    "tip": "18:00",
+    "home_away": "home",
+    "matchup_value": 0.1901,
+    "line": {
+     "PTS": 7.94,
+     "REB": 4.78,
+     "AST": 1.53,
+     "STL": 0.38,
+     "BLK": 0.46,
+     "3PM": 0.78,
+     "DD": 0.06
+    },
+    "helps": [
+     "REB",
+     "AST",
+     "3PM"
+    ]
+   }
+  ],
+  "bench": [],
+  "no_game": [
    {
     "id": "3908809",
     "name": "Donovan Mitchell",
@@ -455,8 +596,8 @@
      "DD": 0.05
     },
     "helps": [
-     "STL",
      "AST",
+     "STL",
      "3PM"
     ]
    },
@@ -472,15 +613,15 @@
      "PTS": 23.83,
      "REB": 2.96,
      "AST": 6.03,
-     "STL": 0.77,
+     "STL": 0.76,
      "BLK": 0.19,
-     "3PM": 2.24,
+     "3PM": 2.23,
      "DD": 0.05
     },
     "helps": [
      "AST",
-     "STL",
-     "3PM"
+     "3PM",
+     "FGM"
     ]
    },
    {
@@ -494,7 +635,7 @@
     "line": {
      "PTS": 17.02,
      "REB": 2.39,
-     "AST": 9.1,
+     "AST": 9.09,
      "STL": 1.15,
      "BLK": 0.09,
      "3PM": 2.53,
@@ -502,7 +643,7 @@
     },
     "helps": [
      "AST",
-     "DD",
+     "3PM",
      "STL"
     ]
    },
@@ -517,7 +658,7 @@
     "line": {
      "PTS": 18.06,
      "REB": 2.2,
-     "AST": 6.71,
+     "AST": 6.7,
      "STL": 0.67,
      "BLK": 0.09,
      "3PM": 2.43,
@@ -526,7 +667,30 @@
     "helps": [
      "AST",
      "3PM",
-     "FT%"
+     "FGM"
+    ]
+   },
+   {
+    "id": "4395628",
+    "name": "Zion Williamson",
+    "team": "NOP",
+    "pos": "PF/C",
+    "inj": "",
+    "rank": 23,
+    "why": "no game",
+    "line": {
+     "PTS": 22.6,
+     "REB": 6.12,
+     "AST": 3.25,
+     "STL": 1.24,
+     "BLK": 0.93,
+     "3PM": 0.49,
+     "DD": 0.12
+    },
+    "helps": [
+     "REB",
+     "FGM",
+     "AST"
     ]
    },
    {
@@ -540,16 +704,16 @@
     "line": {
      "PTS": 23.92,
      "REB": 10.7,
-     "AST": 2.78,
+     "AST": 2.77,
      "STL": 1.15,
      "BLK": 1.49,
      "3PM": 0.58,
      "DD": 0.65
     },
     "helps": [
+     "REB",
      "DD",
-     "STL",
-     "AST"
+     "FGM"
     ]
    }
   ],
@@ -562,18 +726,18 @@
     "inj": "OUT",
     "rank": 14,
     "line": {
-     "PTS": 23.17,
+     "PTS": 23.16,
      "REB": 6.02,
      "AST": 3.16,
      "STL": 1.82,
      "BLK": 0.56,
-     "3PM": 2.24,
+     "3PM": 2.23,
      "DD": 0.08
     },
     "helps": [
+     "REB",
      "STL",
-     "FT%",
-     "AST"
+     "3PM"
     ]
    },
    {
@@ -584,9 +748,9 @@
     "inj": "OUT",
     "rank": 75,
     "line": {
-     "PTS": 15.89,
+     "PTS": 15.88,
      "REB": 4.78,
-     "AST": 5.27,
+     "AST": 5.26,
      "STL": 1.43,
      "BLK": 0.37,
      "3PM": 1.46,
@@ -594,8 +758,8 @@
     },
     "helps": [
      "AST",
-     "STL",
-     "FT%"
+     "REB",
+     "STL"
     ]
    },
    {
@@ -615,16 +779,495 @@
      "DD": 0.0
     },
     "helps": [
-     "AST",
-     "STL",
-     "3PM"
+     "3PM",
+     "REB",
+     "AST"
     ]
    }
   ],
-  "open_slots": 2
+  "open_slots": 2,
+  "after_moves": [
+   "add Julian Champagnie for Jalen Slawson",
+   "add Jaylen Wells for Draymond Green",
+   "add Javon Small for Nic Claxton",
+   "add Isaiah Stewart for Charles Bassey",
+   "add Kingston Flemings for Collin Murray-Boyles",
+   "add Keldon Johnson for De'Anthony Melton",
+   "add Jock Landale for Jakob Poeltl"
+  ]
  },
- "moves": [],
- "alternatives": [],
+ "moves": [
+  {
+   "add": {
+    "id": "4592479",
+    "name": "Julian Champagnie",
+    "team": "SAS",
+    "pos": "SF/PF",
+    "inj": "",
+    "line": {},
+    "helps": []
+   },
+   "gain": null,
+   "games_left": 0,
+   "plays_today": true,
+   "helps": [],
+   "drop": {
+    "id": "4398207",
+    "name": "Jalen Slawson",
+    "team": "IND",
+    "pos": "SF",
+    "inj": "",
+    "line": {},
+    "helps": []
+   }
+  },
+  {
+   "add": {
+    "id": "5112087",
+    "name": "Jaylen Wells",
+    "team": "MEM",
+    "pos": "SG/SF",
+    "inj": "",
+    "line": {},
+    "helps": []
+   },
+   "gain": null,
+   "games_left": 0,
+   "plays_today": true,
+   "helps": [],
+   "drop": {
+    "id": "6589",
+    "name": "Draymond Green",
+    "team": "GSW",
+    "pos": "PF/C",
+    "inj": "",
+    "line": {},
+    "helps": []
+   }
+  },
+  {
+   "add": {
+    "id": "4781746",
+    "name": "Javon Small",
+    "team": "MEM",
+    "pos": "PG",
+    "inj": "",
+    "line": {},
+    "helps": []
+   },
+   "gain": null,
+   "games_left": 0,
+   "plays_today": true,
+   "helps": [],
+   "drop": {
+    "id": "4278067",
+    "name": "Nic Claxton",
+    "team": "CHI",
+    "pos": "C",
+    "inj": "",
+    "line": {},
+    "helps": []
+   }
+  },
+  {
+   "add": {
+    "id": "4432810",
+    "name": "Isaiah Stewart",
+    "team": "MEM",
+    "pos": "PF/C",
+    "inj": "",
+    "line": {},
+    "helps": []
+   },
+   "gain": null,
+   "games_left": 0,
+   "plays_today": true,
+   "helps": [],
+   "drop": {
+    "id": "4397886",
+    "name": "Charles Bassey",
+    "team": "GSW",
+    "pos": "C",
+    "inj": "",
+    "line": {},
+    "helps": []
+   }
+  },
+  {
+   "add": {
+    "id": "5149077",
+    "name": "Kingston Flemings",
+    "team": "ATL",
+    "pos": "SG/PG",
+    "inj": "",
+    "line": {},
+    "helps": []
+   },
+   "gain": null,
+   "games_left": 0,
+   "plays_today": true,
+   "helps": [],
+   "drop": {
+    "id": "5093267",
+    "name": "Collin Murray-Boyles",
+    "team": "TOR",
+    "pos": "PF",
+    "inj": "",
+    "line": {},
+    "helps": []
+   }
+  },
+  {
+   "add": {
+    "id": "4395723",
+    "name": "Keldon Johnson",
+    "team": "SAS",
+    "pos": "SF/PF",
+    "inj": "",
+    "line": {},
+    "helps": []
+   },
+   "gain": null,
+   "games_left": 0,
+   "plays_today": true,
+   "helps": [],
+   "drop": {
+    "id": "4066436",
+    "name": "De'Anthony Melton",
+    "team": "GSW",
+    "pos": "PG/SG",
+    "inj": "",
+    "line": {},
+    "helps": []
+   }
+  },
+  {
+   "add": {
+    "id": "3146557",
+    "name": "Jock Landale",
+    "team": "ATL",
+    "pos": "C",
+    "inj": "",
+    "line": {},
+    "helps": []
+   },
+   "gain": null,
+   "games_left": 0,
+   "plays_today": true,
+   "helps": [],
+   "drop": {
+    "id": "3134908",
+    "name": "Jakob Poeltl",
+    "team": "TOR",
+    "pos": "C",
+    "inj": "",
+    "line": {},
+    "helps": []
+   }
+  }
+ ],
+ "alternatives": [
+  {
+   "add": {
+    "id": "4593841",
+    "name": "Baylor Scheierman",
+    "team": "BOS",
+    "pos": "",
+    "inj": "",
+    "line": {},
+    "helps": []
+   },
+   "gain": null,
+   "games_left": 0,
+   "plays_today": true,
+   "helps": [],
+   "drop": {
+    "id": "4398207",
+    "name": "Jalen Slawson",
+    "team": "IND",
+    "pos": "SF",
+    "inj": "",
+    "line": {},
+    "helps": []
+   },
+   "for_add": "4592479"
+  },
+  {
+   "add": {
+    "id": "4684806",
+    "name": "Taylor Hendricks",
+    "team": "MEM",
+    "pos": "",
+    "inj": "",
+    "line": {},
+    "helps": []
+   },
+   "gain": null,
+   "games_left": 0,
+   "plays_today": true,
+   "helps": [],
+   "drop": {
+    "id": "4398207",
+    "name": "Jalen Slawson",
+    "team": "IND",
+    "pos": "SF",
+    "inj": "",
+    "line": {},
+    "helps": []
+   },
+   "for_add": "4592479"
+  },
+  {
+   "add": {
+    "id": "4065804",
+    "name": "Sam Hauser",
+    "team": "BOS",
+    "pos": "",
+    "inj": "",
+    "line": {},
+    "helps": []
+   },
+   "gain": null,
+   "games_left": 0,
+   "plays_today": true,
+   "helps": [],
+   "drop": {
+    "id": "4398207",
+    "name": "Jalen Slawson",
+    "team": "IND",
+    "pos": "SF",
+    "inj": "",
+    "line": {},
+    "helps": []
+   },
+   "for_add": "4592479"
+  },
+  {
+   "add": {
+    "id": "4594326",
+    "name": "Kris Murray",
+    "team": "MEM",
+    "pos": "",
+    "inj": "",
+    "line": {},
+    "helps": []
+   },
+   "gain": null,
+   "games_left": 0,
+   "plays_today": true,
+   "helps": [],
+   "drop": {
+    "id": "6589",
+    "name": "Draymond Green",
+    "team": "GSW",
+    "pos": "PF/C",
+    "inj": "",
+    "line": {},
+    "helps": []
+   },
+   "for_add": "5112087"
+  },
+  {
+   "add": {
+    "id": "4280151",
+    "name": "Corey Kispert",
+    "team": "ATL",
+    "pos": "",
+    "inj": "",
+    "line": {},
+    "helps": []
+   },
+   "gain": null,
+   "games_left": 0,
+   "plays_today": true,
+   "helps": [],
+   "drop": {
+    "id": "6589",
+    "name": "Draymond Green",
+    "team": "GSW",
+    "pos": "PF/C",
+    "inj": "",
+    "line": {},
+    "helps": []
+   },
+   "for_add": "5112087"
+  },
+  {
+   "add": {
+    "id": "4351852",
+    "name": "Mitchell Robinson",
+    "team": "BOS",
+    "pos": "",
+    "inj": "",
+    "line": {},
+    "helps": []
+   },
+   "gain": null,
+   "games_left": 0,
+   "plays_today": true,
+   "helps": [],
+   "drop": {
+    "id": "4278067",
+    "name": "Nic Claxton",
+    "team": "CHI",
+    "pos": "C",
+    "inj": "",
+    "line": {},
+    "helps": []
+   },
+   "for_add": "4781746"
+  },
+  {
+   "add": {
+    "id": "3064560",
+    "name": "Luke Kornet",
+    "team": "SAS",
+    "pos": "",
+    "inj": "",
+    "line": {},
+    "helps": []
+   },
+   "gain": null,
+   "games_left": 0,
+   "plays_today": true,
+   "helps": [],
+   "drop": {
+    "id": "4278067",
+    "name": "Nic Claxton",
+    "team": "CHI",
+    "pos": "C",
+    "inj": "",
+    "line": {},
+    "helps": []
+   },
+   "for_add": "4781746"
+  },
+  {
+   "add": {
+    "id": "4683689",
+    "name": "Jordan Walsh",
+    "team": "BOS",
+    "pos": "",
+    "inj": "",
+    "line": {},
+    "helps": []
+   },
+   "gain": null,
+   "games_left": 0,
+   "plays_today": true,
+   "helps": [],
+   "drop": {
+    "id": "4278067",
+    "name": "Nic Claxton",
+    "team": "CHI",
+    "pos": "C",
+    "inj": "",
+    "line": {},
+    "helps": []
+   },
+   "for_add": "4781746"
+  },
+  {
+   "add": {
+    "id": "5106262",
+    "name": "Zuby Ejiofor",
+    "team": "ATL",
+    "pos": "",
+    "inj": "",
+    "line": {},
+    "helps": []
+   },
+   "gain": null,
+   "games_left": 0,
+   "plays_today": true,
+   "helps": [],
+   "drop": {
+    "id": "4397886",
+    "name": "Charles Bassey",
+    "team": "GSW",
+    "pos": "C",
+    "inj": "",
+    "line": {},
+    "helps": []
+   },
+   "for_add": "4432810"
+  },
+  {
+   "add": {
+    "id": "5175647",
+    "name": "Hugo Gonzalez",
+    "team": "BOS",
+    "pos": "",
+    "inj": "",
+    "line": {},
+    "helps": []
+   },
+   "gain": null,
+   "games_left": 0,
+   "plays_today": true,
+   "helps": [],
+   "drop": {
+    "id": "5093267",
+    "name": "Collin Murray-Boyles",
+    "team": "TOR",
+    "pos": "PF",
+    "inj": "",
+    "line": {},
+    "helps": []
+   },
+   "for_add": "5149077"
+  },
+  {
+   "add": {
+    "id": "5061568",
+    "name": "Carter Bryant",
+    "team": "SAS",
+    "pos": "",
+    "inj": "",
+    "line": {},
+    "helps": []
+   },
+   "gain": null,
+   "games_left": 0,
+   "plays_today": true,
+   "helps": [],
+   "drop": {
+    "id": "4066436",
+    "name": "De'Anthony Melton",
+    "team": "GSW",
+    "pos": "PG/SG",
+    "inj": "",
+    "line": {},
+    "helps": []
+   },
+   "for_add": "4395723"
+  },
+  {
+   "add": {
+    "id": "4277951",
+    "name": "Luka Garza",
+    "team": "BOS",
+    "pos": "",
+    "inj": "",
+    "line": {},
+    "helps": []
+   },
+   "gain": null,
+   "games_left": 0,
+   "plays_today": true,
+   "helps": [],
+   "drop": {
+    "id": "3134908",
+    "name": "Jakob Poeltl",
+    "team": "TOR",
+    "pos": "C",
+    "inj": "",
+    "line": {},
+    "helps": []
+   },
+   "for_add": "3146557"
+  }
+ ],
  "roster_room": {
   "empty": 0,
   "via_ir": []
@@ -640,44 +1283,44 @@
     "inj": "OUT",
     "rank": 14,
     "line": {
-     "PTS": 23.17,
+     "PTS": 23.16,
      "REB": 6.02,
      "AST": 3.16,
      "STL": 1.82,
      "BLK": 0.56,
-     "3PM": 2.24,
+     "3PM": 2.23,
      "DD": 0.08
     },
     "helps": [
+     "PTS",
      "FGM",
-     "3PM",
-     "PTS"
+     "REB"
     ]
    },
    "date": "2026-12-13",
    "drop": {
-    "id": "4397886",
-    "name": "Charles Bassey",
-    "team": "GSW",
-    "pos": "C",
+    "id": "5112087",
+    "name": "Jaylen Wells",
+    "team": "MEM",
+    "pos": "SG/SF",
     "inj": "",
-    "rank": 165,
+    "rank": 184,
     "line": {
-     "PTS": 9.27,
-     "REB": 6.59,
-     "AST": 1.05,
+     "PTS": 10.4,
+     "REB": 3.34,
+     "AST": 1.15,
      "STL": 0.57,
-     "BLK": 0.74,
-     "3PM": 0.0,
-     "DD": 0.2
+     "BLK": 0.28,
+     "3PM": 1.94,
+     "DD": 0.0
     },
     "helps": [
-     "FGM",
+     "3PM",
      "PTS",
      "REB"
     ]
    },
-   "gain": 0.963,
+   "gain": 1.329,
    "blocked": false,
    "options": [],
    "short": false
@@ -691,9 +1334,9 @@
     "inj": "OUT",
     "rank": 75,
     "line": {
-     "PTS": 15.89,
+     "PTS": 15.88,
      "REB": 4.78,
-     "AST": 5.27,
+     "AST": 5.26,
      "STL": 1.43,
      "BLK": 0.37,
      "3PM": 1.46,
@@ -707,28 +1350,28 @@
    },
    "date": "2026-12-10",
    "drop": {
-    "id": "4278067",
-    "name": "Nic Claxton",
-    "team": "CHI",
-    "pos": "C",
+    "id": "4781746",
+    "name": "Javon Small",
+    "team": "MEM",
+    "pos": "PG",
     "inj": "",
-    "rank": 194,
+    "rank": 238,
     "line": {
-     "PTS": 8.7,
-     "REB": 4.97,
-     "AST": 1.82,
-     "STL": 0.57,
-     "BLK": 1.02,
-     "3PM": 0.0,
-     "DD": 0.06
+     "PTS": 7.56,
+     "REB": 2.68,
+     "AST": 3.25,
+     "STL": 0.76,
+     "BLK": 0.09,
+     "3PM": 1.07,
+     "DD": 0.03
     },
     "helps": [
+     "AST",
      "REB",
-     "BLK",
-     "AST"
+     "STL"
     ]
    },
-   "gain": 0.091,
+   "gain": 0.576,
    "blocked": false,
    "options": [],
    "short": false
@@ -737,38 +1380,10 @@
  "week": {
   "coverage": [
    {
-    "date": "2026-12-07",
-    "nba_games": 4,
-    "my_starters": 8,
-    "my_open_slots": [
-     "SG",
-     "G"
-    ],
-    "my_no_slot": [],
-    "opp_starters": 2,
-    "opp_open_slots": [
-     "SF",
-     "PF",
-     "C",
-     "G",
-     "F",
-     "UT",
-     "UT",
-     "UT"
-    ]
-   },
-   {
     "date": "2026-12-08",
     "nba_games": 2,
-    "my_starters": 1,
+    "my_starters": 8,
     "my_open_slots": [
-     "PG",
-     "SG",
-     "SF",
-     "PF",
-     "G",
-     "F",
-     "UT",
      "UT",
      "UT"
     ],
@@ -819,13 +1434,13 @@
    {
     "date": "2026-12-10",
     "nba_games": 13,
-    "my_starters": 10,
-    "my_open_slots": [],
-    "my_no_slot": [
-     "Jalen Brunson",
-     "Collin Murray-Boyles",
-     "Draymond Green"
+    "my_starters": 7,
+    "my_open_slots": [
+     "SF",
+     "F",
+     "UT"
     ],
+    "my_no_slot": [],
     "opp_starters": 10,
     "opp_open_slots": []
    },
@@ -863,10 +1478,9 @@
    {
     "date": "2026-12-12",
     "nba_games": 8,
-    "my_starters": 8,
+    "my_starters": 9,
     "my_open_slots": [
-     "SF",
-     "F"
+     "UT"
     ],
     "my_no_slot": [],
     "opp_starters": 9,
@@ -877,10 +1491,11 @@
    {
     "date": "2026-12-13",
     "nba_games": 6,
-    "my_starters": 7,
+    "my_starters": 6,
     "my_open_slots": [
      "SG",
      "G",
+     "UT",
      "UT"
     ],
     "my_no_slot": [],
@@ -895,20 +1510,20 @@
    }
   ],
   "light_days": [
-   "2026-12-08",
    "2026-12-09",
-   "2026-12-11"
+   "2026-12-11",
+   "2026-12-13"
   ],
-  "expected_cats": 8.3,
-  "banked_past_days_at_projection": false,
+  "expected_cats": 8.45,
+  "banked_past_days_at_projection": true,
   "plan_used": "daily",
   "stream_plan": {
    "occupant_now": "Jalen Slawson",
-   "expected_cats_keep": 8.3,
+   "expected_cats_keep": 8.45,
    "plans": {},
    "second_spot": null
   },
-  "plan_date": "2026-12-07",
+  "plan_date": "2026-12-08",
   "strategy": "fill_all"
  },
  "next_opponent": null,
@@ -1000,7 +1615,7 @@
      },
      {
       "cat": "FG%",
-      "delta": 0.033
+      "delta": 0.032
      },
      {
       "cat": "3PM",
@@ -1112,10 +1727,10 @@
      "young": false
     },
     "shape": "1-for-2",
-    "my_cats_per_week": 0.233,
+    "my_cats_per_week": 0.234,
     "their_cats_per_week": 0.087,
     "my_playoff_cats_per_week": 0.134,
-    "their_playoff_cats_per_week": 0.148,
+    "their_playoff_cats_per_week": 0.147,
     "my_categories": [
      {
       "cat": "FT%",
@@ -1189,7 +1804,7 @@
      },
      {
       "cat": "REB",
-      "delta": -0.08
+      "delta": -0.081
      },
      {
       "cat": "DD",
@@ -1201,7 +1816,7 @@
      },
      {
       "cat": "BLK",
-      "delta": -0.229
+      "delta": -0.23
      }
     ],
     "value_given": 8.2,
@@ -1303,9 +1918,9 @@
     },
     "shape": "2-for-2",
     "my_cats_per_week": 0.081,
-    "their_cats_per_week": 0.252,
-    "my_playoff_cats_per_week": 0.057,
-    "their_playoff_cats_per_week": 0.286,
+    "their_cats_per_week": 0.253,
+    "my_playoff_cats_per_week": 0.056,
+    "their_playoff_cats_per_week": 0.29,
     "my_categories": [
      {
       "cat": "FT%",
@@ -1325,7 +1940,7 @@
      },
      {
       "cat": "PTS",
-      "delta": -0.037
+      "delta": -0.038
      },
      {
       "cat": "FGM",
@@ -1343,7 +1958,7 @@
      },
      {
       "cat": "FGM",
-      "delta": 0.116
+      "delta": 0.117
      },
      {
       "cat": "BLK",
@@ -1351,11 +1966,11 @@
      },
      {
       "cat": "PTS",
-      "delta": 0.08
+      "delta": 0.081
      },
      {
       "cat": "AST",
-      "delta": -0.047
+      "delta": -0.048
      },
      {
       "cat": "3PM",
@@ -1420,115 +2035,111 @@
     ],
     "gets": [
      {
-      "id": "4066457",
-      "name": "Austin Reaves",
-      "pos": "PG/SG",
-      "team": "LAL",
-      "rank": 31,
-      "age": "28",
+      "id": "3202",
+      "name": "Kevin Durant",
+      "pos": "SF/PF",
+      "team": "HOU",
+      "rank": 28,
+      "age": "38",
       "inj": "",
       "ret": "",
       "young": false
      },
      {
-      "id": "4277956",
-      "name": "Jordan Poole",
-      "pos": "PG/SG",
-      "team": "NOP",
-      "rank": 109,
-      "age": "27",
-      "inj": "",
-      "ret": "",
-      "young": false
+      "id": "5041935",
+      "name": "Cameron Boozer",
+      "pos": "PF",
+      "team": "MEM",
+      "rank": 51,
+      "age": "19",
+      "inj": "OUT",
+      "ret": "2026-12-21",
+      "young": true
      }
     ],
     "get": {
-     "id": "4066457",
-     "name": "Austin Reaves",
-     "pos": "PG/SG",
-     "team": "LAL",
-     "rank": 31,
-     "age": "28",
+     "id": "3202",
+     "name": "Kevin Durant",
+     "pos": "SF/PF",
+     "team": "HOU",
+     "rank": 28,
+     "age": "38",
      "inj": "",
      "ret": "",
      "young": false
     },
     "shape": "2-for-2",
-    "my_cats_per_week": 0.105,
-    "their_cats_per_week": 0.186,
-    "my_playoff_cats_per_week": 0.078,
-    "their_playoff_cats_per_week": 0.232,
+    "my_cats_per_week": 0.116,
+    "their_cats_per_week": 0.164,
+    "my_playoff_cats_per_week": 0.106,
+    "their_playoff_cats_per_week": 0.278,
     "my_categories": [
      {
       "cat": "FT%",
-      "delta": 0.15
-     },
-     {
-      "cat": "REB",
-      "delta": 0.061
+      "delta": 0.159
      },
      {
       "cat": "DD",
-      "delta": 0.053
+      "delta": 0.072
+     },
+     {
+      "cat": "REB",
+      "delta": 0.07
      },
      {
       "cat": "AST",
-      "delta": 0.043
+      "delta": 0.067
      },
      {
       "cat": "PTS",
-      "delta": -0.034
+      "delta": -0.035
      },
      {
       "cat": "FGM",
-      "delta": -0.039
+      "delta": -0.041
+     },
+     {
+      "cat": "STL",
+      "delta": -0.068
      },
      {
       "cat": "FG%",
-      "delta": -0.09
+      "delta": -0.092
      }
     ],
     "their_categories": [
      {
-      "cat": "FG%",
-      "delta": 0.137
-     },
-     {
-      "cat": "BLK",
-      "delta": 0.115
+      "cat": "STL",
+      "delta": 0.12
      },
      {
       "cat": "FGM",
-      "delta": 0.106
+      "delta": 0.107
      },
      {
-      "cat": "STL",
-      "delta": 0.055
+      "cat": "FG%",
+      "delta": 0.09
      },
      {
       "cat": "PTS",
-      "delta": 0.048
+      "delta": 0.08
      },
      {
       "cat": "REB",
-      "delta": 0.042
+      "delta": -0.033
      },
      {
-      "cat": "FTM",
-      "delta": -0.036
-     },
-     {
-      "cat": "3PM",
-      "delta": -0.106
+      "cat": "DD",
+      "delta": -0.049
      },
      {
       "cat": "FT%",
-      "delta": -0.176
+      "delta": -0.145
      }
     ],
     "value_given": 12.4,
-    "value_got": 7.3,
-    "value_label": "they get more",
+    "value_got": 11.9,
+    "value_label": "even",
     "my_drop": null,
     "their_drop": null,
     "my_add": null,
@@ -1536,7 +2147,7 @@
     "fill_spot": false,
     "keeper": {
      "mine": -0.96,
-     "theirs": 2.08,
+     "theirs": 2.63,
      "my_four_in": [
       "Trae Young"
      ],
@@ -1547,7 +2158,7 @@
       "Zion Williamson"
      ],
      "their_four_out": [
-      "Austin Reaves"
+      "Cameron Boozer"
      ]
     },
     "partner": "Team 2"
@@ -1558,7 +2169,7 @@
    "theirs": 0.1
   },
   "horizon": {
-   "lands_by": "2026-12-11",
+   "lands_by": "2026-12-12",
    "matchups": [
     9,
     10,
@@ -1587,7 +2198,7 @@
    "days": 119
   },
   "n_checked": 6923,
-  "n_candidates": 446,
+  "n_candidates": 448,
   "protected_keepers": [
    "Anthony Davis",
    "Donovan Mitchell",
@@ -1623,7 +2234,7 @@
    ],
    "fill_spots": 4,
    "fill_line": {
-    "PTS": 12.1,
+    "PTS": 12.09,
     "REB": 3.96,
     "AST": 2.66,
     "STL": 0.89,
@@ -1649,40 +2260,355 @@
   "previous": "current",
   "followed": "fill_all"
  },
- "yesterday": null,
+ "yesterday": {
+  "date": "2026-12-07",
+  "opponent_team_id": "8",
+  "projection_exact": true,
+  "approx_opp_lineup": false,
+  "starters_projected": [
+   8,
+   2
+  ],
+  "cats": [
+   {
+    "cat": "PTS",
+    "proj_me": 85.6,
+    "proj_opp": 43.1,
+    "act_me": 0.0,
+    "act_opp": 0.0,
+    "proj_win": "me",
+    "act_win": "tie",
+    "matched": false
+   },
+   {
+    "cat": "FGM",
+    "proj_me": 32.4,
+    "proj_opp": 16.5,
+    "act_me": 0.0,
+    "act_opp": 0.0,
+    "proj_win": "me",
+    "act_win": "tie",
+    "matched": false
+   },
+   {
+    "cat": "FTM",
+    "proj_me": 16.0,
+    "proj_opp": 8.0,
+    "act_me": 0.0,
+    "act_opp": 0.0,
+    "proj_win": "me",
+    "act_win": "tie",
+    "matched": false
+   },
+   {
+    "cat": "3PM",
+    "proj_me": 4.8,
+    "proj_opp": 2.2,
+    "act_me": 0.0,
+    "act_opp": 0.0,
+    "proj_win": "me",
+    "act_win": "tie",
+    "matched": false
+   },
+   {
+    "cat": "REB",
+    "proj_me": 44.4,
+    "proj_opp": 10.7,
+    "act_me": 0.0,
+    "act_opp": 0.0,
+    "proj_win": "me",
+    "act_win": "tie",
+    "matched": false
+   },
+   {
+    "cat": "AST",
+    "proj_me": 20.9,
+    "proj_opp": 11.7,
+    "act_me": 0.0,
+    "act_opp": 0.0,
+    "proj_win": "me",
+    "act_win": "tie",
+    "matched": false
+   },
+   {
+    "cat": "STL",
+    "proj_me": 8.9,
+    "proj_opp": 3.4,
+    "act_me": 0.0,
+    "act_opp": 0.0,
+    "proj_win": "me",
+    "act_win": "tie",
+    "matched": false
+   },
+   {
+    "cat": "BLK",
+    "proj_me": 7.1,
+    "proj_opp": 1.9,
+    "act_me": 0.0,
+    "act_opp": 0.0,
+    "proj_win": "me",
+    "act_win": "tie",
+    "matched": false
+   },
+   {
+    "cat": "DD",
+    "proj_me": 0.8,
+    "proj_opp": 0.4,
+    "act_me": 0.0,
+    "act_opp": 0.0,
+    "proj_win": "me",
+    "act_win": "tie",
+    "matched": false
+   },
+   {
+    "cat": "FG%",
+    "proj_me": 0.531,
+    "proj_opp": 0.452,
+    "act_me": null,
+    "act_opp": null,
+    "proj_win": "me",
+    "act_win": "tie",
+    "matched": false
+   },
+   {
+    "cat": "FT%",
+    "proj_me": 0.729,
+    "proj_opp": 0.808,
+    "act_me": null,
+    "act_opp": null,
+    "proj_win": "opp",
+    "act_win": "tie",
+    "matched": false
+   },
+   {
+    "cat": "3PT%",
+    "proj_me": 0.363,
+    "proj_opp": 0.277,
+    "act_me": null,
+    "act_opp": null,
+    "proj_win": "me",
+    "act_win": "tie",
+    "matched": false
+   }
+  ],
+  "proj_cats_won": 11,
+  "act_cats_won": 0,
+  "matched": 0,
+  "players": [
+   {
+    "name": "Zion Williamson",
+    "slot": "C",
+    "played": true,
+    "proj": {
+     "PTS": 23.5,
+     "REB": 6.2,
+     "AST": 3.4,
+     "3PM": 0.4,
+     "STL": 1.3,
+     "BLK": 1.0
+    },
+    "act": {
+     "PTS": 29,
+     "REB": 9,
+     "AST": 3,
+     "3PM": 2,
+     "STL": 1,
+     "BLK": 1,
+     "MIN": 32
+    }
+   },
+   {
+    "name": "Jakob Poeltl",
+    "slot": "UT",
+    "played": true,
+    "proj": {
+     "PTS": 11.1,
+     "REB": 8.0,
+     "AST": 2.4,
+     "3PM": 0.0,
+     "STL": 1.1,
+     "BLK": 0.9
+    },
+    "act": {
+     "PTS": 18,
+     "REB": 10,
+     "AST": 2,
+     "3PM": 0,
+     "STL": 1,
+     "BLK": 3,
+     "MIN": 34
+    }
+   },
+   {
+    "name": "Charles Bassey",
+    "slot": "UT",
+    "played": true,
+    "proj": {
+     "PTS": 9.5,
+     "REB": 6.6,
+     "AST": 1.1,
+     "3PM": 0.0,
+     "STL": 0.7,
+     "BLK": 0.8
+    },
+    "act": {
+     "PTS": 14,
+     "REB": 11,
+     "AST": 1,
+     "3PM": 0,
+     "STL": 0,
+     "BLK": 1,
+     "MIN": 18
+    }
+   },
+   {
+    "name": "Nic Claxton",
+    "slot": "UT",
+    "played": true,
+    "proj": {
+     "PTS": 9.2,
+     "REB": 5.4,
+     "AST": 2.1,
+     "3PM": 0.0,
+     "STL": 0.7,
+     "BLK": 1.2
+    },
+    "act": {
+     "PTS": 11,
+     "REB": 3,
+     "AST": 0,
+     "3PM": 0,
+     "STL": 0,
+     "BLK": 0,
+     "MIN": 18
+    }
+   },
+   {
+    "name": "Collin Murray-Boyles",
+    "slot": "F",
+    "played": true,
+    "proj": {
+     "PTS": 10.6,
+     "REB": 5.7,
+     "AST": 1.3,
+     "3PM": 0.4,
+     "STL": 1.9,
+     "BLK": 0.9
+    },
+    "act": {
+     "PTS": 6,
+     "REB": 4,
+     "AST": 2,
+     "3PM": 1,
+     "STL": 1,
+     "BLK": 2,
+     "MIN": 14
+    }
+   },
+   {
+    "name": "De'Anthony Melton",
+    "slot": "PG",
+    "played": true,
+    "proj": {
+     "PTS": 10.8,
+     "REB": 3.9,
+     "AST": 4.0,
+     "3PM": 2.4,
+     "STL": 1.6,
+     "BLK": 0.5
+    },
+    "act": {
+     "PTS": 6,
+     "REB": 5,
+     "AST": 3,
+     "3PM": 0,
+     "STL": 3,
+     "BLK": 0,
+     "MIN": 22
+    }
+   },
+   {
+    "name": "Draymond Green",
+    "slot": "PF",
+    "played": true,
+    "proj": {
+     "PTS": 5.5,
+     "REB": 4.6,
+     "AST": 5.1,
+     "3PM": 1.1,
+     "STL": 0.9,
+     "BLK": 0.7
+    },
+    "act": {
+     "PTS": 5,
+     "REB": 10,
+     "AST": 9,
+     "3PM": 0,
+     "STL": 0,
+     "BLK": 0,
+     "MIN": 26
+    }
+   },
+   {
+    "name": "Jalen Slawson",
+    "slot": "SF",
+    "played": true,
+    "proj": {
+     "PTS": 5.4,
+     "REB": 4.0,
+     "AST": 1.5,
+     "3PM": 0.5,
+     "STL": 0.7,
+     "BLK": 1.1
+    },
+    "act": {
+     "PTS": 3,
+     "REB": 1,
+     "AST": 0,
+     "3PM": 0,
+     "STL": 0,
+     "BLK": 1,
+     "MIN": 4
+    }
+   }
+  ],
+  "notes": [
+   "Biggest PTS gaps: Jakob Poeltl (+7), De'Anthony Melton (-5)."
+  ]
+ },
  "model_check": {
-  "through": "2026-12-06",
-  "days": 47,
-  "player_games": 7203,
+  "through": "2026-12-07",
+  "days": 48,
+  "player_games": 7293,
   "min_games_needed": 600,
   "active": true,
   "raw_ratio": {
    "PTS": 0.9343,
-   "REB": 0.9464,
-   "AST": 0.9491,
-   "STL": 0.9476,
-   "BLK": 0.9152,
-   "3PM": 0.9661,
-   "3PA": 0.9808,
-   "FGM": 0.9249,
-   "FGA": 0.9415,
-   "FTM": 0.9542,
-   "FTA": 0.9588,
-   "DD": 0.915
+   "REB": 0.9465,
+   "AST": 0.9479,
+   "STL": 0.947,
+   "BLK": 0.9148,
+   "3PM": 0.9656,
+   "3PA": 0.9786,
+   "FGM": 0.9246,
+   "FGA": 0.941,
+   "FTM": 0.9559,
+   "FTA": 0.9603,
+   "DD": 0.9159
   },
   "factors": {
-   "PTS": 0.9456,
+   "PTS": 0.9455,
    "REB": 0.9556,
-   "AST": 0.9579,
-   "STL": 0.9566,
-   "BLK": 0.9298,
-   "3PM": 0.9719,
-   "3PA": 0.9841,
-   "FGM": 0.9379,
-   "FGA": 0.9516,
-   "FTM": 0.9621,
-   "FTA": 0.9659,
-   "DD": 0.9296
+   "AST": 0.9568,
+   "STL": 0.956,
+   "BLK": 0.9294,
+   "3PM": 0.9715,
+   "3PA": 0.9823,
+   "FGM": 0.9375,
+   "FGA": 0.951,
+   "FTM": 0.9634,
+   "FTA": 0.967,
+   "DD": 0.9302
   }
  },
  "opp_injuries": [
@@ -1696,7 +2622,7 @@
    "line": {
     "PTS": 18.53,
     "REB": 4.68,
-    "AST": 4.79,
+    "AST": 4.78,
     "STL": 1.24,
     "BLK": 0.56,
     "3PM": 1.36,
@@ -1704,8 +2630,8 @@
    },
    "helps": [
     "AST",
-    "STL",
-    "3PM"
+    "REB",
+    "STL"
    ]
   },
   {
@@ -1719,15 +2645,15 @@
     "PTS": 22.22,
     "REB": 7.45,
     "AST": 5.17,
-    "STL": 0.77,
+    "STL": 0.76,
     "BLK": 0.46,
     "3PM": 1.36,
     "DD": 0.34
    },
    "helps": [
+    "REB",
     "AST",
-    "DD",
-    "STL"
+    "FGM"
    ]
   },
   {
@@ -1742,14 +2668,14 @@
     "REB": 8.12,
     "AST": 1.82,
     "STL": 0.57,
-    "BLK": 2.05,
+    "BLK": 2.04,
     "3PM": 1.26,
     "DD": 0.32
    },
    "helps": [
-    "DD",
+    "REB",
     "BLK",
-    "AST"
+    "3PM"
    ]
   },
   {
@@ -1760,9 +2686,9 @@
    "inj": "OUT",
    "rank": 114,
    "line": {
-    "PTS": 15.04,
+    "PTS": 15.03,
     "REB": 3.06,
-    "AST": 3.74,
+    "AST": 3.73,
     "STL": 0.96,
     "BLK": 0.46,
     "3PM": 1.94,
@@ -1770,16 +2696,16 @@
    },
    "helps": [
     "AST",
-    "STL",
-    "3PM"
+    "3PM",
+    "STL"
    ]
   }
  ],
  "injury_notes": [
   {
-   "name": "Kawhi Leonard",
+   "name": "Zach LaVine",
    "status": "Out",
-   "comment": "Leonard (knee) is expected to return in the coming weeks, per Shams Charania of ESPN."
+   "comment": "LaVine (knee) remains sidelined for at least two more weeks after an MRI revealed patellofemoral pain, James Ham of ESPN 1320 Sacramento reports."
   },
   {
    "name": "Dejounte Murray",
@@ -1787,9 +2713,9 @@
    "comment": "Murray (reconditioning) won't play in Sunday's game against the Rockets, Duane Rankin of The Arizona Republic reports."
   },
   {
-   "name": "Zach LaVine",
+   "name": "Kawhi Leonard",
    "status": "Out",
-   "comment": "LaVine (knee) remains sidelined for at least two more weeks after an MRI revealed patellofemoral pain, James Ham of ESPN 1320 Sacramento reports."
+   "comment": "Leonard (knee) is expected to return in the coming weeks, per Shams Charania of ESPN."
   }
  ],
  "news": [],
@@ -1804,18 +2730,18 @@
   "warnings": []
  },
  "lab": {
-  "updated_ct": "2026-12-07T05:34-06:00",
+  "updated_ct": "2026-12-08T00:17-06:00",
   "control": "current",
   "active": "fill_all",
   "since": "2026-11-23",
   "rule": "A test is flagged when it has 4+ weeks of evidence (2+ live), wins 0.5+ more categories a week than the previous plan, is 90% likely to be better, not lucky, and also wins 0.5+ more a week than the plan in use.",
   "week": {
    "matchup_period": 8,
-   "days_scored": 0,
+   "days_scored": 1,
    "opponent_team_id": "8",
    "opponent": "Team 8"
   },
-  "decided": "2026-12-07",
+  "decided": "2026-12-08",
   "decision_mode": "live",
   "strategies": [
    {
@@ -1825,8 +2751,8 @@
     "effort": "About 1 add a day",
     "is_control": true,
     "week": {
-     "cats_won": null,
-     "days": 0
+     "cats_won": 8.0,
+     "days": 1
     },
     "season": {
      "weeks": 5,
@@ -1840,7 +2766,7 @@
     "adds_per_day": 1.02,
     "status": "control",
     "today": [
-     "Add Jakob Poeltl"
+     "Add Julian Champagnie for Jakob Poeltl"
     ]
    },
    {
@@ -1850,8 +2776,8 @@
     "effort": "2 to 5 adds a day",
     "is_control": false,
     "week": {
-     "cats_won": null,
-     "days": 0
+     "cats_won": 10.0,
+     "days": 1
     },
     "season": {
      "weeks": 5,
@@ -1862,16 +2788,16 @@
      "smooth_edge": 2.256,
      "worst_week": 0.5
     },
-    "adds_per_day": 3.5,
+    "adds_per_day": 3.57,
     "status": "proven",
     "today": [
-     "Add Jakob Poeltl",
-     "Add Collin Murray-Boyles for Quentin Grimes",
-     "Add Charles Bassey for Terrence Shannon Jr.",
-     "Add Nic Claxton for Rui Hachimura",
-     "Add De'Anthony Melton for Kevin Porter Jr.",
-     "Add Draymond Green for Tristan da Silva",
-     "Add Jalen Slawson for Ty Jerome"
+     "Add Julian Champagnie for Jalen Slawson",
+     "Add Jaylen Wells for Draymond Green",
+     "Add Ty Jerome for Nic Claxton",
+     "Add Sam Hauser for Charles Bassey",
+     "Add Javon Small for Collin Murray-Boyles",
+     "Add Baylor Scheierman for De'Anthony Melton",
+     "Add Taylor Hendricks for Jakob Poeltl"
     ]
    },
    {
@@ -1881,8 +2807,8 @@
     "effort": "1 to 3 adds a day",
     "is_control": false,
     "week": {
-     "cats_won": null,
-     "days": 0
+     "cats_won": 10.0,
+     "days": 1
     },
     "season": {
      "weeks": 5,
@@ -1893,15 +2819,11 @@
      "smooth_edge": 1.382,
      "worst_week": -5.0
     },
-    "adds_per_day": 2.13,
+    "adds_per_day": 2.21,
     "status": "ahead",
     "today": [
-     "Add Jakob Poeltl",
-     "Add Collin Murray-Boyles for Quentin Grimes",
-     "Add De'Anthony Melton for Terrence Shannon Jr.",
-     "Add Danny Wolf for Rui Hachimura",
-     "Add Jamal Shead for Kevin Porter Jr.",
-     "Add Buddy Hield for Tristan da Silva"
+     "Add Julian Champagnie for Jamal Shead",
+     "Add Javon Small for Danny Wolf"
     ]
    },
    {
@@ -1911,8 +2833,8 @@
     "effort": "About 2 adds a day",
     "is_control": false,
     "week": {
-     "cats_won": null,
-     "days": 0
+     "cats_won": 9.5,
+     "days": 1
     },
     "season": {
      "weeks": 5,
@@ -1923,11 +2845,11 @@
      "smooth_edge": 0.669,
      "worst_week": -1.0
     },
-    "adds_per_day": 1.52,
+    "adds_per_day": 1.53,
     "status": "ahead",
     "today": [
-     "Add Jakob Poeltl",
-     "Spot B: add Grayson Allen for Terrence Shannon Jr."
+     "Add Julian Champagnie for Jakob Poeltl",
+     "Spot B: add Scotty Pippen Jr. for Grayson Allen"
     ]
    },
    {
@@ -1960,8 +2882,8 @@
     "effort": "Under 1 add a week",
     "is_control": false,
     "week": {
-     "cats_won": null,
-     "days": 0
+     "cats_won": 8.0,
+     "days": 1
     },
     "season": {
      "weeks": 5,
@@ -1972,11 +2894,9 @@
      "smooth_edge": -0.503,
      "worst_week": -3.0
     },
-    "adds_per_day": 0.35,
+    "adds_per_day": 0.36,
     "status": "reference",
-    "today": [
-     "Add Jakob Poeltl"
-    ]
+    "today": []
    }
   ],
   "ready": null,
@@ -1987,20 +2907,8279 @@
   ]
  },
  "move_ids": {
-  "add": [],
-  "drop": [],
+  "add": [
+   "4592479",
+   "5112087",
+   "4781746",
+   "4432810",
+   "5149077",
+   "4395723",
+   "3146557"
+  ],
+  "drop": [
+   "4398207",
+   "6589",
+   "4278067",
+   "4397886",
+   "5093267",
+   "4066436",
+   "3134908"
+  ],
   "ir": [],
   "bench": [],
   "activate": [],
   "activate_drop": []
  },
- "lineup_options": {},
+ "lineup_options": {
+  "4593841": {
+   "scoring_period": 50,
+   "date": "2026-12-08",
+   "starters": [
+    {
+     "id": "5104157",
+     "name": "Victor Wembanyama",
+     "team": "SAS",
+     "pos": "C",
+     "inj": "",
+     "rank": 1,
+     "slot": "UT",
+     "opp": "MEM",
+     "tip": "20:30",
+     "home_away": "away",
+     "matchup_value": 0.7212,
+     "line": {
+      "PTS": 30.73,
+      "REB": 11.56,
+      "AST": 3.06,
+      "STL": 1.53,
+      "BLK": 3.16,
+      "3PM": 2.14,
+      "DD": 0.72
+     },
+     "helps": [
+      "REB",
+      "BLK",
+      "FGM"
+     ]
+    },
+    {
+     "id": "5112087",
+     "name": "Jaylen Wells",
+     "team": "MEM",
+     "pos": "SG/SF",
+     "inj": "",
+     "rank": 184,
+     "slot": "SF",
+     "opp": "SAS",
+     "tip": "20:30",
+     "home_away": "home",
+     "matchup_value": 0.2344,
+     "line": {
+      "PTS": 10.4,
+      "REB": 3.34,
+      "AST": 1.15,
+      "STL": 0.57,
+      "BLK": 0.28,
+      "3PM": 1.94,
+      "DD": 0.0
+     },
+     "helps": [
+      "3PM",
+      "REB",
+      "STL"
+     ]
+    },
+    {
+     "id": "4781746",
+     "name": "Javon Small",
+     "team": "MEM",
+     "pos": "PG",
+     "inj": "",
+     "rank": 238,
+     "slot": "G",
+     "opp": "SAS",
+     "tip": "20:30",
+     "home_away": "home",
+     "matchup_value": 0.2072,
+     "line": {
+      "PTS": 7.56,
+      "REB": 2.68,
+      "AST": 3.25,
+      "STL": 0.76,
+      "BLK": 0.09,
+      "3PM": 1.07,
+      "DD": 0.03
+     },
+     "helps": [
+      "AST",
+      "REB",
+      "STL"
+     ]
+    },
+    {
+     "id": "4432810",
+     "name": "Isaiah Stewart",
+     "team": "MEM",
+     "pos": "PF/C",
+     "inj": "",
+     "rank": 218,
+     "slot": "C",
+     "opp": "SAS",
+     "tip": "20:30",
+     "home_away": "home",
+     "matchup_value": 0.2046,
+     "line": {
+      "PTS": 9.93,
+      "REB": 4.59,
+      "AST": 0.77,
+      "STL": 0.19,
+      "BLK": 1.02,
+      "3PM": 0.87,
+      "DD": 0.01
+     },
+     "helps": [
+      "REB",
+      "BLK",
+      "FGM"
+     ]
+    },
+    {
+     "id": "5149077",
+     "name": "Kingston Flemings",
+     "team": "ATL",
+     "pos": "SG/PG",
+     "inj": "",
+     "rank": 283,
+     "slot": "PG",
+     "opp": "BOS",
+     "tip": "18:00",
+     "home_away": "home",
+     "matchup_value": 0.1956,
+     "line": {
+      "PTS": 6.71,
+      "REB": 3.25,
+      "AST": 4.4,
+      "STL": 0.67,
+      "BLK": 0.28,
+      "3PM": 0.39,
+      "DD": 0.0
+     },
+     "helps": [
+      "AST",
+      "REB",
+      "STL"
+     ]
+    },
+    {
+     "id": "4395723",
+     "name": "Keldon Johnson",
+     "team": "SAS",
+     "pos": "SF/PF",
+     "inj": "",
+     "rank": 261,
+     "slot": "PF",
+     "opp": "MEM",
+     "tip": "20:30",
+     "home_away": "away",
+     "matchup_value": 0.1955,
+     "line": {
+      "PTS": 8.41,
+      "REB": 4.87,
+      "AST": 1.91,
+      "STL": 0.57,
+      "BLK": 0.09,
+      "3PM": 0.58,
+      "DD": 0.03
+     },
+     "helps": [
+      "REB",
+      "AST",
+      "STL"
+     ]
+    },
+    {
+     "id": "3146557",
+     "name": "Jock Landale",
+     "team": "ATL",
+     "pos": "C",
+     "inj": "",
+     "rank": 271,
+     "slot": "UT",
+     "opp": "BOS",
+     "tip": "18:00",
+     "home_away": "home",
+     "matchup_value": 0.1901,
+     "line": {
+      "PTS": 7.94,
+      "REB": 4.78,
+      "AST": 1.53,
+      "STL": 0.38,
+      "BLK": 0.46,
+      "3PM": 0.78,
+      "DD": 0.06
+     },
+     "helps": [
+      "REB",
+      "AST",
+      "3PM"
+     ]
+    },
+    {
+     "id": "4593841",
+     "name": "Baylor Scheierman",
+     "team": "BOS",
+     "pos": "SG",
+     "inj": "",
+     "rank": 273,
+     "slot": "SG",
+     "opp": "ATL",
+     "tip": "18:00",
+     "home_away": "away",
+     "matchup_value": 0.1841,
+     "line": {
+      "PTS": 6.24,
+      "REB": 3.73,
+      "AST": 1.34,
+      "STL": 0.67,
+      "BLK": 0.0,
+      "3PM": 1.26,
+      "DD": 0.0
+     },
+     "helps": [
+      "REB",
+      "3PM",
+      "STL"
+     ]
+    }
+   ],
+   "bench": [],
+   "no_game": [
+    {
+     "id": "3908809",
+     "name": "Donovan Mitchell",
+     "team": "CLE",
+     "pos": "PG/SG",
+     "inj": "",
+     "rank": 20,
+     "why": "no game",
+     "line": {
+      "PTS": 24.87,
+      "REB": 4.11,
+      "AST": 5.17,
+      "STL": 1.72,
+      "BLK": 0.56,
+      "3PM": 2.33,
+      "DD": 0.05
+     },
+     "helps": [
+      "AST",
+      "STL",
+      "3PM"
+     ]
+    },
+    {
+     "id": "3934672",
+     "name": "Jalen Brunson",
+     "team": "NYK",
+     "pos": "PG",
+     "inj": "",
+     "rank": 56,
+     "why": "no game",
+     "line": {
+      "PTS": 23.83,
+      "REB": 2.96,
+      "AST": 6.03,
+      "STL": 0.76,
+      "BLK": 0.19,
+      "3PM": 2.23,
+      "DD": 0.05
+     },
+     "helps": [
+      "AST",
+      "3PM",
+      "FGM"
+     ]
+    },
+    {
+     "id": "4277905",
+     "name": "Trae Young",
+     "team": "WAS",
+     "pos": "PG",
+     "inj": "",
+     "rank": 24,
+     "why": "no game",
+     "line": {
+      "PTS": 17.02,
+      "REB": 2.39,
+      "AST": 9.09,
+      "STL": 1.15,
+      "BLK": 0.09,
+      "3PM": 2.53,
+      "DD": 0.5
+     },
+     "helps": [
+      "AST",
+      "3PM",
+      "STL"
+     ]
+    },
+    {
+     "id": "4396907",
+     "name": "Darius Garland",
+     "team": "LAC",
+     "pos": "PG",
+     "inj": "",
+     "rank": 67,
+     "why": "no game",
+     "line": {
+      "PTS": 18.06,
+      "REB": 2.2,
+      "AST": 6.7,
+      "STL": 0.67,
+      "BLK": 0.09,
+      "3PM": 2.43,
+      "DD": 0.07
+     },
+     "helps": [
+      "AST",
+      "3PM",
+      "FGM"
+     ]
+    },
+    {
+     "id": "4395628",
+     "name": "Zion Williamson",
+     "team": "NOP",
+     "pos": "PF/C",
+     "inj": "",
+     "rank": 23,
+     "why": "no game",
+     "line": {
+      "PTS": 22.6,
+      "REB": 6.12,
+      "AST": 3.25,
+      "STL": 1.24,
+      "BLK": 0.93,
+      "3PM": 0.49,
+      "DD": 0.12
+     },
+     "helps": [
+      "REB",
+      "FGM",
+      "AST"
+     ]
+    },
+    {
+     "id": "6583",
+     "name": "Anthony Davis",
+     "team": "WAS",
+     "pos": "PF/C",
+     "inj": "",
+     "rank": 7,
+     "why": "no game",
+     "line": {
+      "PTS": 23.92,
+      "REB": 10.7,
+      "AST": 2.77,
+      "STL": 1.15,
+      "BLK": 1.49,
+      "3PM": 0.58,
+      "DD": 0.65
+     },
+     "helps": [
+      "REB",
+      "DD",
+      "FGM"
+     ]
+    }
+   ],
+   "ir": [
+    {
+     "id": "6450",
+     "name": "Kawhi Leonard",
+     "team": "TOR",
+     "pos": "SF/PF",
+     "inj": "OUT",
+     "rank": 14,
+     "line": {
+      "PTS": 23.16,
+      "REB": 6.02,
+      "AST": 3.16,
+      "STL": 1.82,
+      "BLK": 0.56,
+      "3PM": 2.23,
+      "DD": 0.08
+     },
+     "helps": [
+      "REB",
+      "STL",
+      "3PM"
+     ]
+    },
+    {
+     "id": "3907497",
+     "name": "Dejounte Murray",
+     "team": "PHO",
+     "pos": "PG/SG",
+     "inj": "OUT",
+     "rank": 75,
+     "line": {
+      "PTS": 15.88,
+      "REB": 4.78,
+      "AST": 5.26,
+      "STL": 1.43,
+      "BLK": 0.37,
+      "3PM": 1.46,
+      "DD": 0.09
+     },
+     "helps": [
+      "AST",
+      "REB",
+      "STL"
+     ]
+    },
+    {
+     "id": "3064440",
+     "name": "Zach LaVine",
+     "team": "SAC",
+     "pos": "SG/SF",
+     "inj": "OUT",
+     "rank": 57,
+     "line": {
+      "PTS": 19.29,
+      "REB": 3.63,
+      "AST": 2.68,
+      "STL": 0.86,
+      "BLK": 0.37,
+      "3PM": 2.62,
+      "DD": 0.0
+     },
+     "helps": [
+      "3PM",
+      "REB",
+      "AST"
+     ]
+    }
+   ],
+   "open_slots": 2,
+   "after_moves": [
+    "add Baylor Scheierman for Jalen Slawson"
+   ]
+  },
+  "4684806": {
+   "scoring_period": 50,
+   "date": "2026-12-08",
+   "starters": [
+    {
+     "id": "5104157",
+     "name": "Victor Wembanyama",
+     "team": "SAS",
+     "pos": "C",
+     "inj": "",
+     "rank": 1,
+     "slot": "UT",
+     "opp": "MEM",
+     "tip": "20:30",
+     "home_away": "away",
+     "matchup_value": 0.7212,
+     "line": {
+      "PTS": 30.73,
+      "REB": 11.56,
+      "AST": 3.06,
+      "STL": 1.53,
+      "BLK": 3.16,
+      "3PM": 2.14,
+      "DD": 0.72
+     },
+     "helps": [
+      "REB",
+      "BLK",
+      "FGM"
+     ]
+    },
+    {
+     "id": "5112087",
+     "name": "Jaylen Wells",
+     "team": "MEM",
+     "pos": "SG/SF",
+     "inj": "",
+     "rank": 184,
+     "slot": "SG",
+     "opp": "SAS",
+     "tip": "20:30",
+     "home_away": "home",
+     "matchup_value": 0.2344,
+     "line": {
+      "PTS": 10.4,
+      "REB": 3.34,
+      "AST": 1.15,
+      "STL": 0.57,
+      "BLK": 0.28,
+      "3PM": 1.94,
+      "DD": 0.0
+     },
+     "helps": [
+      "3PM",
+      "REB",
+      "STL"
+     ]
+    },
+    {
+     "id": "4781746",
+     "name": "Javon Small",
+     "team": "MEM",
+     "pos": "PG",
+     "inj": "",
+     "rank": 238,
+     "slot": "G",
+     "opp": "SAS",
+     "tip": "20:30",
+     "home_away": "home",
+     "matchup_value": 0.2072,
+     "line": {
+      "PTS": 7.56,
+      "REB": 2.68,
+      "AST": 3.25,
+      "STL": 0.76,
+      "BLK": 0.09,
+      "3PM": 1.07,
+      "DD": 0.03
+     },
+     "helps": [
+      "AST",
+      "REB",
+      "STL"
+     ]
+    },
+    {
+     "id": "4432810",
+     "name": "Isaiah Stewart",
+     "team": "MEM",
+     "pos": "PF/C",
+     "inj": "",
+     "rank": 218,
+     "slot": "C",
+     "opp": "SAS",
+     "tip": "20:30",
+     "home_away": "home",
+     "matchup_value": 0.2046,
+     "line": {
+      "PTS": 9.93,
+      "REB": 4.59,
+      "AST": 0.77,
+      "STL": 0.19,
+      "BLK": 1.02,
+      "3PM": 0.87,
+      "DD": 0.01
+     },
+     "helps": [
+      "REB",
+      "BLK",
+      "FGM"
+     ]
+    },
+    {
+     "id": "5149077",
+     "name": "Kingston Flemings",
+     "team": "ATL",
+     "pos": "SG/PG",
+     "inj": "",
+     "rank": 283,
+     "slot": "PG",
+     "opp": "BOS",
+     "tip": "18:00",
+     "home_away": "home",
+     "matchup_value": 0.1956,
+     "line": {
+      "PTS": 6.71,
+      "REB": 3.25,
+      "AST": 4.4,
+      "STL": 0.67,
+      "BLK": 0.28,
+      "3PM": 0.39,
+      "DD": 0.0
+     },
+     "helps": [
+      "AST",
+      "REB",
+      "STL"
+     ]
+    },
+    {
+     "id": "4395723",
+     "name": "Keldon Johnson",
+     "team": "SAS",
+     "pos": "SF/PF",
+     "inj": "",
+     "rank": 261,
+     "slot": "SF",
+     "opp": "MEM",
+     "tip": "20:30",
+     "home_away": "away",
+     "matchup_value": 0.1955,
+     "line": {
+      "PTS": 8.41,
+      "REB": 4.87,
+      "AST": 1.91,
+      "STL": 0.57,
+      "BLK": 0.09,
+      "3PM": 0.58,
+      "DD": 0.03
+     },
+     "helps": [
+      "REB",
+      "AST",
+      "STL"
+     ]
+    },
+    {
+     "id": "3146557",
+     "name": "Jock Landale",
+     "team": "ATL",
+     "pos": "C",
+     "inj": "",
+     "rank": 271,
+     "slot": "UT",
+     "opp": "BOS",
+     "tip": "18:00",
+     "home_away": "home",
+     "matchup_value": 0.1901,
+     "line": {
+      "PTS": 7.94,
+      "REB": 4.78,
+      "AST": 1.53,
+      "STL": 0.38,
+      "BLK": 0.46,
+      "3PM": 0.78,
+      "DD": 0.06
+     },
+     "helps": [
+      "REB",
+      "AST",
+      "3PM"
+     ]
+    },
+    {
+     "id": "4684806",
+     "name": "Taylor Hendricks",
+     "team": "MEM",
+     "pos": "PF",
+     "inj": "",
+     "rank": 242,
+     "slot": "PF",
+     "opp": "SAS",
+     "tip": "20:30",
+     "home_away": "home",
+     "matchup_value": 0.1836,
+     "line": {
+      "PTS": 8.04,
+      "REB": 3.44,
+      "AST": 0.77,
+      "STL": 0.67,
+      "BLK": 0.28,
+      "3PM": 1.17,
+      "DD": 0.03
+     },
+     "helps": [
+      "REB",
+      "3PM",
+      "STL"
+     ]
+    }
+   ],
+   "bench": [],
+   "no_game": [
+    {
+     "id": "3908809",
+     "name": "Donovan Mitchell",
+     "team": "CLE",
+     "pos": "PG/SG",
+     "inj": "",
+     "rank": 20,
+     "why": "no game",
+     "line": {
+      "PTS": 24.87,
+      "REB": 4.11,
+      "AST": 5.17,
+      "STL": 1.72,
+      "BLK": 0.56,
+      "3PM": 2.33,
+      "DD": 0.05
+     },
+     "helps": [
+      "AST",
+      "STL",
+      "3PM"
+     ]
+    },
+    {
+     "id": "3934672",
+     "name": "Jalen Brunson",
+     "team": "NYK",
+     "pos": "PG",
+     "inj": "",
+     "rank": 56,
+     "why": "no game",
+     "line": {
+      "PTS": 23.83,
+      "REB": 2.96,
+      "AST": 6.03,
+      "STL": 0.76,
+      "BLK": 0.19,
+      "3PM": 2.23,
+      "DD": 0.05
+     },
+     "helps": [
+      "AST",
+      "3PM",
+      "FGM"
+     ]
+    },
+    {
+     "id": "4277905",
+     "name": "Trae Young",
+     "team": "WAS",
+     "pos": "PG",
+     "inj": "",
+     "rank": 24,
+     "why": "no game",
+     "line": {
+      "PTS": 17.02,
+      "REB": 2.39,
+      "AST": 9.09,
+      "STL": 1.15,
+      "BLK": 0.09,
+      "3PM": 2.53,
+      "DD": 0.5
+     },
+     "helps": [
+      "AST",
+      "3PM",
+      "STL"
+     ]
+    },
+    {
+     "id": "4396907",
+     "name": "Darius Garland",
+     "team": "LAC",
+     "pos": "PG",
+     "inj": "",
+     "rank": 67,
+     "why": "no game",
+     "line": {
+      "PTS": 18.06,
+      "REB": 2.2,
+      "AST": 6.7,
+      "STL": 0.67,
+      "BLK": 0.09,
+      "3PM": 2.43,
+      "DD": 0.07
+     },
+     "helps": [
+      "AST",
+      "3PM",
+      "FGM"
+     ]
+    },
+    {
+     "id": "4395628",
+     "name": "Zion Williamson",
+     "team": "NOP",
+     "pos": "PF/C",
+     "inj": "",
+     "rank": 23,
+     "why": "no game",
+     "line": {
+      "PTS": 22.6,
+      "REB": 6.12,
+      "AST": 3.25,
+      "STL": 1.24,
+      "BLK": 0.93,
+      "3PM": 0.49,
+      "DD": 0.12
+     },
+     "helps": [
+      "REB",
+      "FGM",
+      "AST"
+     ]
+    },
+    {
+     "id": "6583",
+     "name": "Anthony Davis",
+     "team": "WAS",
+     "pos": "PF/C",
+     "inj": "",
+     "rank": 7,
+     "why": "no game",
+     "line": {
+      "PTS": 23.92,
+      "REB": 10.7,
+      "AST": 2.77,
+      "STL": 1.15,
+      "BLK": 1.49,
+      "3PM": 0.58,
+      "DD": 0.65
+     },
+     "helps": [
+      "REB",
+      "DD",
+      "FGM"
+     ]
+    }
+   ],
+   "ir": [
+    {
+     "id": "6450",
+     "name": "Kawhi Leonard",
+     "team": "TOR",
+     "pos": "SF/PF",
+     "inj": "OUT",
+     "rank": 14,
+     "line": {
+      "PTS": 23.16,
+      "REB": 6.02,
+      "AST": 3.16,
+      "STL": 1.82,
+      "BLK": 0.56,
+      "3PM": 2.23,
+      "DD": 0.08
+     },
+     "helps": [
+      "REB",
+      "STL",
+      "3PM"
+     ]
+    },
+    {
+     "id": "3907497",
+     "name": "Dejounte Murray",
+     "team": "PHO",
+     "pos": "PG/SG",
+     "inj": "OUT",
+     "rank": 75,
+     "line": {
+      "PTS": 15.88,
+      "REB": 4.78,
+      "AST": 5.26,
+      "STL": 1.43,
+      "BLK": 0.37,
+      "3PM": 1.46,
+      "DD": 0.09
+     },
+     "helps": [
+      "AST",
+      "REB",
+      "STL"
+     ]
+    },
+    {
+     "id": "3064440",
+     "name": "Zach LaVine",
+     "team": "SAC",
+     "pos": "SG/SF",
+     "inj": "OUT",
+     "rank": 57,
+     "line": {
+      "PTS": 19.29,
+      "REB": 3.63,
+      "AST": 2.68,
+      "STL": 0.86,
+      "BLK": 0.37,
+      "3PM": 2.62,
+      "DD": 0.0
+     },
+     "helps": [
+      "3PM",
+      "REB",
+      "AST"
+     ]
+    }
+   ],
+   "open_slots": 2,
+   "after_moves": [
+    "add Taylor Hendricks for Jalen Slawson"
+   ]
+  },
+  "4065804": {
+   "scoring_period": 50,
+   "date": "2026-12-08",
+   "starters": [
+    {
+     "id": "5104157",
+     "name": "Victor Wembanyama",
+     "team": "SAS",
+     "pos": "C",
+     "inj": "",
+     "rank": 1,
+     "slot": "UT",
+     "opp": "MEM",
+     "tip": "20:30",
+     "home_away": "away",
+     "matchup_value": 0.7212,
+     "line": {
+      "PTS": 30.73,
+      "REB": 11.56,
+      "AST": 3.06,
+      "STL": 1.53,
+      "BLK": 3.16,
+      "3PM": 2.14,
+      "DD": 0.72
+     },
+     "helps": [
+      "REB",
+      "BLK",
+      "FGM"
+     ]
+    },
+    {
+     "id": "5112087",
+     "name": "Jaylen Wells",
+     "team": "MEM",
+     "pos": "SG/SF",
+     "inj": "",
+     "rank": 184,
+     "slot": "SG",
+     "opp": "SAS",
+     "tip": "20:30",
+     "home_away": "home",
+     "matchup_value": 0.2344,
+     "line": {
+      "PTS": 10.4,
+      "REB": 3.34,
+      "AST": 1.15,
+      "STL": 0.57,
+      "BLK": 0.28,
+      "3PM": 1.94,
+      "DD": 0.0
+     },
+     "helps": [
+      "3PM",
+      "REB",
+      "STL"
+     ]
+    },
+    {
+     "id": "4781746",
+     "name": "Javon Small",
+     "team": "MEM",
+     "pos": "PG",
+     "inj": "",
+     "rank": 238,
+     "slot": "G",
+     "opp": "SAS",
+     "tip": "20:30",
+     "home_away": "home",
+     "matchup_value": 0.2072,
+     "line": {
+      "PTS": 7.56,
+      "REB": 2.68,
+      "AST": 3.25,
+      "STL": 0.76,
+      "BLK": 0.09,
+      "3PM": 1.07,
+      "DD": 0.03
+     },
+     "helps": [
+      "AST",
+      "REB",
+      "STL"
+     ]
+    },
+    {
+     "id": "4432810",
+     "name": "Isaiah Stewart",
+     "team": "MEM",
+     "pos": "PF/C",
+     "inj": "",
+     "rank": 218,
+     "slot": "C",
+     "opp": "SAS",
+     "tip": "20:30",
+     "home_away": "home",
+     "matchup_value": 0.2046,
+     "line": {
+      "PTS": 9.93,
+      "REB": 4.59,
+      "AST": 0.77,
+      "STL": 0.19,
+      "BLK": 1.02,
+      "3PM": 0.87,
+      "DD": 0.01
+     },
+     "helps": [
+      "REB",
+      "BLK",
+      "FGM"
+     ]
+    },
+    {
+     "id": "5149077",
+     "name": "Kingston Flemings",
+     "team": "ATL",
+     "pos": "SG/PG",
+     "inj": "",
+     "rank": 283,
+     "slot": "PG",
+     "opp": "BOS",
+     "tip": "18:00",
+     "home_away": "home",
+     "matchup_value": 0.1956,
+     "line": {
+      "PTS": 6.71,
+      "REB": 3.25,
+      "AST": 4.4,
+      "STL": 0.67,
+      "BLK": 0.28,
+      "3PM": 0.39,
+      "DD": 0.0
+     },
+     "helps": [
+      "AST",
+      "REB",
+      "STL"
+     ]
+    },
+    {
+     "id": "4395723",
+     "name": "Keldon Johnson",
+     "team": "SAS",
+     "pos": "SF/PF",
+     "inj": "",
+     "rank": 261,
+     "slot": "PF",
+     "opp": "MEM",
+     "tip": "20:30",
+     "home_away": "away",
+     "matchup_value": 0.1955,
+     "line": {
+      "PTS": 8.41,
+      "REB": 4.87,
+      "AST": 1.91,
+      "STL": 0.57,
+      "BLK": 0.09,
+      "3PM": 0.58,
+      "DD": 0.03
+     },
+     "helps": [
+      "REB",
+      "AST",
+      "STL"
+     ]
+    },
+    {
+     "id": "3146557",
+     "name": "Jock Landale",
+     "team": "ATL",
+     "pos": "C",
+     "inj": "",
+     "rank": 271,
+     "slot": "UT",
+     "opp": "BOS",
+     "tip": "18:00",
+     "home_away": "home",
+     "matchup_value": 0.1901,
+     "line": {
+      "PTS": 7.94,
+      "REB": 4.78,
+      "AST": 1.53,
+      "STL": 0.38,
+      "BLK": 0.46,
+      "3PM": 0.78,
+      "DD": 0.06
+     },
+     "helps": [
+      "REB",
+      "AST",
+      "3PM"
+     ]
+    },
+    {
+     "id": "4065804",
+     "name": "Sam Hauser",
+     "team": "BOS",
+     "pos": "SF/PF",
+     "inj": "",
+     "rank": 292,
+     "slot": "SF",
+     "opp": "ATL",
+     "tip": "18:00",
+     "home_away": "away",
+     "matchup_value": 0.1788,
+     "line": {
+      "PTS": 7.0,
+      "REB": 2.77,
+      "AST": 1.05,
+      "STL": 0.57,
+      "BLK": 0.19,
+      "3PM": 2.04,
+      "DD": 0.0
+     },
+     "helps": [
+      "3PM",
+      "REB",
+      "STL"
+     ]
+    }
+   ],
+   "bench": [],
+   "no_game": [
+    {
+     "id": "3908809",
+     "name": "Donovan Mitchell",
+     "team": "CLE",
+     "pos": "PG/SG",
+     "inj": "",
+     "rank": 20,
+     "why": "no game",
+     "line": {
+      "PTS": 24.87,
+      "REB": 4.11,
+      "AST": 5.17,
+      "STL": 1.72,
+      "BLK": 0.56,
+      "3PM": 2.33,
+      "DD": 0.05
+     },
+     "helps": [
+      "AST",
+      "STL",
+      "3PM"
+     ]
+    },
+    {
+     "id": "3934672",
+     "name": "Jalen Brunson",
+     "team": "NYK",
+     "pos": "PG",
+     "inj": "",
+     "rank": 56,
+     "why": "no game",
+     "line": {
+      "PTS": 23.83,
+      "REB": 2.96,
+      "AST": 6.03,
+      "STL": 0.76,
+      "BLK": 0.19,
+      "3PM": 2.23,
+      "DD": 0.05
+     },
+     "helps": [
+      "AST",
+      "3PM",
+      "FGM"
+     ]
+    },
+    {
+     "id": "4277905",
+     "name": "Trae Young",
+     "team": "WAS",
+     "pos": "PG",
+     "inj": "",
+     "rank": 24,
+     "why": "no game",
+     "line": {
+      "PTS": 17.02,
+      "REB": 2.39,
+      "AST": 9.09,
+      "STL": 1.15,
+      "BLK": 0.09,
+      "3PM": 2.53,
+      "DD": 0.5
+     },
+     "helps": [
+      "AST",
+      "3PM",
+      "STL"
+     ]
+    },
+    {
+     "id": "4396907",
+     "name": "Darius Garland",
+     "team": "LAC",
+     "pos": "PG",
+     "inj": "",
+     "rank": 67,
+     "why": "no game",
+     "line": {
+      "PTS": 18.06,
+      "REB": 2.2,
+      "AST": 6.7,
+      "STL": 0.67,
+      "BLK": 0.09,
+      "3PM": 2.43,
+      "DD": 0.07
+     },
+     "helps": [
+      "AST",
+      "3PM",
+      "FGM"
+     ]
+    },
+    {
+     "id": "4395628",
+     "name": "Zion Williamson",
+     "team": "NOP",
+     "pos": "PF/C",
+     "inj": "",
+     "rank": 23,
+     "why": "no game",
+     "line": {
+      "PTS": 22.6,
+      "REB": 6.12,
+      "AST": 3.25,
+      "STL": 1.24,
+      "BLK": 0.93,
+      "3PM": 0.49,
+      "DD": 0.12
+     },
+     "helps": [
+      "REB",
+      "FGM",
+      "AST"
+     ]
+    },
+    {
+     "id": "6583",
+     "name": "Anthony Davis",
+     "team": "WAS",
+     "pos": "PF/C",
+     "inj": "",
+     "rank": 7,
+     "why": "no game",
+     "line": {
+      "PTS": 23.92,
+      "REB": 10.7,
+      "AST": 2.77,
+      "STL": 1.15,
+      "BLK": 1.49,
+      "3PM": 0.58,
+      "DD": 0.65
+     },
+     "helps": [
+      "REB",
+      "DD",
+      "FGM"
+     ]
+    }
+   ],
+   "ir": [
+    {
+     "id": "6450",
+     "name": "Kawhi Leonard",
+     "team": "TOR",
+     "pos": "SF/PF",
+     "inj": "OUT",
+     "rank": 14,
+     "line": {
+      "PTS": 23.16,
+      "REB": 6.02,
+      "AST": 3.16,
+      "STL": 1.82,
+      "BLK": 0.56,
+      "3PM": 2.23,
+      "DD": 0.08
+     },
+     "helps": [
+      "REB",
+      "STL",
+      "3PM"
+     ]
+    },
+    {
+     "id": "3907497",
+     "name": "Dejounte Murray",
+     "team": "PHO",
+     "pos": "PG/SG",
+     "inj": "OUT",
+     "rank": 75,
+     "line": {
+      "PTS": 15.88,
+      "REB": 4.78,
+      "AST": 5.26,
+      "STL": 1.43,
+      "BLK": 0.37,
+      "3PM": 1.46,
+      "DD": 0.09
+     },
+     "helps": [
+      "AST",
+      "REB",
+      "STL"
+     ]
+    },
+    {
+     "id": "3064440",
+     "name": "Zach LaVine",
+     "team": "SAC",
+     "pos": "SG/SF",
+     "inj": "OUT",
+     "rank": 57,
+     "line": {
+      "PTS": 19.29,
+      "REB": 3.63,
+      "AST": 2.68,
+      "STL": 0.86,
+      "BLK": 0.37,
+      "3PM": 2.62,
+      "DD": 0.0
+     },
+     "helps": [
+      "3PM",
+      "REB",
+      "AST"
+     ]
+    }
+   ],
+   "open_slots": 2,
+   "after_moves": [
+    "add Sam Hauser for Jalen Slawson"
+   ]
+  },
+  "4594326": {
+   "scoring_period": 50,
+   "date": "2026-12-08",
+   "starters": [
+    {
+     "id": "5104157",
+     "name": "Victor Wembanyama",
+     "team": "SAS",
+     "pos": "C",
+     "inj": "",
+     "rank": 1,
+     "slot": "UT",
+     "opp": "MEM",
+     "tip": "20:30",
+     "home_away": "away",
+     "matchup_value": 0.7212,
+     "line": {
+      "PTS": 30.73,
+      "REB": 11.56,
+      "AST": 3.06,
+      "STL": 1.53,
+      "BLK": 3.16,
+      "3PM": 2.14,
+      "DD": 0.72
+     },
+     "helps": [
+      "REB",
+      "BLK",
+      "FGM"
+     ]
+    },
+    {
+     "id": "4592479",
+     "name": "Julian Champagnie",
+     "team": "SAS",
+     "pos": "SF/PF",
+     "inj": "",
+     "rank": 130,
+     "slot": "SF",
+     "opp": "MEM",
+     "tip": "20:30",
+     "home_away": "away",
+     "matchup_value": 0.3023,
+     "line": {
+      "PTS": 10.87,
+      "REB": 4.68,
+      "AST": 1.72,
+      "STL": 0.86,
+      "BLK": 0.65,
+      "3PM": 2.62,
+      "DD": 0.07
+     },
+     "helps": [
+      "3PM",
+      "REB",
+      "STL"
+     ]
+    },
+    {
+     "id": "4781746",
+     "name": "Javon Small",
+     "team": "MEM",
+     "pos": "PG",
+     "inj": "",
+     "rank": 238,
+     "slot": "G",
+     "opp": "SAS",
+     "tip": "20:30",
+     "home_away": "home",
+     "matchup_value": 0.2072,
+     "line": {
+      "PTS": 7.56,
+      "REB": 2.68,
+      "AST": 3.25,
+      "STL": 0.76,
+      "BLK": 0.09,
+      "3PM": 1.07,
+      "DD": 0.03
+     },
+     "helps": [
+      "AST",
+      "REB",
+      "STL"
+     ]
+    },
+    {
+     "id": "4432810",
+     "name": "Isaiah Stewart",
+     "team": "MEM",
+     "pos": "PF/C",
+     "inj": "",
+     "rank": 218,
+     "slot": "C",
+     "opp": "SAS",
+     "tip": "20:30",
+     "home_away": "home",
+     "matchup_value": 0.2046,
+     "line": {
+      "PTS": 9.93,
+      "REB": 4.59,
+      "AST": 0.77,
+      "STL": 0.19,
+      "BLK": 1.02,
+      "3PM": 0.87,
+      "DD": 0.01
+     },
+     "helps": [
+      "REB",
+      "BLK",
+      "FGM"
+     ]
+    },
+    {
+     "id": "5149077",
+     "name": "Kingston Flemings",
+     "team": "ATL",
+     "pos": "SG/PG",
+     "inj": "",
+     "rank": 283,
+     "slot": "PG",
+     "opp": "BOS",
+     "tip": "18:00",
+     "home_away": "home",
+     "matchup_value": 0.1956,
+     "line": {
+      "PTS": 6.71,
+      "REB": 3.25,
+      "AST": 4.4,
+      "STL": 0.67,
+      "BLK": 0.28,
+      "3PM": 0.39,
+      "DD": 0.0
+     },
+     "helps": [
+      "AST",
+      "REB",
+      "STL"
+     ]
+    },
+    {
+     "id": "4395723",
+     "name": "Keldon Johnson",
+     "team": "SAS",
+     "pos": "SF/PF",
+     "inj": "",
+     "rank": 261,
+     "slot": "F",
+     "opp": "MEM",
+     "tip": "20:30",
+     "home_away": "away",
+     "matchup_value": 0.1955,
+     "line": {
+      "PTS": 8.41,
+      "REB": 4.87,
+      "AST": 1.91,
+      "STL": 0.57,
+      "BLK": 0.09,
+      "3PM": 0.58,
+      "DD": 0.03
+     },
+     "helps": [
+      "REB",
+      "AST",
+      "STL"
+     ]
+    },
+    {
+     "id": "3146557",
+     "name": "Jock Landale",
+     "team": "ATL",
+     "pos": "C",
+     "inj": "",
+     "rank": 271,
+     "slot": "UT",
+     "opp": "BOS",
+     "tip": "18:00",
+     "home_away": "home",
+     "matchup_value": 0.1901,
+     "line": {
+      "PTS": 7.94,
+      "REB": 4.78,
+      "AST": 1.53,
+      "STL": 0.38,
+      "BLK": 0.46,
+      "3PM": 0.78,
+      "DD": 0.06
+     },
+     "helps": [
+      "REB",
+      "AST",
+      "3PM"
+     ]
+    },
+    {
+     "id": "4594326",
+     "name": "Kris Murray",
+     "team": "MEM",
+     "pos": "PF",
+     "inj": "",
+     "rank": 300,
+     "play": 0.94,
+     "slot": "PF",
+     "opp": "SAS",
+     "tip": "20:30",
+     "home_away": "home",
+     "matchup_value": 0.165,
+     "line": {
+      "PTS": 5.39,
+      "REB": 3.34,
+      "AST": 1.53,
+      "STL": 1.34,
+      "BLK": 0.56,
+      "3PM": 0.49,
+      "DD": 0.0
+     },
+     "helps": [
+      "STL",
+      "REB",
+      "AST"
+     ]
+    }
+   ],
+   "bench": [],
+   "no_game": [
+    {
+     "id": "3908809",
+     "name": "Donovan Mitchell",
+     "team": "CLE",
+     "pos": "PG/SG",
+     "inj": "",
+     "rank": 20,
+     "why": "no game",
+     "line": {
+      "PTS": 24.87,
+      "REB": 4.11,
+      "AST": 5.17,
+      "STL": 1.72,
+      "BLK": 0.56,
+      "3PM": 2.33,
+      "DD": 0.05
+     },
+     "helps": [
+      "AST",
+      "STL",
+      "3PM"
+     ]
+    },
+    {
+     "id": "3934672",
+     "name": "Jalen Brunson",
+     "team": "NYK",
+     "pos": "PG",
+     "inj": "",
+     "rank": 56,
+     "why": "no game",
+     "line": {
+      "PTS": 23.83,
+      "REB": 2.96,
+      "AST": 6.03,
+      "STL": 0.76,
+      "BLK": 0.19,
+      "3PM": 2.23,
+      "DD": 0.05
+     },
+     "helps": [
+      "AST",
+      "3PM",
+      "FGM"
+     ]
+    },
+    {
+     "id": "4277905",
+     "name": "Trae Young",
+     "team": "WAS",
+     "pos": "PG",
+     "inj": "",
+     "rank": 24,
+     "why": "no game",
+     "line": {
+      "PTS": 17.02,
+      "REB": 2.39,
+      "AST": 9.09,
+      "STL": 1.15,
+      "BLK": 0.09,
+      "3PM": 2.53,
+      "DD": 0.5
+     },
+     "helps": [
+      "AST",
+      "3PM",
+      "STL"
+     ]
+    },
+    {
+     "id": "4396907",
+     "name": "Darius Garland",
+     "team": "LAC",
+     "pos": "PG",
+     "inj": "",
+     "rank": 67,
+     "why": "no game",
+     "line": {
+      "PTS": 18.06,
+      "REB": 2.2,
+      "AST": 6.7,
+      "STL": 0.67,
+      "BLK": 0.09,
+      "3PM": 2.43,
+      "DD": 0.07
+     },
+     "helps": [
+      "AST",
+      "3PM",
+      "FGM"
+     ]
+    },
+    {
+     "id": "4395628",
+     "name": "Zion Williamson",
+     "team": "NOP",
+     "pos": "PF/C",
+     "inj": "",
+     "rank": 23,
+     "why": "no game",
+     "line": {
+      "PTS": 22.6,
+      "REB": 6.12,
+      "AST": 3.25,
+      "STL": 1.24,
+      "BLK": 0.93,
+      "3PM": 0.49,
+      "DD": 0.12
+     },
+     "helps": [
+      "REB",
+      "FGM",
+      "AST"
+     ]
+    },
+    {
+     "id": "6583",
+     "name": "Anthony Davis",
+     "team": "WAS",
+     "pos": "PF/C",
+     "inj": "",
+     "rank": 7,
+     "why": "no game",
+     "line": {
+      "PTS": 23.92,
+      "REB": 10.7,
+      "AST": 2.77,
+      "STL": 1.15,
+      "BLK": 1.49,
+      "3PM": 0.58,
+      "DD": 0.65
+     },
+     "helps": [
+      "REB",
+      "DD",
+      "FGM"
+     ]
+    }
+   ],
+   "ir": [
+    {
+     "id": "6450",
+     "name": "Kawhi Leonard",
+     "team": "TOR",
+     "pos": "SF/PF",
+     "inj": "OUT",
+     "rank": 14,
+     "line": {
+      "PTS": 23.16,
+      "REB": 6.02,
+      "AST": 3.16,
+      "STL": 1.82,
+      "BLK": 0.56,
+      "3PM": 2.23,
+      "DD": 0.08
+     },
+     "helps": [
+      "REB",
+      "STL",
+      "3PM"
+     ]
+    },
+    {
+     "id": "3907497",
+     "name": "Dejounte Murray",
+     "team": "PHO",
+     "pos": "PG/SG",
+     "inj": "OUT",
+     "rank": 75,
+     "line": {
+      "PTS": 15.88,
+      "REB": 4.78,
+      "AST": 5.26,
+      "STL": 1.43,
+      "BLK": 0.37,
+      "3PM": 1.46,
+      "DD": 0.09
+     },
+     "helps": [
+      "AST",
+      "REB",
+      "STL"
+     ]
+    },
+    {
+     "id": "3064440",
+     "name": "Zach LaVine",
+     "team": "SAC",
+     "pos": "SG/SF",
+     "inj": "OUT",
+     "rank": 57,
+     "line": {
+      "PTS": 19.29,
+      "REB": 3.63,
+      "AST": 2.68,
+      "STL": 0.86,
+      "BLK": 0.37,
+      "3PM": 2.62,
+      "DD": 0.0
+     },
+     "helps": [
+      "3PM",
+      "REB",
+      "AST"
+     ]
+    }
+   ],
+   "open_slots": 2,
+   "after_moves": [
+    "add Kris Murray for Draymond Green"
+   ]
+  },
+  "4280151": {
+   "scoring_period": 50,
+   "date": "2026-12-08",
+   "starters": [
+    {
+     "id": "5104157",
+     "name": "Victor Wembanyama",
+     "team": "SAS",
+     "pos": "C",
+     "inj": "",
+     "rank": 1,
+     "slot": "UT",
+     "opp": "MEM",
+     "tip": "20:30",
+     "home_away": "away",
+     "matchup_value": 0.7212,
+     "line": {
+      "PTS": 30.73,
+      "REB": 11.56,
+      "AST": 3.06,
+      "STL": 1.53,
+      "BLK": 3.16,
+      "3PM": 2.14,
+      "DD": 0.72
+     },
+     "helps": [
+      "REB",
+      "BLK",
+      "FGM"
+     ]
+    },
+    {
+     "id": "4592479",
+     "name": "Julian Champagnie",
+     "team": "SAS",
+     "pos": "SF/PF",
+     "inj": "",
+     "rank": 130,
+     "slot": "SF",
+     "opp": "MEM",
+     "tip": "20:30",
+     "home_away": "away",
+     "matchup_value": 0.3023,
+     "line": {
+      "PTS": 10.87,
+      "REB": 4.68,
+      "AST": 1.72,
+      "STL": 0.86,
+      "BLK": 0.65,
+      "3PM": 2.62,
+      "DD": 0.07
+     },
+     "helps": [
+      "3PM",
+      "REB",
+      "STL"
+     ]
+    },
+    {
+     "id": "4781746",
+     "name": "Javon Small",
+     "team": "MEM",
+     "pos": "PG",
+     "inj": "",
+     "rank": 238,
+     "slot": "G",
+     "opp": "SAS",
+     "tip": "20:30",
+     "home_away": "home",
+     "matchup_value": 0.2072,
+     "line": {
+      "PTS": 7.56,
+      "REB": 2.68,
+      "AST": 3.25,
+      "STL": 0.76,
+      "BLK": 0.09,
+      "3PM": 1.07,
+      "DD": 0.03
+     },
+     "helps": [
+      "AST",
+      "REB",
+      "STL"
+     ]
+    },
+    {
+     "id": "4432810",
+     "name": "Isaiah Stewart",
+     "team": "MEM",
+     "pos": "PF/C",
+     "inj": "",
+     "rank": 218,
+     "slot": "PF",
+     "opp": "SAS",
+     "tip": "20:30",
+     "home_away": "home",
+     "matchup_value": 0.2046,
+     "line": {
+      "PTS": 9.93,
+      "REB": 4.59,
+      "AST": 0.77,
+      "STL": 0.19,
+      "BLK": 1.02,
+      "3PM": 0.87,
+      "DD": 0.01
+     },
+     "helps": [
+      "REB",
+      "BLK",
+      "FGM"
+     ]
+    },
+    {
+     "id": "5149077",
+     "name": "Kingston Flemings",
+     "team": "ATL",
+     "pos": "SG/PG",
+     "inj": "",
+     "rank": 283,
+     "slot": "PG",
+     "opp": "BOS",
+     "tip": "18:00",
+     "home_away": "home",
+     "matchup_value": 0.1956,
+     "line": {
+      "PTS": 6.71,
+      "REB": 3.25,
+      "AST": 4.4,
+      "STL": 0.67,
+      "BLK": 0.28,
+      "3PM": 0.39,
+      "DD": 0.0
+     },
+     "helps": [
+      "AST",
+      "REB",
+      "STL"
+     ]
+    },
+    {
+     "id": "4395723",
+     "name": "Keldon Johnson",
+     "team": "SAS",
+     "pos": "SF/PF",
+     "inj": "",
+     "rank": 261,
+     "slot": "F",
+     "opp": "MEM",
+     "tip": "20:30",
+     "home_away": "away",
+     "matchup_value": 0.1955,
+     "line": {
+      "PTS": 8.41,
+      "REB": 4.87,
+      "AST": 1.91,
+      "STL": 0.57,
+      "BLK": 0.09,
+      "3PM": 0.58,
+      "DD": 0.03
+     },
+     "helps": [
+      "REB",
+      "AST",
+      "STL"
+     ]
+    },
+    {
+     "id": "3146557",
+     "name": "Jock Landale",
+     "team": "ATL",
+     "pos": "C",
+     "inj": "",
+     "rank": 271,
+     "slot": "C",
+     "opp": "BOS",
+     "tip": "18:00",
+     "home_away": "home",
+     "matchup_value": 0.1901,
+     "line": {
+      "PTS": 7.94,
+      "REB": 4.78,
+      "AST": 1.53,
+      "STL": 0.38,
+      "BLK": 0.46,
+      "3PM": 0.78,
+      "DD": 0.06
+     },
+     "helps": [
+      "REB",
+      "AST",
+      "3PM"
+     ]
+    },
+    {
+     "id": "4280151",
+     "name": "Corey Kispert",
+     "team": "ATL",
+     "pos": "SG/SF",
+     "inj": "",
+     "rank": 237,
+     "play": 0.79,
+     "slot": "SG",
+     "opp": "BOS",
+     "tip": "18:00",
+     "home_away": "home",
+     "matchup_value": 0.1465,
+     "line": {
+      "PTS": 8.98,
+      "REB": 2.58,
+      "AST": 1.24,
+      "STL": 0.19,
+      "BLK": 0.19,
+      "3PM": 1.75,
+      "DD": 0.07
+     },
+     "helps": [
+      "3PM",
+      "REB",
+      "AST"
+     ]
+    }
+   ],
+   "bench": [],
+   "no_game": [
+    {
+     "id": "3908809",
+     "name": "Donovan Mitchell",
+     "team": "CLE",
+     "pos": "PG/SG",
+     "inj": "",
+     "rank": 20,
+     "why": "no game",
+     "line": {
+      "PTS": 24.87,
+      "REB": 4.11,
+      "AST": 5.17,
+      "STL": 1.72,
+      "BLK": 0.56,
+      "3PM": 2.33,
+      "DD": 0.05
+     },
+     "helps": [
+      "AST",
+      "STL",
+      "3PM"
+     ]
+    },
+    {
+     "id": "3934672",
+     "name": "Jalen Brunson",
+     "team": "NYK",
+     "pos": "PG",
+     "inj": "",
+     "rank": 56,
+     "why": "no game",
+     "line": {
+      "PTS": 23.83,
+      "REB": 2.96,
+      "AST": 6.03,
+      "STL": 0.76,
+      "BLK": 0.19,
+      "3PM": 2.23,
+      "DD": 0.05
+     },
+     "helps": [
+      "AST",
+      "3PM",
+      "FGM"
+     ]
+    },
+    {
+     "id": "4277905",
+     "name": "Trae Young",
+     "team": "WAS",
+     "pos": "PG",
+     "inj": "",
+     "rank": 24,
+     "why": "no game",
+     "line": {
+      "PTS": 17.02,
+      "REB": 2.39,
+      "AST": 9.09,
+      "STL": 1.15,
+      "BLK": 0.09,
+      "3PM": 2.53,
+      "DD": 0.5
+     },
+     "helps": [
+      "AST",
+      "3PM",
+      "STL"
+     ]
+    },
+    {
+     "id": "4396907",
+     "name": "Darius Garland",
+     "team": "LAC",
+     "pos": "PG",
+     "inj": "",
+     "rank": 67,
+     "why": "no game",
+     "line": {
+      "PTS": 18.06,
+      "REB": 2.2,
+      "AST": 6.7,
+      "STL": 0.67,
+      "BLK": 0.09,
+      "3PM": 2.43,
+      "DD": 0.07
+     },
+     "helps": [
+      "AST",
+      "3PM",
+      "FGM"
+     ]
+    },
+    {
+     "id": "4395628",
+     "name": "Zion Williamson",
+     "team": "NOP",
+     "pos": "PF/C",
+     "inj": "",
+     "rank": 23,
+     "why": "no game",
+     "line": {
+      "PTS": 22.6,
+      "REB": 6.12,
+      "AST": 3.25,
+      "STL": 1.24,
+      "BLK": 0.93,
+      "3PM": 0.49,
+      "DD": 0.12
+     },
+     "helps": [
+      "REB",
+      "FGM",
+      "AST"
+     ]
+    },
+    {
+     "id": "6583",
+     "name": "Anthony Davis",
+     "team": "WAS",
+     "pos": "PF/C",
+     "inj": "",
+     "rank": 7,
+     "why": "no game",
+     "line": {
+      "PTS": 23.92,
+      "REB": 10.7,
+      "AST": 2.77,
+      "STL": 1.15,
+      "BLK": 1.49,
+      "3PM": 0.58,
+      "DD": 0.65
+     },
+     "helps": [
+      "REB",
+      "DD",
+      "FGM"
+     ]
+    }
+   ],
+   "ir": [
+    {
+     "id": "6450",
+     "name": "Kawhi Leonard",
+     "team": "TOR",
+     "pos": "SF/PF",
+     "inj": "OUT",
+     "rank": 14,
+     "line": {
+      "PTS": 23.16,
+      "REB": 6.02,
+      "AST": 3.16,
+      "STL": 1.82,
+      "BLK": 0.56,
+      "3PM": 2.23,
+      "DD": 0.08
+     },
+     "helps": [
+      "REB",
+      "STL",
+      "3PM"
+     ]
+    },
+    {
+     "id": "3907497",
+     "name": "Dejounte Murray",
+     "team": "PHO",
+     "pos": "PG/SG",
+     "inj": "OUT",
+     "rank": 75,
+     "line": {
+      "PTS": 15.88,
+      "REB": 4.78,
+      "AST": 5.26,
+      "STL": 1.43,
+      "BLK": 0.37,
+      "3PM": 1.46,
+      "DD": 0.09
+     },
+     "helps": [
+      "AST",
+      "REB",
+      "STL"
+     ]
+    },
+    {
+     "id": "3064440",
+     "name": "Zach LaVine",
+     "team": "SAC",
+     "pos": "SG/SF",
+     "inj": "OUT",
+     "rank": 57,
+     "line": {
+      "PTS": 19.29,
+      "REB": 3.63,
+      "AST": 2.68,
+      "STL": 0.86,
+      "BLK": 0.37,
+      "3PM": 2.62,
+      "DD": 0.0
+     },
+     "helps": [
+      "3PM",
+      "REB",
+      "AST"
+     ]
+    }
+   ],
+   "open_slots": 2,
+   "after_moves": [
+    "add Corey Kispert for Draymond Green"
+   ]
+  },
+  "4351852": {
+   "scoring_period": 50,
+   "date": "2026-12-08",
+   "starters": [
+    {
+     "id": "5104157",
+     "name": "Victor Wembanyama",
+     "team": "SAS",
+     "pos": "C",
+     "inj": "",
+     "rank": 1,
+     "slot": "UT",
+     "opp": "MEM",
+     "tip": "20:30",
+     "home_away": "away",
+     "matchup_value": 0.7212,
+     "line": {
+      "PTS": 30.73,
+      "REB": 11.56,
+      "AST": 3.06,
+      "STL": 1.53,
+      "BLK": 3.16,
+      "3PM": 2.14,
+      "DD": 0.72
+     },
+     "helps": [
+      "REB",
+      "BLK",
+      "FGM"
+     ]
+    },
+    {
+     "id": "4592479",
+     "name": "Julian Champagnie",
+     "team": "SAS",
+     "pos": "SF/PF",
+     "inj": "",
+     "rank": 130,
+     "slot": "SF",
+     "opp": "MEM",
+     "tip": "20:30",
+     "home_away": "away",
+     "matchup_value": 0.3023,
+     "line": {
+      "PTS": 10.87,
+      "REB": 4.68,
+      "AST": 1.72,
+      "STL": 0.86,
+      "BLK": 0.65,
+      "3PM": 2.62,
+      "DD": 0.07
+     },
+     "helps": [
+      "3PM",
+      "REB",
+      "STL"
+     ]
+    },
+    {
+     "id": "5112087",
+     "name": "Jaylen Wells",
+     "team": "MEM",
+     "pos": "SG/SF",
+     "inj": "",
+     "rank": 184,
+     "slot": "SG",
+     "opp": "SAS",
+     "tip": "20:30",
+     "home_away": "home",
+     "matchup_value": 0.2344,
+     "line": {
+      "PTS": 10.4,
+      "REB": 3.34,
+      "AST": 1.15,
+      "STL": 0.57,
+      "BLK": 0.28,
+      "3PM": 1.94,
+      "DD": 0.0
+     },
+     "helps": [
+      "3PM",
+      "REB",
+      "STL"
+     ]
+    },
+    {
+     "id": "4432810",
+     "name": "Isaiah Stewart",
+     "team": "MEM",
+     "pos": "PF/C",
+     "inj": "",
+     "rank": 218,
+     "slot": "PF",
+     "opp": "SAS",
+     "tip": "20:30",
+     "home_away": "home",
+     "matchup_value": 0.2046,
+     "line": {
+      "PTS": 9.93,
+      "REB": 4.59,
+      "AST": 0.77,
+      "STL": 0.19,
+      "BLK": 1.02,
+      "3PM": 0.87,
+      "DD": 0.01
+     },
+     "helps": [
+      "REB",
+      "BLK",
+      "FGM"
+     ]
+    },
+    {
+     "id": "5149077",
+     "name": "Kingston Flemings",
+     "team": "ATL",
+     "pos": "SG/PG",
+     "inj": "",
+     "rank": 283,
+     "slot": "PG",
+     "opp": "BOS",
+     "tip": "18:00",
+     "home_away": "home",
+     "matchup_value": 0.1956,
+     "line": {
+      "PTS": 6.71,
+      "REB": 3.25,
+      "AST": 4.4,
+      "STL": 0.67,
+      "BLK": 0.28,
+      "3PM": 0.39,
+      "DD": 0.0
+     },
+     "helps": [
+      "AST",
+      "REB",
+      "STL"
+     ]
+    },
+    {
+     "id": "4395723",
+     "name": "Keldon Johnson",
+     "team": "SAS",
+     "pos": "SF/PF",
+     "inj": "",
+     "rank": 261,
+     "slot": "F",
+     "opp": "MEM",
+     "tip": "20:30",
+     "home_away": "away",
+     "matchup_value": 0.1955,
+     "line": {
+      "PTS": 8.41,
+      "REB": 4.87,
+      "AST": 1.91,
+      "STL": 0.57,
+      "BLK": 0.09,
+      "3PM": 0.58,
+      "DD": 0.03
+     },
+     "helps": [
+      "REB",
+      "AST",
+      "STL"
+     ]
+    },
+    {
+     "id": "3146557",
+     "name": "Jock Landale",
+     "team": "ATL",
+     "pos": "C",
+     "inj": "",
+     "rank": 271,
+     "slot": "UT",
+     "opp": "BOS",
+     "tip": "18:00",
+     "home_away": "home",
+     "matchup_value": 0.1901,
+     "line": {
+      "PTS": 7.94,
+      "REB": 4.78,
+      "AST": 1.53,
+      "STL": 0.38,
+      "BLK": 0.46,
+      "3PM": 0.78,
+      "DD": 0.06
+     },
+     "helps": [
+      "REB",
+      "AST",
+      "3PM"
+     ]
+    },
+    {
+     "id": "4351852",
+     "name": "Mitchell Robinson",
+     "team": "BOS",
+     "pos": "C",
+     "inj": "",
+     "rank": 355,
+     "slot": "C",
+     "opp": "ATL",
+     "tip": "18:00",
+     "home_away": "away",
+     "matchup_value": 0.1446,
+     "line": {
+      "PTS": 4.54,
+      "REB": 6.21,
+      "AST": 0.67,
+      "STL": 0.57,
+      "BLK": 0.93,
+      "3PM": 0.0,
+      "DD": 0.02
+     },
+     "helps": [
+      "REB",
+      "STL",
+      "BLK"
+     ]
+    }
+   ],
+   "bench": [],
+   "no_game": [
+    {
+     "id": "3908809",
+     "name": "Donovan Mitchell",
+     "team": "CLE",
+     "pos": "PG/SG",
+     "inj": "",
+     "rank": 20,
+     "why": "no game",
+     "line": {
+      "PTS": 24.87,
+      "REB": 4.11,
+      "AST": 5.17,
+      "STL": 1.72,
+      "BLK": 0.56,
+      "3PM": 2.33,
+      "DD": 0.05
+     },
+     "helps": [
+      "AST",
+      "STL",
+      "3PM"
+     ]
+    },
+    {
+     "id": "3934672",
+     "name": "Jalen Brunson",
+     "team": "NYK",
+     "pos": "PG",
+     "inj": "",
+     "rank": 56,
+     "why": "no game",
+     "line": {
+      "PTS": 23.83,
+      "REB": 2.96,
+      "AST": 6.03,
+      "STL": 0.76,
+      "BLK": 0.19,
+      "3PM": 2.23,
+      "DD": 0.05
+     },
+     "helps": [
+      "AST",
+      "3PM",
+      "FGM"
+     ]
+    },
+    {
+     "id": "4277905",
+     "name": "Trae Young",
+     "team": "WAS",
+     "pos": "PG",
+     "inj": "",
+     "rank": 24,
+     "why": "no game",
+     "line": {
+      "PTS": 17.02,
+      "REB": 2.39,
+      "AST": 9.09,
+      "STL": 1.15,
+      "BLK": 0.09,
+      "3PM": 2.53,
+      "DD": 0.5
+     },
+     "helps": [
+      "AST",
+      "3PM",
+      "STL"
+     ]
+    },
+    {
+     "id": "4396907",
+     "name": "Darius Garland",
+     "team": "LAC",
+     "pos": "PG",
+     "inj": "",
+     "rank": 67,
+     "why": "no game",
+     "line": {
+      "PTS": 18.06,
+      "REB": 2.2,
+      "AST": 6.7,
+      "STL": 0.67,
+      "BLK": 0.09,
+      "3PM": 2.43,
+      "DD": 0.07
+     },
+     "helps": [
+      "AST",
+      "3PM",
+      "FGM"
+     ]
+    },
+    {
+     "id": "4395628",
+     "name": "Zion Williamson",
+     "team": "NOP",
+     "pos": "PF/C",
+     "inj": "",
+     "rank": 23,
+     "why": "no game",
+     "line": {
+      "PTS": 22.6,
+      "REB": 6.12,
+      "AST": 3.25,
+      "STL": 1.24,
+      "BLK": 0.93,
+      "3PM": 0.49,
+      "DD": 0.12
+     },
+     "helps": [
+      "REB",
+      "FGM",
+      "AST"
+     ]
+    },
+    {
+     "id": "6583",
+     "name": "Anthony Davis",
+     "team": "WAS",
+     "pos": "PF/C",
+     "inj": "",
+     "rank": 7,
+     "why": "no game",
+     "line": {
+      "PTS": 23.92,
+      "REB": 10.7,
+      "AST": 2.77,
+      "STL": 1.15,
+      "BLK": 1.49,
+      "3PM": 0.58,
+      "DD": 0.65
+     },
+     "helps": [
+      "REB",
+      "DD",
+      "FGM"
+     ]
+    }
+   ],
+   "ir": [
+    {
+     "id": "6450",
+     "name": "Kawhi Leonard",
+     "team": "TOR",
+     "pos": "SF/PF",
+     "inj": "OUT",
+     "rank": 14,
+     "line": {
+      "PTS": 23.16,
+      "REB": 6.02,
+      "AST": 3.16,
+      "STL": 1.82,
+      "BLK": 0.56,
+      "3PM": 2.23,
+      "DD": 0.08
+     },
+     "helps": [
+      "REB",
+      "STL",
+      "3PM"
+     ]
+    },
+    {
+     "id": "3907497",
+     "name": "Dejounte Murray",
+     "team": "PHO",
+     "pos": "PG/SG",
+     "inj": "OUT",
+     "rank": 75,
+     "line": {
+      "PTS": 15.88,
+      "REB": 4.78,
+      "AST": 5.26,
+      "STL": 1.43,
+      "BLK": 0.37,
+      "3PM": 1.46,
+      "DD": 0.09
+     },
+     "helps": [
+      "AST",
+      "REB",
+      "STL"
+     ]
+    },
+    {
+     "id": "3064440",
+     "name": "Zach LaVine",
+     "team": "SAC",
+     "pos": "SG/SF",
+     "inj": "OUT",
+     "rank": 57,
+     "line": {
+      "PTS": 19.29,
+      "REB": 3.63,
+      "AST": 2.68,
+      "STL": 0.86,
+      "BLK": 0.37,
+      "3PM": 2.62,
+      "DD": 0.0
+     },
+     "helps": [
+      "3PM",
+      "REB",
+      "AST"
+     ]
+    }
+   ],
+   "open_slots": 2,
+   "after_moves": [
+    "add Mitchell Robinson for Nic Claxton"
+   ]
+  },
+  "3064560": {
+   "scoring_period": 50,
+   "date": "2026-12-08",
+   "starters": [
+    {
+     "id": "5104157",
+     "name": "Victor Wembanyama",
+     "team": "SAS",
+     "pos": "C",
+     "inj": "",
+     "rank": 1,
+     "slot": "UT",
+     "opp": "MEM",
+     "tip": "20:30",
+     "home_away": "away",
+     "matchup_value": 0.7212,
+     "line": {
+      "PTS": 30.73,
+      "REB": 11.56,
+      "AST": 3.06,
+      "STL": 1.53,
+      "BLK": 3.16,
+      "3PM": 2.14,
+      "DD": 0.72
+     },
+     "helps": [
+      "REB",
+      "BLK",
+      "FGM"
+     ]
+    },
+    {
+     "id": "4592479",
+     "name": "Julian Champagnie",
+     "team": "SAS",
+     "pos": "SF/PF",
+     "inj": "",
+     "rank": 130,
+     "slot": "SF",
+     "opp": "MEM",
+     "tip": "20:30",
+     "home_away": "away",
+     "matchup_value": 0.3023,
+     "line": {
+      "PTS": 10.87,
+      "REB": 4.68,
+      "AST": 1.72,
+      "STL": 0.86,
+      "BLK": 0.65,
+      "3PM": 2.62,
+      "DD": 0.07
+     },
+     "helps": [
+      "3PM",
+      "REB",
+      "STL"
+     ]
+    },
+    {
+     "id": "5112087",
+     "name": "Jaylen Wells",
+     "team": "MEM",
+     "pos": "SG/SF",
+     "inj": "",
+     "rank": 184,
+     "slot": "SG",
+     "opp": "SAS",
+     "tip": "20:30",
+     "home_away": "home",
+     "matchup_value": 0.2344,
+     "line": {
+      "PTS": 10.4,
+      "REB": 3.34,
+      "AST": 1.15,
+      "STL": 0.57,
+      "BLK": 0.28,
+      "3PM": 1.94,
+      "DD": 0.0
+     },
+     "helps": [
+      "3PM",
+      "REB",
+      "STL"
+     ]
+    },
+    {
+     "id": "4432810",
+     "name": "Isaiah Stewart",
+     "team": "MEM",
+     "pos": "PF/C",
+     "inj": "",
+     "rank": 218,
+     "slot": "PF",
+     "opp": "SAS",
+     "tip": "20:30",
+     "home_away": "home",
+     "matchup_value": 0.2046,
+     "line": {
+      "PTS": 9.93,
+      "REB": 4.59,
+      "AST": 0.77,
+      "STL": 0.19,
+      "BLK": 1.02,
+      "3PM": 0.87,
+      "DD": 0.01
+     },
+     "helps": [
+      "REB",
+      "BLK",
+      "FGM"
+     ]
+    },
+    {
+     "id": "5149077",
+     "name": "Kingston Flemings",
+     "team": "ATL",
+     "pos": "SG/PG",
+     "inj": "",
+     "rank": 283,
+     "slot": "PG",
+     "opp": "BOS",
+     "tip": "18:00",
+     "home_away": "home",
+     "matchup_value": 0.1956,
+     "line": {
+      "PTS": 6.71,
+      "REB": 3.25,
+      "AST": 4.4,
+      "STL": 0.67,
+      "BLK": 0.28,
+      "3PM": 0.39,
+      "DD": 0.0
+     },
+     "helps": [
+      "AST",
+      "REB",
+      "STL"
+     ]
+    },
+    {
+     "id": "4395723",
+     "name": "Keldon Johnson",
+     "team": "SAS",
+     "pos": "SF/PF",
+     "inj": "",
+     "rank": 261,
+     "slot": "F",
+     "opp": "MEM",
+     "tip": "20:30",
+     "home_away": "away",
+     "matchup_value": 0.1955,
+     "line": {
+      "PTS": 8.41,
+      "REB": 4.87,
+      "AST": 1.91,
+      "STL": 0.57,
+      "BLK": 0.09,
+      "3PM": 0.58,
+      "DD": 0.03
+     },
+     "helps": [
+      "REB",
+      "AST",
+      "STL"
+     ]
+    },
+    {
+     "id": "3146557",
+     "name": "Jock Landale",
+     "team": "ATL",
+     "pos": "C",
+     "inj": "",
+     "rank": 271,
+     "slot": "UT",
+     "opp": "BOS",
+     "tip": "18:00",
+     "home_away": "home",
+     "matchup_value": 0.1901,
+     "line": {
+      "PTS": 7.94,
+      "REB": 4.78,
+      "AST": 1.53,
+      "STL": 0.38,
+      "BLK": 0.46,
+      "3PM": 0.78,
+      "DD": 0.06
+     },
+     "helps": [
+      "REB",
+      "AST",
+      "3PM"
+     ]
+    },
+    {
+     "id": "3064560",
+     "name": "Luke Kornet",
+     "team": "SAS",
+     "pos": "C",
+     "inj": "",
+     "rank": 311,
+     "slot": "C",
+     "opp": "MEM",
+     "tip": "20:30",
+     "home_away": "away",
+     "matchup_value": 0.143,
+     "line": {
+      "PTS": 4.35,
+      "REB": 3.73,
+      "AST": 1.34,
+      "STL": 0.19,
+      "BLK": 0.37,
+      "3PM": 0.0,
+      "DD": 0.07
+     },
+     "helps": [
+      "REB",
+      "AST",
+      "FGM"
+     ]
+    }
+   ],
+   "bench": [],
+   "no_game": [
+    {
+     "id": "3908809",
+     "name": "Donovan Mitchell",
+     "team": "CLE",
+     "pos": "PG/SG",
+     "inj": "",
+     "rank": 20,
+     "why": "no game",
+     "line": {
+      "PTS": 24.87,
+      "REB": 4.11,
+      "AST": 5.17,
+      "STL": 1.72,
+      "BLK": 0.56,
+      "3PM": 2.33,
+      "DD": 0.05
+     },
+     "helps": [
+      "AST",
+      "STL",
+      "3PM"
+     ]
+    },
+    {
+     "id": "3934672",
+     "name": "Jalen Brunson",
+     "team": "NYK",
+     "pos": "PG",
+     "inj": "",
+     "rank": 56,
+     "why": "no game",
+     "line": {
+      "PTS": 23.83,
+      "REB": 2.96,
+      "AST": 6.03,
+      "STL": 0.76,
+      "BLK": 0.19,
+      "3PM": 2.23,
+      "DD": 0.05
+     },
+     "helps": [
+      "AST",
+      "3PM",
+      "FGM"
+     ]
+    },
+    {
+     "id": "4277905",
+     "name": "Trae Young",
+     "team": "WAS",
+     "pos": "PG",
+     "inj": "",
+     "rank": 24,
+     "why": "no game",
+     "line": {
+      "PTS": 17.02,
+      "REB": 2.39,
+      "AST": 9.09,
+      "STL": 1.15,
+      "BLK": 0.09,
+      "3PM": 2.53,
+      "DD": 0.5
+     },
+     "helps": [
+      "AST",
+      "3PM",
+      "STL"
+     ]
+    },
+    {
+     "id": "4396907",
+     "name": "Darius Garland",
+     "team": "LAC",
+     "pos": "PG",
+     "inj": "",
+     "rank": 67,
+     "why": "no game",
+     "line": {
+      "PTS": 18.06,
+      "REB": 2.2,
+      "AST": 6.7,
+      "STL": 0.67,
+      "BLK": 0.09,
+      "3PM": 2.43,
+      "DD": 0.07
+     },
+     "helps": [
+      "AST",
+      "3PM",
+      "FGM"
+     ]
+    },
+    {
+     "id": "4395628",
+     "name": "Zion Williamson",
+     "team": "NOP",
+     "pos": "PF/C",
+     "inj": "",
+     "rank": 23,
+     "why": "no game",
+     "line": {
+      "PTS": 22.6,
+      "REB": 6.12,
+      "AST": 3.25,
+      "STL": 1.24,
+      "BLK": 0.93,
+      "3PM": 0.49,
+      "DD": 0.12
+     },
+     "helps": [
+      "REB",
+      "FGM",
+      "AST"
+     ]
+    },
+    {
+     "id": "6583",
+     "name": "Anthony Davis",
+     "team": "WAS",
+     "pos": "PF/C",
+     "inj": "",
+     "rank": 7,
+     "why": "no game",
+     "line": {
+      "PTS": 23.92,
+      "REB": 10.7,
+      "AST": 2.77,
+      "STL": 1.15,
+      "BLK": 1.49,
+      "3PM": 0.58,
+      "DD": 0.65
+     },
+     "helps": [
+      "REB",
+      "DD",
+      "FGM"
+     ]
+    }
+   ],
+   "ir": [
+    {
+     "id": "6450",
+     "name": "Kawhi Leonard",
+     "team": "TOR",
+     "pos": "SF/PF",
+     "inj": "OUT",
+     "rank": 14,
+     "line": {
+      "PTS": 23.16,
+      "REB": 6.02,
+      "AST": 3.16,
+      "STL": 1.82,
+      "BLK": 0.56,
+      "3PM": 2.23,
+      "DD": 0.08
+     },
+     "helps": [
+      "REB",
+      "STL",
+      "3PM"
+     ]
+    },
+    {
+     "id": "3907497",
+     "name": "Dejounte Murray",
+     "team": "PHO",
+     "pos": "PG/SG",
+     "inj": "OUT",
+     "rank": 75,
+     "line": {
+      "PTS": 15.88,
+      "REB": 4.78,
+      "AST": 5.26,
+      "STL": 1.43,
+      "BLK": 0.37,
+      "3PM": 1.46,
+      "DD": 0.09
+     },
+     "helps": [
+      "AST",
+      "REB",
+      "STL"
+     ]
+    },
+    {
+     "id": "3064440",
+     "name": "Zach LaVine",
+     "team": "SAC",
+     "pos": "SG/SF",
+     "inj": "OUT",
+     "rank": 57,
+     "line": {
+      "PTS": 19.29,
+      "REB": 3.63,
+      "AST": 2.68,
+      "STL": 0.86,
+      "BLK": 0.37,
+      "3PM": 2.62,
+      "DD": 0.0
+     },
+     "helps": [
+      "3PM",
+      "REB",
+      "AST"
+     ]
+    }
+   ],
+   "open_slots": 2,
+   "after_moves": [
+    "add Luke Kornet for Nic Claxton"
+   ]
+  },
+  "4683689": {
+   "scoring_period": 50,
+   "date": "2026-12-08",
+   "starters": [
+    {
+     "id": "5104157",
+     "name": "Victor Wembanyama",
+     "team": "SAS",
+     "pos": "C",
+     "inj": "",
+     "rank": 1,
+     "slot": "UT",
+     "opp": "MEM",
+     "tip": "20:30",
+     "home_away": "away",
+     "matchup_value": 0.7212,
+     "line": {
+      "PTS": 30.73,
+      "REB": 11.56,
+      "AST": 3.06,
+      "STL": 1.53,
+      "BLK": 3.16,
+      "3PM": 2.14,
+      "DD": 0.72
+     },
+     "helps": [
+      "REB",
+      "BLK",
+      "FGM"
+     ]
+    },
+    {
+     "id": "4592479",
+     "name": "Julian Champagnie",
+     "team": "SAS",
+     "pos": "SF/PF",
+     "inj": "",
+     "rank": 130,
+     "slot": "PF",
+     "opp": "MEM",
+     "tip": "20:30",
+     "home_away": "away",
+     "matchup_value": 0.3023,
+     "line": {
+      "PTS": 10.87,
+      "REB": 4.68,
+      "AST": 1.72,
+      "STL": 0.86,
+      "BLK": 0.65,
+      "3PM": 2.62,
+      "DD": 0.07
+     },
+     "helps": [
+      "3PM",
+      "REB",
+      "STL"
+     ]
+    },
+    {
+     "id": "5112087",
+     "name": "Jaylen Wells",
+     "team": "MEM",
+     "pos": "SG/SF",
+     "inj": "",
+     "rank": 184,
+     "slot": "SG",
+     "opp": "SAS",
+     "tip": "20:30",
+     "home_away": "home",
+     "matchup_value": 0.2344,
+     "line": {
+      "PTS": 10.4,
+      "REB": 3.34,
+      "AST": 1.15,
+      "STL": 0.57,
+      "BLK": 0.28,
+      "3PM": 1.94,
+      "DD": 0.0
+     },
+     "helps": [
+      "3PM",
+      "REB",
+      "STL"
+     ]
+    },
+    {
+     "id": "4432810",
+     "name": "Isaiah Stewart",
+     "team": "MEM",
+     "pos": "PF/C",
+     "inj": "",
+     "rank": 218,
+     "slot": "C",
+     "opp": "SAS",
+     "tip": "20:30",
+     "home_away": "home",
+     "matchup_value": 0.2046,
+     "line": {
+      "PTS": 9.93,
+      "REB": 4.59,
+      "AST": 0.77,
+      "STL": 0.19,
+      "BLK": 1.02,
+      "3PM": 0.87,
+      "DD": 0.01
+     },
+     "helps": [
+      "REB",
+      "BLK",
+      "FGM"
+     ]
+    },
+    {
+     "id": "5149077",
+     "name": "Kingston Flemings",
+     "team": "ATL",
+     "pos": "SG/PG",
+     "inj": "",
+     "rank": 283,
+     "slot": "PG",
+     "opp": "BOS",
+     "tip": "18:00",
+     "home_away": "home",
+     "matchup_value": 0.1956,
+     "line": {
+      "PTS": 6.71,
+      "REB": 3.25,
+      "AST": 4.4,
+      "STL": 0.67,
+      "BLK": 0.28,
+      "3PM": 0.39,
+      "DD": 0.0
+     },
+     "helps": [
+      "AST",
+      "REB",
+      "STL"
+     ]
+    },
+    {
+     "id": "4395723",
+     "name": "Keldon Johnson",
+     "team": "SAS",
+     "pos": "SF/PF",
+     "inj": "",
+     "rank": 261,
+     "slot": "F",
+     "opp": "MEM",
+     "tip": "20:30",
+     "home_away": "away",
+     "matchup_value": 0.1955,
+     "line": {
+      "PTS": 8.41,
+      "REB": 4.87,
+      "AST": 1.91,
+      "STL": 0.57,
+      "BLK": 0.09,
+      "3PM": 0.58,
+      "DD": 0.03
+     },
+     "helps": [
+      "REB",
+      "AST",
+      "STL"
+     ]
+    },
+    {
+     "id": "3146557",
+     "name": "Jock Landale",
+     "team": "ATL",
+     "pos": "C",
+     "inj": "",
+     "rank": 271,
+     "slot": "UT",
+     "opp": "BOS",
+     "tip": "18:00",
+     "home_away": "home",
+     "matchup_value": 0.1901,
+     "line": {
+      "PTS": 7.94,
+      "REB": 4.78,
+      "AST": 1.53,
+      "STL": 0.38,
+      "BLK": 0.46,
+      "3PM": 0.78,
+      "DD": 0.06
+     },
+     "helps": [
+      "REB",
+      "AST",
+      "3PM"
+     ]
+    },
+    {
+     "id": "4683689",
+     "name": "Jordan Walsh",
+     "team": "BOS",
+     "pos": "SF",
+     "inj": "",
+     "rank": 284,
+     "play": 0.88,
+     "slot": "SF",
+     "opp": "ATL",
+     "tip": "18:00",
+     "home_away": "away",
+     "matchup_value": 0.1421,
+     "line": {
+      "PTS": 5.86,
+      "REB": 3.15,
+      "AST": 0.38,
+      "STL": 0.67,
+      "BLK": 0.28,
+      "3PM": 0.87,
+      "DD": 0.0
+     },
+     "helps": [
+      "REB",
+      "STL",
+      "3PM"
+     ]
+    }
+   ],
+   "bench": [],
+   "no_game": [
+    {
+     "id": "3908809",
+     "name": "Donovan Mitchell",
+     "team": "CLE",
+     "pos": "PG/SG",
+     "inj": "",
+     "rank": 20,
+     "why": "no game",
+     "line": {
+      "PTS": 24.87,
+      "REB": 4.11,
+      "AST": 5.17,
+      "STL": 1.72,
+      "BLK": 0.56,
+      "3PM": 2.33,
+      "DD": 0.05
+     },
+     "helps": [
+      "AST",
+      "STL",
+      "3PM"
+     ]
+    },
+    {
+     "id": "3934672",
+     "name": "Jalen Brunson",
+     "team": "NYK",
+     "pos": "PG",
+     "inj": "",
+     "rank": 56,
+     "why": "no game",
+     "line": {
+      "PTS": 23.83,
+      "REB": 2.96,
+      "AST": 6.03,
+      "STL": 0.76,
+      "BLK": 0.19,
+      "3PM": 2.23,
+      "DD": 0.05
+     },
+     "helps": [
+      "AST",
+      "3PM",
+      "FGM"
+     ]
+    },
+    {
+     "id": "4277905",
+     "name": "Trae Young",
+     "team": "WAS",
+     "pos": "PG",
+     "inj": "",
+     "rank": 24,
+     "why": "no game",
+     "line": {
+      "PTS": 17.02,
+      "REB": 2.39,
+      "AST": 9.09,
+      "STL": 1.15,
+      "BLK": 0.09,
+      "3PM": 2.53,
+      "DD": 0.5
+     },
+     "helps": [
+      "AST",
+      "3PM",
+      "STL"
+     ]
+    },
+    {
+     "id": "4396907",
+     "name": "Darius Garland",
+     "team": "LAC",
+     "pos": "PG",
+     "inj": "",
+     "rank": 67,
+     "why": "no game",
+     "line": {
+      "PTS": 18.06,
+      "REB": 2.2,
+      "AST": 6.7,
+      "STL": 0.67,
+      "BLK": 0.09,
+      "3PM": 2.43,
+      "DD": 0.07
+     },
+     "helps": [
+      "AST",
+      "3PM",
+      "FGM"
+     ]
+    },
+    {
+     "id": "4395628",
+     "name": "Zion Williamson",
+     "team": "NOP",
+     "pos": "PF/C",
+     "inj": "",
+     "rank": 23,
+     "why": "no game",
+     "line": {
+      "PTS": 22.6,
+      "REB": 6.12,
+      "AST": 3.25,
+      "STL": 1.24,
+      "BLK": 0.93,
+      "3PM": 0.49,
+      "DD": 0.12
+     },
+     "helps": [
+      "REB",
+      "FGM",
+      "AST"
+     ]
+    },
+    {
+     "id": "6583",
+     "name": "Anthony Davis",
+     "team": "WAS",
+     "pos": "PF/C",
+     "inj": "",
+     "rank": 7,
+     "why": "no game",
+     "line": {
+      "PTS": 23.92,
+      "REB": 10.7,
+      "AST": 2.77,
+      "STL": 1.15,
+      "BLK": 1.49,
+      "3PM": 0.58,
+      "DD": 0.65
+     },
+     "helps": [
+      "REB",
+      "DD",
+      "FGM"
+     ]
+    }
+   ],
+   "ir": [
+    {
+     "id": "6450",
+     "name": "Kawhi Leonard",
+     "team": "TOR",
+     "pos": "SF/PF",
+     "inj": "OUT",
+     "rank": 14,
+     "line": {
+      "PTS": 23.16,
+      "REB": 6.02,
+      "AST": 3.16,
+      "STL": 1.82,
+      "BLK": 0.56,
+      "3PM": 2.23,
+      "DD": 0.08
+     },
+     "helps": [
+      "REB",
+      "STL",
+      "3PM"
+     ]
+    },
+    {
+     "id": "3907497",
+     "name": "Dejounte Murray",
+     "team": "PHO",
+     "pos": "PG/SG",
+     "inj": "OUT",
+     "rank": 75,
+     "line": {
+      "PTS": 15.88,
+      "REB": 4.78,
+      "AST": 5.26,
+      "STL": 1.43,
+      "BLK": 0.37,
+      "3PM": 1.46,
+      "DD": 0.09
+     },
+     "helps": [
+      "AST",
+      "REB",
+      "STL"
+     ]
+    },
+    {
+     "id": "3064440",
+     "name": "Zach LaVine",
+     "team": "SAC",
+     "pos": "SG/SF",
+     "inj": "OUT",
+     "rank": 57,
+     "line": {
+      "PTS": 19.29,
+      "REB": 3.63,
+      "AST": 2.68,
+      "STL": 0.86,
+      "BLK": 0.37,
+      "3PM": 2.62,
+      "DD": 0.0
+     },
+     "helps": [
+      "3PM",
+      "REB",
+      "AST"
+     ]
+    }
+   ],
+   "open_slots": 2,
+   "after_moves": [
+    "add Jordan Walsh for Nic Claxton"
+   ]
+  },
+  "5106262": {
+   "scoring_period": 50,
+   "date": "2026-12-08",
+   "starters": [
+    {
+     "id": "5104157",
+     "name": "Victor Wembanyama",
+     "team": "SAS",
+     "pos": "C",
+     "inj": "",
+     "rank": 1,
+     "slot": "UT",
+     "opp": "MEM",
+     "tip": "20:30",
+     "home_away": "away",
+     "matchup_value": 0.7212,
+     "line": {
+      "PTS": 30.73,
+      "REB": 11.56,
+      "AST": 3.06,
+      "STL": 1.53,
+      "BLK": 3.16,
+      "3PM": 2.14,
+      "DD": 0.72
+     },
+     "helps": [
+      "REB",
+      "BLK",
+      "FGM"
+     ]
+    },
+    {
+     "id": "4592479",
+     "name": "Julian Champagnie",
+     "team": "SAS",
+     "pos": "SF/PF",
+     "inj": "",
+     "rank": 130,
+     "slot": "SF",
+     "opp": "MEM",
+     "tip": "20:30",
+     "home_away": "away",
+     "matchup_value": 0.3023,
+     "line": {
+      "PTS": 10.87,
+      "REB": 4.68,
+      "AST": 1.72,
+      "STL": 0.86,
+      "BLK": 0.65,
+      "3PM": 2.62,
+      "DD": 0.07
+     },
+     "helps": [
+      "3PM",
+      "REB",
+      "STL"
+     ]
+    },
+    {
+     "id": "5112087",
+     "name": "Jaylen Wells",
+     "team": "MEM",
+     "pos": "SG/SF",
+     "inj": "",
+     "rank": 184,
+     "slot": "SG",
+     "opp": "SAS",
+     "tip": "20:30",
+     "home_away": "home",
+     "matchup_value": 0.2344,
+     "line": {
+      "PTS": 10.4,
+      "REB": 3.34,
+      "AST": 1.15,
+      "STL": 0.57,
+      "BLK": 0.28,
+      "3PM": 1.94,
+      "DD": 0.0
+     },
+     "helps": [
+      "3PM",
+      "REB",
+      "STL"
+     ]
+    },
+    {
+     "id": "4781746",
+     "name": "Javon Small",
+     "team": "MEM",
+     "pos": "PG",
+     "inj": "",
+     "rank": 238,
+     "slot": "G",
+     "opp": "SAS",
+     "tip": "20:30",
+     "home_away": "home",
+     "matchup_value": 0.2072,
+     "line": {
+      "PTS": 7.56,
+      "REB": 2.68,
+      "AST": 3.25,
+      "STL": 0.76,
+      "BLK": 0.09,
+      "3PM": 1.07,
+      "DD": 0.03
+     },
+     "helps": [
+      "AST",
+      "REB",
+      "STL"
+     ]
+    },
+    {
+     "id": "5149077",
+     "name": "Kingston Flemings",
+     "team": "ATL",
+     "pos": "SG/PG",
+     "inj": "",
+     "rank": 283,
+     "slot": "PG",
+     "opp": "BOS",
+     "tip": "18:00",
+     "home_away": "home",
+     "matchup_value": 0.1956,
+     "line": {
+      "PTS": 6.71,
+      "REB": 3.25,
+      "AST": 4.4,
+      "STL": 0.67,
+      "BLK": 0.28,
+      "3PM": 0.39,
+      "DD": 0.0
+     },
+     "helps": [
+      "AST",
+      "REB",
+      "STL"
+     ]
+    },
+    {
+     "id": "4395723",
+     "name": "Keldon Johnson",
+     "team": "SAS",
+     "pos": "SF/PF",
+     "inj": "",
+     "rank": 261,
+     "slot": "F",
+     "opp": "MEM",
+     "tip": "20:30",
+     "home_away": "away",
+     "matchup_value": 0.1955,
+     "line": {
+      "PTS": 8.41,
+      "REB": 4.87,
+      "AST": 1.91,
+      "STL": 0.57,
+      "BLK": 0.09,
+      "3PM": 0.58,
+      "DD": 0.03
+     },
+     "helps": [
+      "REB",
+      "AST",
+      "STL"
+     ]
+    },
+    {
+     "id": "3146557",
+     "name": "Jock Landale",
+     "team": "ATL",
+     "pos": "C",
+     "inj": "",
+     "rank": 271,
+     "slot": "C",
+     "opp": "BOS",
+     "tip": "18:00",
+     "home_away": "home",
+     "matchup_value": 0.1901,
+     "line": {
+      "PTS": 7.94,
+      "REB": 4.78,
+      "AST": 1.53,
+      "STL": 0.38,
+      "BLK": 0.46,
+      "3PM": 0.78,
+      "DD": 0.06
+     },
+     "helps": [
+      "REB",
+      "AST",
+      "3PM"
+     ]
+    },
+    {
+     "id": "5106262",
+     "name": "Zuby Ejiofor",
+     "team": "ATL",
+     "pos": "PF",
+     "inj": "",
+     "rank": 362,
+     "play": 0.93,
+     "slot": "PF",
+     "opp": "BOS",
+     "tip": "18:00",
+     "home_away": "home",
+     "matchup_value": 0.1295,
+     "line": {
+      "PTS": 4.82,
+      "REB": 3.44,
+      "AST": 1.63,
+      "STL": 0.57,
+      "BLK": 0.19,
+      "3PM": 0.39,
+      "DD": 0.0
+     },
+     "helps": [
+      "REB",
+      "AST",
+      "STL"
+     ]
+    }
+   ],
+   "bench": [],
+   "no_game": [
+    {
+     "id": "3908809",
+     "name": "Donovan Mitchell",
+     "team": "CLE",
+     "pos": "PG/SG",
+     "inj": "",
+     "rank": 20,
+     "why": "no game",
+     "line": {
+      "PTS": 24.87,
+      "REB": 4.11,
+      "AST": 5.17,
+      "STL": 1.72,
+      "BLK": 0.56,
+      "3PM": 2.33,
+      "DD": 0.05
+     },
+     "helps": [
+      "AST",
+      "STL",
+      "3PM"
+     ]
+    },
+    {
+     "id": "3934672",
+     "name": "Jalen Brunson",
+     "team": "NYK",
+     "pos": "PG",
+     "inj": "",
+     "rank": 56,
+     "why": "no game",
+     "line": {
+      "PTS": 23.83,
+      "REB": 2.96,
+      "AST": 6.03,
+      "STL": 0.76,
+      "BLK": 0.19,
+      "3PM": 2.23,
+      "DD": 0.05
+     },
+     "helps": [
+      "AST",
+      "3PM",
+      "FGM"
+     ]
+    },
+    {
+     "id": "4277905",
+     "name": "Trae Young",
+     "team": "WAS",
+     "pos": "PG",
+     "inj": "",
+     "rank": 24,
+     "why": "no game",
+     "line": {
+      "PTS": 17.02,
+      "REB": 2.39,
+      "AST": 9.09,
+      "STL": 1.15,
+      "BLK": 0.09,
+      "3PM": 2.53,
+      "DD": 0.5
+     },
+     "helps": [
+      "AST",
+      "3PM",
+      "STL"
+     ]
+    },
+    {
+     "id": "4396907",
+     "name": "Darius Garland",
+     "team": "LAC",
+     "pos": "PG",
+     "inj": "",
+     "rank": 67,
+     "why": "no game",
+     "line": {
+      "PTS": 18.06,
+      "REB": 2.2,
+      "AST": 6.7,
+      "STL": 0.67,
+      "BLK": 0.09,
+      "3PM": 2.43,
+      "DD": 0.07
+     },
+     "helps": [
+      "AST",
+      "3PM",
+      "FGM"
+     ]
+    },
+    {
+     "id": "4395628",
+     "name": "Zion Williamson",
+     "team": "NOP",
+     "pos": "PF/C",
+     "inj": "",
+     "rank": 23,
+     "why": "no game",
+     "line": {
+      "PTS": 22.6,
+      "REB": 6.12,
+      "AST": 3.25,
+      "STL": 1.24,
+      "BLK": 0.93,
+      "3PM": 0.49,
+      "DD": 0.12
+     },
+     "helps": [
+      "REB",
+      "FGM",
+      "AST"
+     ]
+    },
+    {
+     "id": "6583",
+     "name": "Anthony Davis",
+     "team": "WAS",
+     "pos": "PF/C",
+     "inj": "",
+     "rank": 7,
+     "why": "no game",
+     "line": {
+      "PTS": 23.92,
+      "REB": 10.7,
+      "AST": 2.77,
+      "STL": 1.15,
+      "BLK": 1.49,
+      "3PM": 0.58,
+      "DD": 0.65
+     },
+     "helps": [
+      "REB",
+      "DD",
+      "FGM"
+     ]
+    }
+   ],
+   "ir": [
+    {
+     "id": "6450",
+     "name": "Kawhi Leonard",
+     "team": "TOR",
+     "pos": "SF/PF",
+     "inj": "OUT",
+     "rank": 14,
+     "line": {
+      "PTS": 23.16,
+      "REB": 6.02,
+      "AST": 3.16,
+      "STL": 1.82,
+      "BLK": 0.56,
+      "3PM": 2.23,
+      "DD": 0.08
+     },
+     "helps": [
+      "REB",
+      "STL",
+      "3PM"
+     ]
+    },
+    {
+     "id": "3907497",
+     "name": "Dejounte Murray",
+     "team": "PHO",
+     "pos": "PG/SG",
+     "inj": "OUT",
+     "rank": 75,
+     "line": {
+      "PTS": 15.88,
+      "REB": 4.78,
+      "AST": 5.26,
+      "STL": 1.43,
+      "BLK": 0.37,
+      "3PM": 1.46,
+      "DD": 0.09
+     },
+     "helps": [
+      "AST",
+      "REB",
+      "STL"
+     ]
+    },
+    {
+     "id": "3064440",
+     "name": "Zach LaVine",
+     "team": "SAC",
+     "pos": "SG/SF",
+     "inj": "OUT",
+     "rank": 57,
+     "line": {
+      "PTS": 19.29,
+      "REB": 3.63,
+      "AST": 2.68,
+      "STL": 0.86,
+      "BLK": 0.37,
+      "3PM": 2.62,
+      "DD": 0.0
+     },
+     "helps": [
+      "3PM",
+      "REB",
+      "AST"
+     ]
+    }
+   ],
+   "open_slots": 2,
+   "after_moves": [
+    "add Zuby Ejiofor for Charles Bassey"
+   ]
+  },
+  "5175647": {
+   "scoring_period": 50,
+   "date": "2026-12-08",
+   "starters": [
+    {
+     "id": "5104157",
+     "name": "Victor Wembanyama",
+     "team": "SAS",
+     "pos": "C",
+     "inj": "",
+     "rank": 1,
+     "slot": "UT",
+     "opp": "MEM",
+     "tip": "20:30",
+     "home_away": "away",
+     "matchup_value": 0.7212,
+     "line": {
+      "PTS": 30.73,
+      "REB": 11.56,
+      "AST": 3.06,
+      "STL": 1.53,
+      "BLK": 3.16,
+      "3PM": 2.14,
+      "DD": 0.72
+     },
+     "helps": [
+      "REB",
+      "BLK",
+      "FGM"
+     ]
+    },
+    {
+     "id": "4592479",
+     "name": "Julian Champagnie",
+     "team": "SAS",
+     "pos": "SF/PF",
+     "inj": "",
+     "rank": 130,
+     "slot": "PF",
+     "opp": "MEM",
+     "tip": "20:30",
+     "home_away": "away",
+     "matchup_value": 0.3023,
+     "line": {
+      "PTS": 10.87,
+      "REB": 4.68,
+      "AST": 1.72,
+      "STL": 0.86,
+      "BLK": 0.65,
+      "3PM": 2.62,
+      "DD": 0.07
+     },
+     "helps": [
+      "3PM",
+      "REB",
+      "STL"
+     ]
+    },
+    {
+     "id": "5112087",
+     "name": "Jaylen Wells",
+     "team": "MEM",
+     "pos": "SG/SF",
+     "inj": "",
+     "rank": 184,
+     "slot": "SG",
+     "opp": "SAS",
+     "tip": "20:30",
+     "home_away": "home",
+     "matchup_value": 0.2344,
+     "line": {
+      "PTS": 10.4,
+      "REB": 3.34,
+      "AST": 1.15,
+      "STL": 0.57,
+      "BLK": 0.28,
+      "3PM": 1.94,
+      "DD": 0.0
+     },
+     "helps": [
+      "3PM",
+      "REB",
+      "STL"
+     ]
+    },
+    {
+     "id": "4781746",
+     "name": "Javon Small",
+     "team": "MEM",
+     "pos": "PG",
+     "inj": "",
+     "rank": 238,
+     "slot": "PG",
+     "opp": "SAS",
+     "tip": "20:30",
+     "home_away": "home",
+     "matchup_value": 0.2072,
+     "line": {
+      "PTS": 7.56,
+      "REB": 2.68,
+      "AST": 3.25,
+      "STL": 0.76,
+      "BLK": 0.09,
+      "3PM": 1.07,
+      "DD": 0.03
+     },
+     "helps": [
+      "AST",
+      "REB",
+      "STL"
+     ]
+    },
+    {
+     "id": "4432810",
+     "name": "Isaiah Stewart",
+     "team": "MEM",
+     "pos": "PF/C",
+     "inj": "",
+     "rank": 218,
+     "slot": "C",
+     "opp": "SAS",
+     "tip": "20:30",
+     "home_away": "home",
+     "matchup_value": 0.2046,
+     "line": {
+      "PTS": 9.93,
+      "REB": 4.59,
+      "AST": 0.77,
+      "STL": 0.19,
+      "BLK": 1.02,
+      "3PM": 0.87,
+      "DD": 0.01
+     },
+     "helps": [
+      "REB",
+      "BLK",
+      "FGM"
+     ]
+    },
+    {
+     "id": "4395723",
+     "name": "Keldon Johnson",
+     "team": "SAS",
+     "pos": "SF/PF",
+     "inj": "",
+     "rank": 261,
+     "slot": "F",
+     "opp": "MEM",
+     "tip": "20:30",
+     "home_away": "away",
+     "matchup_value": 0.1955,
+     "line": {
+      "PTS": 8.41,
+      "REB": 4.87,
+      "AST": 1.91,
+      "STL": 0.57,
+      "BLK": 0.09,
+      "3PM": 0.58,
+      "DD": 0.03
+     },
+     "helps": [
+      "REB",
+      "AST",
+      "STL"
+     ]
+    },
+    {
+     "id": "3146557",
+     "name": "Jock Landale",
+     "team": "ATL",
+     "pos": "C",
+     "inj": "",
+     "rank": 271,
+     "slot": "UT",
+     "opp": "BOS",
+     "tip": "18:00",
+     "home_away": "home",
+     "matchup_value": 0.1901,
+     "line": {
+      "PTS": 7.94,
+      "REB": 4.78,
+      "AST": 1.53,
+      "STL": 0.38,
+      "BLK": 0.46,
+      "3PM": 0.78,
+      "DD": 0.06
+     },
+     "helps": [
+      "REB",
+      "AST",
+      "3PM"
+     ]
+    },
+    {
+     "id": "5175647",
+     "name": "Hugo Gonzalez",
+     "team": "BOS",
+     "pos": "SF",
+     "inj": "",
+     "rank": 393,
+     "slot": "SF",
+     "opp": "ATL",
+     "tip": "18:00",
+     "home_away": "away",
+     "matchup_value": 0.1253,
+     "line": {
+      "PTS": 3.78,
+      "REB": 2.77,
+      "AST": 0.86,
+      "STL": 0.57,
+      "BLK": 0.37,
+      "3PM": 0.68,
+      "DD": 0.0
+     },
+     "helps": [
+      "REB",
+      "STL",
+      "3PM"
+     ]
+    }
+   ],
+   "bench": [],
+   "no_game": [
+    {
+     "id": "3908809",
+     "name": "Donovan Mitchell",
+     "team": "CLE",
+     "pos": "PG/SG",
+     "inj": "",
+     "rank": 20,
+     "why": "no game",
+     "line": {
+      "PTS": 24.87,
+      "REB": 4.11,
+      "AST": 5.17,
+      "STL": 1.72,
+      "BLK": 0.56,
+      "3PM": 2.33,
+      "DD": 0.05
+     },
+     "helps": [
+      "AST",
+      "STL",
+      "3PM"
+     ]
+    },
+    {
+     "id": "3934672",
+     "name": "Jalen Brunson",
+     "team": "NYK",
+     "pos": "PG",
+     "inj": "",
+     "rank": 56,
+     "why": "no game",
+     "line": {
+      "PTS": 23.83,
+      "REB": 2.96,
+      "AST": 6.03,
+      "STL": 0.76,
+      "BLK": 0.19,
+      "3PM": 2.23,
+      "DD": 0.05
+     },
+     "helps": [
+      "AST",
+      "3PM",
+      "FGM"
+     ]
+    },
+    {
+     "id": "4277905",
+     "name": "Trae Young",
+     "team": "WAS",
+     "pos": "PG",
+     "inj": "",
+     "rank": 24,
+     "why": "no game",
+     "line": {
+      "PTS": 17.02,
+      "REB": 2.39,
+      "AST": 9.09,
+      "STL": 1.15,
+      "BLK": 0.09,
+      "3PM": 2.53,
+      "DD": 0.5
+     },
+     "helps": [
+      "AST",
+      "3PM",
+      "STL"
+     ]
+    },
+    {
+     "id": "4396907",
+     "name": "Darius Garland",
+     "team": "LAC",
+     "pos": "PG",
+     "inj": "",
+     "rank": 67,
+     "why": "no game",
+     "line": {
+      "PTS": 18.06,
+      "REB": 2.2,
+      "AST": 6.7,
+      "STL": 0.67,
+      "BLK": 0.09,
+      "3PM": 2.43,
+      "DD": 0.07
+     },
+     "helps": [
+      "AST",
+      "3PM",
+      "FGM"
+     ]
+    },
+    {
+     "id": "4395628",
+     "name": "Zion Williamson",
+     "team": "NOP",
+     "pos": "PF/C",
+     "inj": "",
+     "rank": 23,
+     "why": "no game",
+     "line": {
+      "PTS": 22.6,
+      "REB": 6.12,
+      "AST": 3.25,
+      "STL": 1.24,
+      "BLK": 0.93,
+      "3PM": 0.49,
+      "DD": 0.12
+     },
+     "helps": [
+      "REB",
+      "FGM",
+      "AST"
+     ]
+    },
+    {
+     "id": "6583",
+     "name": "Anthony Davis",
+     "team": "WAS",
+     "pos": "PF/C",
+     "inj": "",
+     "rank": 7,
+     "why": "no game",
+     "line": {
+      "PTS": 23.92,
+      "REB": 10.7,
+      "AST": 2.77,
+      "STL": 1.15,
+      "BLK": 1.49,
+      "3PM": 0.58,
+      "DD": 0.65
+     },
+     "helps": [
+      "REB",
+      "DD",
+      "FGM"
+     ]
+    }
+   ],
+   "ir": [
+    {
+     "id": "6450",
+     "name": "Kawhi Leonard",
+     "team": "TOR",
+     "pos": "SF/PF",
+     "inj": "OUT",
+     "rank": 14,
+     "line": {
+      "PTS": 23.16,
+      "REB": 6.02,
+      "AST": 3.16,
+      "STL": 1.82,
+      "BLK": 0.56,
+      "3PM": 2.23,
+      "DD": 0.08
+     },
+     "helps": [
+      "REB",
+      "STL",
+      "3PM"
+     ]
+    },
+    {
+     "id": "3907497",
+     "name": "Dejounte Murray",
+     "team": "PHO",
+     "pos": "PG/SG",
+     "inj": "OUT",
+     "rank": 75,
+     "line": {
+      "PTS": 15.88,
+      "REB": 4.78,
+      "AST": 5.26,
+      "STL": 1.43,
+      "BLK": 0.37,
+      "3PM": 1.46,
+      "DD": 0.09
+     },
+     "helps": [
+      "AST",
+      "REB",
+      "STL"
+     ]
+    },
+    {
+     "id": "3064440",
+     "name": "Zach LaVine",
+     "team": "SAC",
+     "pos": "SG/SF",
+     "inj": "OUT",
+     "rank": 57,
+     "line": {
+      "PTS": 19.29,
+      "REB": 3.63,
+      "AST": 2.68,
+      "STL": 0.86,
+      "BLK": 0.37,
+      "3PM": 2.62,
+      "DD": 0.0
+     },
+     "helps": [
+      "3PM",
+      "REB",
+      "AST"
+     ]
+    }
+   ],
+   "open_slots": 2,
+   "after_moves": [
+    "add Hugo Gonzalez for Collin Murray-Boyles"
+   ]
+  },
+  "5061568": {
+   "scoring_period": 50,
+   "date": "2026-12-08",
+   "starters": [
+    {
+     "id": "5104157",
+     "name": "Victor Wembanyama",
+     "team": "SAS",
+     "pos": "C",
+     "inj": "",
+     "rank": 1,
+     "slot": "UT",
+     "opp": "MEM",
+     "tip": "20:30",
+     "home_away": "away",
+     "matchup_value": 0.7212,
+     "line": {
+      "PTS": 30.73,
+      "REB": 11.56,
+      "AST": 3.06,
+      "STL": 1.53,
+      "BLK": 3.16,
+      "3PM": 2.14,
+      "DD": 0.72
+     },
+     "helps": [
+      "REB",
+      "BLK",
+      "FGM"
+     ]
+    },
+    {
+     "id": "4592479",
+     "name": "Julian Champagnie",
+     "team": "SAS",
+     "pos": "SF/PF",
+     "inj": "",
+     "rank": 130,
+     "slot": "PF",
+     "opp": "MEM",
+     "tip": "20:30",
+     "home_away": "away",
+     "matchup_value": 0.3023,
+     "line": {
+      "PTS": 10.87,
+      "REB": 4.68,
+      "AST": 1.72,
+      "STL": 0.86,
+      "BLK": 0.65,
+      "3PM": 2.62,
+      "DD": 0.07
+     },
+     "helps": [
+      "3PM",
+      "REB",
+      "STL"
+     ]
+    },
+    {
+     "id": "5112087",
+     "name": "Jaylen Wells",
+     "team": "MEM",
+     "pos": "SG/SF",
+     "inj": "",
+     "rank": 184,
+     "slot": "SG",
+     "opp": "SAS",
+     "tip": "20:30",
+     "home_away": "home",
+     "matchup_value": 0.2344,
+     "line": {
+      "PTS": 10.4,
+      "REB": 3.34,
+      "AST": 1.15,
+      "STL": 0.57,
+      "BLK": 0.28,
+      "3PM": 1.94,
+      "DD": 0.0
+     },
+     "helps": [
+      "3PM",
+      "REB",
+      "STL"
+     ]
+    },
+    {
+     "id": "4781746",
+     "name": "Javon Small",
+     "team": "MEM",
+     "pos": "PG",
+     "inj": "",
+     "rank": 238,
+     "slot": "G",
+     "opp": "SAS",
+     "tip": "20:30",
+     "home_away": "home",
+     "matchup_value": 0.2072,
+     "line": {
+      "PTS": 7.56,
+      "REB": 2.68,
+      "AST": 3.25,
+      "STL": 0.76,
+      "BLK": 0.09,
+      "3PM": 1.07,
+      "DD": 0.03
+     },
+     "helps": [
+      "AST",
+      "REB",
+      "STL"
+     ]
+    },
+    {
+     "id": "4432810",
+     "name": "Isaiah Stewart",
+     "team": "MEM",
+     "pos": "PF/C",
+     "inj": "",
+     "rank": 218,
+     "slot": "C",
+     "opp": "SAS",
+     "tip": "20:30",
+     "home_away": "home",
+     "matchup_value": 0.2046,
+     "line": {
+      "PTS": 9.93,
+      "REB": 4.59,
+      "AST": 0.77,
+      "STL": 0.19,
+      "BLK": 1.02,
+      "3PM": 0.87,
+      "DD": 0.01
+     },
+     "helps": [
+      "REB",
+      "BLK",
+      "FGM"
+     ]
+    },
+    {
+     "id": "5149077",
+     "name": "Kingston Flemings",
+     "team": "ATL",
+     "pos": "SG/PG",
+     "inj": "",
+     "rank": 283,
+     "slot": "PG",
+     "opp": "BOS",
+     "tip": "18:00",
+     "home_away": "home",
+     "matchup_value": 0.1956,
+     "line": {
+      "PTS": 6.71,
+      "REB": 3.25,
+      "AST": 4.4,
+      "STL": 0.67,
+      "BLK": 0.28,
+      "3PM": 0.39,
+      "DD": 0.0
+     },
+     "helps": [
+      "AST",
+      "REB",
+      "STL"
+     ]
+    },
+    {
+     "id": "3146557",
+     "name": "Jock Landale",
+     "team": "ATL",
+     "pos": "C",
+     "inj": "",
+     "rank": 271,
+     "slot": "UT",
+     "opp": "BOS",
+     "tip": "18:00",
+     "home_away": "home",
+     "matchup_value": 0.1901,
+     "line": {
+      "PTS": 7.94,
+      "REB": 4.78,
+      "AST": 1.53,
+      "STL": 0.38,
+      "BLK": 0.46,
+      "3PM": 0.78,
+      "DD": 0.06
+     },
+     "helps": [
+      "REB",
+      "AST",
+      "3PM"
+     ]
+    },
+    {
+     "id": "5061568",
+     "name": "Carter Bryant",
+     "team": "SAS",
+     "pos": "SF",
+     "inj": "",
+     "rank": 412,
+     "slot": "SF",
+     "opp": "MEM",
+     "tip": "20:30",
+     "home_away": "away",
+     "matchup_value": 0.1165,
+     "line": {
+      "PTS": 3.97,
+      "REB": 2.77,
+      "AST": 0.86,
+      "STL": 0.38,
+      "BLK": 0.37,
+      "3PM": 0.97,
+      "DD": 0.0
+     },
+     "helps": [
+      "REB",
+      "3PM",
+      "STL"
+     ]
+    }
+   ],
+   "bench": [],
+   "no_game": [
+    {
+     "id": "3908809",
+     "name": "Donovan Mitchell",
+     "team": "CLE",
+     "pos": "PG/SG",
+     "inj": "",
+     "rank": 20,
+     "why": "no game",
+     "line": {
+      "PTS": 24.87,
+      "REB": 4.11,
+      "AST": 5.17,
+      "STL": 1.72,
+      "BLK": 0.56,
+      "3PM": 2.33,
+      "DD": 0.05
+     },
+     "helps": [
+      "AST",
+      "STL",
+      "3PM"
+     ]
+    },
+    {
+     "id": "3934672",
+     "name": "Jalen Brunson",
+     "team": "NYK",
+     "pos": "PG",
+     "inj": "",
+     "rank": 56,
+     "why": "no game",
+     "line": {
+      "PTS": 23.83,
+      "REB": 2.96,
+      "AST": 6.03,
+      "STL": 0.76,
+      "BLK": 0.19,
+      "3PM": 2.23,
+      "DD": 0.05
+     },
+     "helps": [
+      "AST",
+      "3PM",
+      "FGM"
+     ]
+    },
+    {
+     "id": "4277905",
+     "name": "Trae Young",
+     "team": "WAS",
+     "pos": "PG",
+     "inj": "",
+     "rank": 24,
+     "why": "no game",
+     "line": {
+      "PTS": 17.02,
+      "REB": 2.39,
+      "AST": 9.09,
+      "STL": 1.15,
+      "BLK": 0.09,
+      "3PM": 2.53,
+      "DD": 0.5
+     },
+     "helps": [
+      "AST",
+      "3PM",
+      "STL"
+     ]
+    },
+    {
+     "id": "4396907",
+     "name": "Darius Garland",
+     "team": "LAC",
+     "pos": "PG",
+     "inj": "",
+     "rank": 67,
+     "why": "no game",
+     "line": {
+      "PTS": 18.06,
+      "REB": 2.2,
+      "AST": 6.7,
+      "STL": 0.67,
+      "BLK": 0.09,
+      "3PM": 2.43,
+      "DD": 0.07
+     },
+     "helps": [
+      "AST",
+      "3PM",
+      "FGM"
+     ]
+    },
+    {
+     "id": "4395628",
+     "name": "Zion Williamson",
+     "team": "NOP",
+     "pos": "PF/C",
+     "inj": "",
+     "rank": 23,
+     "why": "no game",
+     "line": {
+      "PTS": 22.6,
+      "REB": 6.12,
+      "AST": 3.25,
+      "STL": 1.24,
+      "BLK": 0.93,
+      "3PM": 0.49,
+      "DD": 0.12
+     },
+     "helps": [
+      "REB",
+      "FGM",
+      "AST"
+     ]
+    },
+    {
+     "id": "6583",
+     "name": "Anthony Davis",
+     "team": "WAS",
+     "pos": "PF/C",
+     "inj": "",
+     "rank": 7,
+     "why": "no game",
+     "line": {
+      "PTS": 23.92,
+      "REB": 10.7,
+      "AST": 2.77,
+      "STL": 1.15,
+      "BLK": 1.49,
+      "3PM": 0.58,
+      "DD": 0.65
+     },
+     "helps": [
+      "REB",
+      "DD",
+      "FGM"
+     ]
+    }
+   ],
+   "ir": [
+    {
+     "id": "6450",
+     "name": "Kawhi Leonard",
+     "team": "TOR",
+     "pos": "SF/PF",
+     "inj": "OUT",
+     "rank": 14,
+     "line": {
+      "PTS": 23.16,
+      "REB": 6.02,
+      "AST": 3.16,
+      "STL": 1.82,
+      "BLK": 0.56,
+      "3PM": 2.23,
+      "DD": 0.08
+     },
+     "helps": [
+      "REB",
+      "STL",
+      "3PM"
+     ]
+    },
+    {
+     "id": "3907497",
+     "name": "Dejounte Murray",
+     "team": "PHO",
+     "pos": "PG/SG",
+     "inj": "OUT",
+     "rank": 75,
+     "line": {
+      "PTS": 15.88,
+      "REB": 4.78,
+      "AST": 5.26,
+      "STL": 1.43,
+      "BLK": 0.37,
+      "3PM": 1.46,
+      "DD": 0.09
+     },
+     "helps": [
+      "AST",
+      "REB",
+      "STL"
+     ]
+    },
+    {
+     "id": "3064440",
+     "name": "Zach LaVine",
+     "team": "SAC",
+     "pos": "SG/SF",
+     "inj": "OUT",
+     "rank": 57,
+     "line": {
+      "PTS": 19.29,
+      "REB": 3.63,
+      "AST": 2.68,
+      "STL": 0.86,
+      "BLK": 0.37,
+      "3PM": 2.62,
+      "DD": 0.0
+     },
+     "helps": [
+      "3PM",
+      "REB",
+      "AST"
+     ]
+    }
+   ],
+   "open_slots": 2,
+   "after_moves": [
+    "add Carter Bryant for De'Anthony Melton"
+   ]
+  },
+  "4277951": {
+   "scoring_period": 50,
+   "date": "2026-12-08",
+   "starters": [
+    {
+     "id": "5104157",
+     "name": "Victor Wembanyama",
+     "team": "SAS",
+     "pos": "C",
+     "inj": "",
+     "rank": 1,
+     "slot": "UT",
+     "opp": "MEM",
+     "tip": "20:30",
+     "home_away": "away",
+     "matchup_value": 0.7212,
+     "line": {
+      "PTS": 30.73,
+      "REB": 11.56,
+      "AST": 3.06,
+      "STL": 1.53,
+      "BLK": 3.16,
+      "3PM": 2.14,
+      "DD": 0.72
+     },
+     "helps": [
+      "REB",
+      "BLK",
+      "FGM"
+     ]
+    },
+    {
+     "id": "4592479",
+     "name": "Julian Champagnie",
+     "team": "SAS",
+     "pos": "SF/PF",
+     "inj": "",
+     "rank": 130,
+     "slot": "SF",
+     "opp": "MEM",
+     "tip": "20:30",
+     "home_away": "away",
+     "matchup_value": 0.3023,
+     "line": {
+      "PTS": 10.87,
+      "REB": 4.68,
+      "AST": 1.72,
+      "STL": 0.86,
+      "BLK": 0.65,
+      "3PM": 2.62,
+      "DD": 0.07
+     },
+     "helps": [
+      "3PM",
+      "REB",
+      "STL"
+     ]
+    },
+    {
+     "id": "5112087",
+     "name": "Jaylen Wells",
+     "team": "MEM",
+     "pos": "SG/SF",
+     "inj": "",
+     "rank": 184,
+     "slot": "SG",
+     "opp": "SAS",
+     "tip": "20:30",
+     "home_away": "home",
+     "matchup_value": 0.2344,
+     "line": {
+      "PTS": 10.4,
+      "REB": 3.34,
+      "AST": 1.15,
+      "STL": 0.57,
+      "BLK": 0.28,
+      "3PM": 1.94,
+      "DD": 0.0
+     },
+     "helps": [
+      "3PM",
+      "REB",
+      "STL"
+     ]
+    },
+    {
+     "id": "4781746",
+     "name": "Javon Small",
+     "team": "MEM",
+     "pos": "PG",
+     "inj": "",
+     "rank": 238,
+     "slot": "G",
+     "opp": "SAS",
+     "tip": "20:30",
+     "home_away": "home",
+     "matchup_value": 0.2072,
+     "line": {
+      "PTS": 7.56,
+      "REB": 2.68,
+      "AST": 3.25,
+      "STL": 0.76,
+      "BLK": 0.09,
+      "3PM": 1.07,
+      "DD": 0.03
+     },
+     "helps": [
+      "AST",
+      "REB",
+      "STL"
+     ]
+    },
+    {
+     "id": "4432810",
+     "name": "Isaiah Stewart",
+     "team": "MEM",
+     "pos": "PF/C",
+     "inj": "",
+     "rank": 218,
+     "slot": "PF",
+     "opp": "SAS",
+     "tip": "20:30",
+     "home_away": "home",
+     "matchup_value": 0.2046,
+     "line": {
+      "PTS": 9.93,
+      "REB": 4.59,
+      "AST": 0.77,
+      "STL": 0.19,
+      "BLK": 1.02,
+      "3PM": 0.87,
+      "DD": 0.01
+     },
+     "helps": [
+      "REB",
+      "BLK",
+      "FGM"
+     ]
+    },
+    {
+     "id": "5149077",
+     "name": "Kingston Flemings",
+     "team": "ATL",
+     "pos": "SG/PG",
+     "inj": "",
+     "rank": 283,
+     "slot": "PG",
+     "opp": "BOS",
+     "tip": "18:00",
+     "home_away": "home",
+     "matchup_value": 0.1956,
+     "line": {
+      "PTS": 6.71,
+      "REB": 3.25,
+      "AST": 4.4,
+      "STL": 0.67,
+      "BLK": 0.28,
+      "3PM": 0.39,
+      "DD": 0.0
+     },
+     "helps": [
+      "AST",
+      "REB",
+      "STL"
+     ]
+    },
+    {
+     "id": "4395723",
+     "name": "Keldon Johnson",
+     "team": "SAS",
+     "pos": "SF/PF",
+     "inj": "",
+     "rank": 261,
+     "slot": "F",
+     "opp": "MEM",
+     "tip": "20:30",
+     "home_away": "away",
+     "matchup_value": 0.1955,
+     "line": {
+      "PTS": 8.41,
+      "REB": 4.87,
+      "AST": 1.91,
+      "STL": 0.57,
+      "BLK": 0.09,
+      "3PM": 0.58,
+      "DD": 0.03
+     },
+     "helps": [
+      "REB",
+      "AST",
+      "STL"
+     ]
+    },
+    {
+     "id": "4277951",
+     "name": "Luka Garza",
+     "team": "BOS",
+     "pos": "C",
+     "inj": "",
+     "rank": 386,
+     "slot": "C",
+     "opp": "ATL",
+     "tip": "18:00",
+     "home_away": "away",
+     "matchup_value": 0.1089,
+     "line": {
+      "PTS": 5.01,
+      "REB": 2.39,
+      "AST": 0.67,
+      "STL": 0.19,
+      "BLK": 0.28,
+      "3PM": 0.68,
+      "DD": 0.0
+     },
+     "helps": [
+      "REB",
+      "3PM",
+      "FGM"
+     ]
+    }
+   ],
+   "bench": [],
+   "no_game": [
+    {
+     "id": "3908809",
+     "name": "Donovan Mitchell",
+     "team": "CLE",
+     "pos": "PG/SG",
+     "inj": "",
+     "rank": 20,
+     "why": "no game",
+     "line": {
+      "PTS": 24.87,
+      "REB": 4.11,
+      "AST": 5.17,
+      "STL": 1.72,
+      "BLK": 0.56,
+      "3PM": 2.33,
+      "DD": 0.05
+     },
+     "helps": [
+      "AST",
+      "STL",
+      "3PM"
+     ]
+    },
+    {
+     "id": "3934672",
+     "name": "Jalen Brunson",
+     "team": "NYK",
+     "pos": "PG",
+     "inj": "",
+     "rank": 56,
+     "why": "no game",
+     "line": {
+      "PTS": 23.83,
+      "REB": 2.96,
+      "AST": 6.03,
+      "STL": 0.76,
+      "BLK": 0.19,
+      "3PM": 2.23,
+      "DD": 0.05
+     },
+     "helps": [
+      "AST",
+      "3PM",
+      "FGM"
+     ]
+    },
+    {
+     "id": "4277905",
+     "name": "Trae Young",
+     "team": "WAS",
+     "pos": "PG",
+     "inj": "",
+     "rank": 24,
+     "why": "no game",
+     "line": {
+      "PTS": 17.02,
+      "REB": 2.39,
+      "AST": 9.09,
+      "STL": 1.15,
+      "BLK": 0.09,
+      "3PM": 2.53,
+      "DD": 0.5
+     },
+     "helps": [
+      "AST",
+      "3PM",
+      "STL"
+     ]
+    },
+    {
+     "id": "4396907",
+     "name": "Darius Garland",
+     "team": "LAC",
+     "pos": "PG",
+     "inj": "",
+     "rank": 67,
+     "why": "no game",
+     "line": {
+      "PTS": 18.06,
+      "REB": 2.2,
+      "AST": 6.7,
+      "STL": 0.67,
+      "BLK": 0.09,
+      "3PM": 2.43,
+      "DD": 0.07
+     },
+     "helps": [
+      "AST",
+      "3PM",
+      "FGM"
+     ]
+    },
+    {
+     "id": "4395628",
+     "name": "Zion Williamson",
+     "team": "NOP",
+     "pos": "PF/C",
+     "inj": "",
+     "rank": 23,
+     "why": "no game",
+     "line": {
+      "PTS": 22.6,
+      "REB": 6.12,
+      "AST": 3.25,
+      "STL": 1.24,
+      "BLK": 0.93,
+      "3PM": 0.49,
+      "DD": 0.12
+     },
+     "helps": [
+      "REB",
+      "FGM",
+      "AST"
+     ]
+    },
+    {
+     "id": "6583",
+     "name": "Anthony Davis",
+     "team": "WAS",
+     "pos": "PF/C",
+     "inj": "",
+     "rank": 7,
+     "why": "no game",
+     "line": {
+      "PTS": 23.92,
+      "REB": 10.7,
+      "AST": 2.77,
+      "STL": 1.15,
+      "BLK": 1.49,
+      "3PM": 0.58,
+      "DD": 0.65
+     },
+     "helps": [
+      "REB",
+      "DD",
+      "FGM"
+     ]
+    }
+   ],
+   "ir": [
+    {
+     "id": "6450",
+     "name": "Kawhi Leonard",
+     "team": "TOR",
+     "pos": "SF/PF",
+     "inj": "OUT",
+     "rank": 14,
+     "line": {
+      "PTS": 23.16,
+      "REB": 6.02,
+      "AST": 3.16,
+      "STL": 1.82,
+      "BLK": 0.56,
+      "3PM": 2.23,
+      "DD": 0.08
+     },
+     "helps": [
+      "REB",
+      "STL",
+      "3PM"
+     ]
+    },
+    {
+     "id": "3907497",
+     "name": "Dejounte Murray",
+     "team": "PHO",
+     "pos": "PG/SG",
+     "inj": "OUT",
+     "rank": 75,
+     "line": {
+      "PTS": 15.88,
+      "REB": 4.78,
+      "AST": 5.26,
+      "STL": 1.43,
+      "BLK": 0.37,
+      "3PM": 1.46,
+      "DD": 0.09
+     },
+     "helps": [
+      "AST",
+      "REB",
+      "STL"
+     ]
+    },
+    {
+     "id": "3064440",
+     "name": "Zach LaVine",
+     "team": "SAC",
+     "pos": "SG/SF",
+     "inj": "OUT",
+     "rank": 57,
+     "line": {
+      "PTS": 19.29,
+      "REB": 3.63,
+      "AST": 2.68,
+      "STL": 0.86,
+      "BLK": 0.37,
+      "3PM": 2.62,
+      "DD": 0.0
+     },
+     "helps": [
+      "3PM",
+      "REB",
+      "AST"
+     ]
+    }
+   ],
+   "open_slots": 2,
+   "after_moves": [
+    "add Luka Garza for Jakob Poeltl"
+   ]
+  },
+  "hold:4592479": {
+   "scoring_period": 50,
+   "date": "2026-12-08",
+   "starters": [
+    {
+     "id": "5104157",
+     "name": "Victor Wembanyama",
+     "team": "SAS",
+     "pos": "C",
+     "inj": "",
+     "rank": 1,
+     "slot": "UT",
+     "opp": "MEM",
+     "tip": "20:30",
+     "home_away": "away",
+     "matchup_value": 0.7212,
+     "line": {
+      "PTS": 30.73,
+      "REB": 11.56,
+      "AST": 3.06,
+      "STL": 1.53,
+      "BLK": 3.16,
+      "3PM": 2.14,
+      "DD": 0.72
+     },
+     "helps": [
+      "REB",
+      "BLK",
+      "FGM"
+     ]
+    },
+    {
+     "id": "5112087",
+     "name": "Jaylen Wells",
+     "team": "MEM",
+     "pos": "SG/SF",
+     "inj": "",
+     "rank": 184,
+     "slot": "SG",
+     "opp": "SAS",
+     "tip": "20:30",
+     "home_away": "home",
+     "matchup_value": 0.2344,
+     "line": {
+      "PTS": 10.4,
+      "REB": 3.34,
+      "AST": 1.15,
+      "STL": 0.57,
+      "BLK": 0.28,
+      "3PM": 1.94,
+      "DD": 0.0
+     },
+     "helps": [
+      "3PM",
+      "REB",
+      "STL"
+     ]
+    },
+    {
+     "id": "4781746",
+     "name": "Javon Small",
+     "team": "MEM",
+     "pos": "PG",
+     "inj": "",
+     "rank": 238,
+     "slot": "G",
+     "opp": "SAS",
+     "tip": "20:30",
+     "home_away": "home",
+     "matchup_value": 0.2072,
+     "line": {
+      "PTS": 7.56,
+      "REB": 2.68,
+      "AST": 3.25,
+      "STL": 0.76,
+      "BLK": 0.09,
+      "3PM": 1.07,
+      "DD": 0.03
+     },
+     "helps": [
+      "AST",
+      "REB",
+      "STL"
+     ]
+    },
+    {
+     "id": "4432810",
+     "name": "Isaiah Stewart",
+     "team": "MEM",
+     "pos": "PF/C",
+     "inj": "",
+     "rank": 218,
+     "slot": "PF",
+     "opp": "SAS",
+     "tip": "20:30",
+     "home_away": "home",
+     "matchup_value": 0.2046,
+     "line": {
+      "PTS": 9.93,
+      "REB": 4.59,
+      "AST": 0.77,
+      "STL": 0.19,
+      "BLK": 1.02,
+      "3PM": 0.87,
+      "DD": 0.01
+     },
+     "helps": [
+      "REB",
+      "BLK",
+      "FGM"
+     ]
+    },
+    {
+     "id": "5149077",
+     "name": "Kingston Flemings",
+     "team": "ATL",
+     "pos": "SG/PG",
+     "inj": "",
+     "rank": 283,
+     "slot": "PG",
+     "opp": "BOS",
+     "tip": "18:00",
+     "home_away": "home",
+     "matchup_value": 0.1956,
+     "line": {
+      "PTS": 6.71,
+      "REB": 3.25,
+      "AST": 4.4,
+      "STL": 0.67,
+      "BLK": 0.28,
+      "3PM": 0.39,
+      "DD": 0.0
+     },
+     "helps": [
+      "AST",
+      "REB",
+      "STL"
+     ]
+    },
+    {
+     "id": "4395723",
+     "name": "Keldon Johnson",
+     "team": "SAS",
+     "pos": "SF/PF",
+     "inj": "",
+     "rank": 261,
+     "slot": "SF",
+     "opp": "MEM",
+     "tip": "20:30",
+     "home_away": "away",
+     "matchup_value": 0.1955,
+     "line": {
+      "PTS": 8.41,
+      "REB": 4.87,
+      "AST": 1.91,
+      "STL": 0.57,
+      "BLK": 0.09,
+      "3PM": 0.58,
+      "DD": 0.03
+     },
+     "helps": [
+      "REB",
+      "AST",
+      "STL"
+     ]
+    },
+    {
+     "id": "3146557",
+     "name": "Jock Landale",
+     "team": "ATL",
+     "pos": "C",
+     "inj": "",
+     "rank": 271,
+     "slot": "C",
+     "opp": "BOS",
+     "tip": "18:00",
+     "home_away": "home",
+     "matchup_value": 0.1901,
+     "line": {
+      "PTS": 7.94,
+      "REB": 4.78,
+      "AST": 1.53,
+      "STL": 0.38,
+      "BLK": 0.46,
+      "3PM": 0.78,
+      "DD": 0.06
+     },
+     "helps": [
+      "REB",
+      "AST",
+      "3PM"
+     ]
+    }
+   ],
+   "bench": [],
+   "no_game": [
+    {
+     "id": "3908809",
+     "name": "Donovan Mitchell",
+     "team": "CLE",
+     "pos": "PG/SG",
+     "inj": "",
+     "rank": 20,
+     "why": "no game",
+     "line": {
+      "PTS": 24.87,
+      "REB": 4.11,
+      "AST": 5.17,
+      "STL": 1.72,
+      "BLK": 0.56,
+      "3PM": 2.33,
+      "DD": 0.05
+     },
+     "helps": [
+      "AST",
+      "STL",
+      "3PM"
+     ]
+    },
+    {
+     "id": "3934672",
+     "name": "Jalen Brunson",
+     "team": "NYK",
+     "pos": "PG",
+     "inj": "",
+     "rank": 56,
+     "why": "no game",
+     "line": {
+      "PTS": 23.83,
+      "REB": 2.96,
+      "AST": 6.03,
+      "STL": 0.76,
+      "BLK": 0.19,
+      "3PM": 2.23,
+      "DD": 0.05
+     },
+     "helps": [
+      "AST",
+      "3PM",
+      "FGM"
+     ]
+    },
+    {
+     "id": "4277905",
+     "name": "Trae Young",
+     "team": "WAS",
+     "pos": "PG",
+     "inj": "",
+     "rank": 24,
+     "why": "no game",
+     "line": {
+      "PTS": 17.02,
+      "REB": 2.39,
+      "AST": 9.09,
+      "STL": 1.15,
+      "BLK": 0.09,
+      "3PM": 2.53,
+      "DD": 0.5
+     },
+     "helps": [
+      "AST",
+      "3PM",
+      "STL"
+     ]
+    },
+    {
+     "id": "4396907",
+     "name": "Darius Garland",
+     "team": "LAC",
+     "pos": "PG",
+     "inj": "",
+     "rank": 67,
+     "why": "no game",
+     "line": {
+      "PTS": 18.06,
+      "REB": 2.2,
+      "AST": 6.7,
+      "STL": 0.67,
+      "BLK": 0.09,
+      "3PM": 2.43,
+      "DD": 0.07
+     },
+     "helps": [
+      "AST",
+      "3PM",
+      "FGM"
+     ]
+    },
+    {
+     "id": "4395628",
+     "name": "Zion Williamson",
+     "team": "NOP",
+     "pos": "PF/C",
+     "inj": "",
+     "rank": 23,
+     "why": "no game",
+     "line": {
+      "PTS": 22.6,
+      "REB": 6.12,
+      "AST": 3.25,
+      "STL": 1.24,
+      "BLK": 0.93,
+      "3PM": 0.49,
+      "DD": 0.12
+     },
+     "helps": [
+      "REB",
+      "FGM",
+      "AST"
+     ]
+    },
+    {
+     "id": "6583",
+     "name": "Anthony Davis",
+     "team": "WAS",
+     "pos": "PF/C",
+     "inj": "",
+     "rank": 7,
+     "why": "no game",
+     "line": {
+      "PTS": 23.92,
+      "REB": 10.7,
+      "AST": 2.77,
+      "STL": 1.15,
+      "BLK": 1.49,
+      "3PM": 0.58,
+      "DD": 0.65
+     },
+     "helps": [
+      "REB",
+      "DD",
+      "FGM"
+     ]
+    },
+    {
+     "id": "4398207",
+     "name": "Jalen Slawson",
+     "team": "IND",
+     "pos": "SF",
+     "inj": "",
+     "rank": 256,
+     "play": 0.88,
+     "why": "no game",
+     "line": {
+      "PTS": 4.82,
+      "REB": 3.54,
+      "AST": 1.34,
+      "STL": 0.57,
+      "BLK": 0.93,
+      "3PM": 0.39,
+      "DD": 0.09
+     },
+     "helps": [
+      "REB",
+      "STL",
+      "BLK"
+     ]
+    }
+   ],
+   "ir": [
+    {
+     "id": "6450",
+     "name": "Kawhi Leonard",
+     "team": "TOR",
+     "pos": "SF/PF",
+     "inj": "OUT",
+     "rank": 14,
+     "line": {
+      "PTS": 23.16,
+      "REB": 6.02,
+      "AST": 3.16,
+      "STL": 1.82,
+      "BLK": 0.56,
+      "3PM": 2.23,
+      "DD": 0.08
+     },
+     "helps": [
+      "REB",
+      "STL",
+      "3PM"
+     ]
+    },
+    {
+     "id": "3907497",
+     "name": "Dejounte Murray",
+     "team": "PHO",
+     "pos": "PG/SG",
+     "inj": "OUT",
+     "rank": 75,
+     "line": {
+      "PTS": 15.88,
+      "REB": 4.78,
+      "AST": 5.26,
+      "STL": 1.43,
+      "BLK": 0.37,
+      "3PM": 1.46,
+      "DD": 0.09
+     },
+     "helps": [
+      "AST",
+      "REB",
+      "STL"
+     ]
+    },
+    {
+     "id": "3064440",
+     "name": "Zach LaVine",
+     "team": "SAC",
+     "pos": "SG/SF",
+     "inj": "OUT",
+     "rank": 57,
+     "line": {
+      "PTS": 19.29,
+      "REB": 3.63,
+      "AST": 2.68,
+      "STL": 0.86,
+      "BLK": 0.37,
+      "3PM": 2.62,
+      "DD": 0.0
+     },
+     "helps": [
+      "3PM",
+      "REB",
+      "AST"
+     ]
+    }
+   ],
+   "open_slots": 3,
+   "after_moves": [
+    "skip adding Julian Champagnie"
+   ]
+  },
+  "hold:5112087": {
+   "scoring_period": 50,
+   "date": "2026-12-08",
+   "starters": [
+    {
+     "id": "5104157",
+     "name": "Victor Wembanyama",
+     "team": "SAS",
+     "pos": "C",
+     "inj": "",
+     "rank": 1,
+     "slot": "UT",
+     "opp": "MEM",
+     "tip": "20:30",
+     "home_away": "away",
+     "matchup_value": 0.7212,
+     "line": {
+      "PTS": 30.73,
+      "REB": 11.56,
+      "AST": 3.06,
+      "STL": 1.53,
+      "BLK": 3.16,
+      "3PM": 2.14,
+      "DD": 0.72
+     },
+     "helps": [
+      "REB",
+      "BLK",
+      "FGM"
+     ]
+    },
+    {
+     "id": "4592479",
+     "name": "Julian Champagnie",
+     "team": "SAS",
+     "pos": "SF/PF",
+     "inj": "",
+     "rank": 130,
+     "slot": "SF",
+     "opp": "MEM",
+     "tip": "20:30",
+     "home_away": "away",
+     "matchup_value": 0.3023,
+     "line": {
+      "PTS": 10.87,
+      "REB": 4.68,
+      "AST": 1.72,
+      "STL": 0.86,
+      "BLK": 0.65,
+      "3PM": 2.62,
+      "DD": 0.07
+     },
+     "helps": [
+      "3PM",
+      "REB",
+      "STL"
+     ]
+    },
+    {
+     "id": "4781746",
+     "name": "Javon Small",
+     "team": "MEM",
+     "pos": "PG",
+     "inj": "",
+     "rank": 238,
+     "slot": "G",
+     "opp": "SAS",
+     "tip": "20:30",
+     "home_away": "home",
+     "matchup_value": 0.2072,
+     "line": {
+      "PTS": 7.56,
+      "REB": 2.68,
+      "AST": 3.25,
+      "STL": 0.76,
+      "BLK": 0.09,
+      "3PM": 1.07,
+      "DD": 0.03
+     },
+     "helps": [
+      "AST",
+      "REB",
+      "STL"
+     ]
+    },
+    {
+     "id": "4432810",
+     "name": "Isaiah Stewart",
+     "team": "MEM",
+     "pos": "PF/C",
+     "inj": "",
+     "rank": 218,
+     "slot": "PF",
+     "opp": "SAS",
+     "tip": "20:30",
+     "home_away": "home",
+     "matchup_value": 0.2046,
+     "line": {
+      "PTS": 9.93,
+      "REB": 4.59,
+      "AST": 0.77,
+      "STL": 0.19,
+      "BLK": 1.02,
+      "3PM": 0.87,
+      "DD": 0.01
+     },
+     "helps": [
+      "REB",
+      "BLK",
+      "FGM"
+     ]
+    },
+    {
+     "id": "5149077",
+     "name": "Kingston Flemings",
+     "team": "ATL",
+     "pos": "SG/PG",
+     "inj": "",
+     "rank": 283,
+     "slot": "PG",
+     "opp": "BOS",
+     "tip": "18:00",
+     "home_away": "home",
+     "matchup_value": 0.1956,
+     "line": {
+      "PTS": 6.71,
+      "REB": 3.25,
+      "AST": 4.4,
+      "STL": 0.67,
+      "BLK": 0.28,
+      "3PM": 0.39,
+      "DD": 0.0
+     },
+     "helps": [
+      "AST",
+      "REB",
+      "STL"
+     ]
+    },
+    {
+     "id": "4395723",
+     "name": "Keldon Johnson",
+     "team": "SAS",
+     "pos": "SF/PF",
+     "inj": "",
+     "rank": 261,
+     "slot": "F",
+     "opp": "MEM",
+     "tip": "20:30",
+     "home_away": "away",
+     "matchup_value": 0.1955,
+     "line": {
+      "PTS": 8.41,
+      "REB": 4.87,
+      "AST": 1.91,
+      "STL": 0.57,
+      "BLK": 0.09,
+      "3PM": 0.58,
+      "DD": 0.03
+     },
+     "helps": [
+      "REB",
+      "AST",
+      "STL"
+     ]
+    },
+    {
+     "id": "3146557",
+     "name": "Jock Landale",
+     "team": "ATL",
+     "pos": "C",
+     "inj": "",
+     "rank": 271,
+     "slot": "C",
+     "opp": "BOS",
+     "tip": "18:00",
+     "home_away": "home",
+     "matchup_value": 0.1901,
+     "line": {
+      "PTS": 7.94,
+      "REB": 4.78,
+      "AST": 1.53,
+      "STL": 0.38,
+      "BLK": 0.46,
+      "3PM": 0.78,
+      "DD": 0.06
+     },
+     "helps": [
+      "REB",
+      "AST",
+      "3PM"
+     ]
+    }
+   ],
+   "bench": [],
+   "no_game": [
+    {
+     "id": "3908809",
+     "name": "Donovan Mitchell",
+     "team": "CLE",
+     "pos": "PG/SG",
+     "inj": "",
+     "rank": 20,
+     "why": "no game",
+     "line": {
+      "PTS": 24.87,
+      "REB": 4.11,
+      "AST": 5.17,
+      "STL": 1.72,
+      "BLK": 0.56,
+      "3PM": 2.33,
+      "DD": 0.05
+     },
+     "helps": [
+      "AST",
+      "STL",
+      "3PM"
+     ]
+    },
+    {
+     "id": "3934672",
+     "name": "Jalen Brunson",
+     "team": "NYK",
+     "pos": "PG",
+     "inj": "",
+     "rank": 56,
+     "why": "no game",
+     "line": {
+      "PTS": 23.83,
+      "REB": 2.96,
+      "AST": 6.03,
+      "STL": 0.76,
+      "BLK": 0.19,
+      "3PM": 2.23,
+      "DD": 0.05
+     },
+     "helps": [
+      "AST",
+      "3PM",
+      "FGM"
+     ]
+    },
+    {
+     "id": "4277905",
+     "name": "Trae Young",
+     "team": "WAS",
+     "pos": "PG",
+     "inj": "",
+     "rank": 24,
+     "why": "no game",
+     "line": {
+      "PTS": 17.02,
+      "REB": 2.39,
+      "AST": 9.09,
+      "STL": 1.15,
+      "BLK": 0.09,
+      "3PM": 2.53,
+      "DD": 0.5
+     },
+     "helps": [
+      "AST",
+      "3PM",
+      "STL"
+     ]
+    },
+    {
+     "id": "4396907",
+     "name": "Darius Garland",
+     "team": "LAC",
+     "pos": "PG",
+     "inj": "",
+     "rank": 67,
+     "why": "no game",
+     "line": {
+      "PTS": 18.06,
+      "REB": 2.2,
+      "AST": 6.7,
+      "STL": 0.67,
+      "BLK": 0.09,
+      "3PM": 2.43,
+      "DD": 0.07
+     },
+     "helps": [
+      "AST",
+      "3PM",
+      "FGM"
+     ]
+    },
+    {
+     "id": "4395628",
+     "name": "Zion Williamson",
+     "team": "NOP",
+     "pos": "PF/C",
+     "inj": "",
+     "rank": 23,
+     "why": "no game",
+     "line": {
+      "PTS": 22.6,
+      "REB": 6.12,
+      "AST": 3.25,
+      "STL": 1.24,
+      "BLK": 0.93,
+      "3PM": 0.49,
+      "DD": 0.12
+     },
+     "helps": [
+      "REB",
+      "FGM",
+      "AST"
+     ]
+    },
+    {
+     "id": "6583",
+     "name": "Anthony Davis",
+     "team": "WAS",
+     "pos": "PF/C",
+     "inj": "",
+     "rank": 7,
+     "why": "no game",
+     "line": {
+      "PTS": 23.92,
+      "REB": 10.7,
+      "AST": 2.77,
+      "STL": 1.15,
+      "BLK": 1.49,
+      "3PM": 0.58,
+      "DD": 0.65
+     },
+     "helps": [
+      "REB",
+      "DD",
+      "FGM"
+     ]
+    },
+    {
+     "id": "6589",
+     "name": "Draymond Green",
+     "team": "GSW",
+     "pos": "PF/C",
+     "inj": "",
+     "rank": 235,
+     "why": "no game",
+     "line": {
+      "PTS": 5.11,
+      "REB": 4.87,
+      "AST": 5.26,
+      "STL": 0.76,
+      "BLK": 0.56,
+      "3PM": 0.97,
+      "DD": 0.01
+     },
+     "helps": [
+      "AST",
+      "REB",
+      "STL"
+     ]
+    }
+   ],
+   "ir": [
+    {
+     "id": "6450",
+     "name": "Kawhi Leonard",
+     "team": "TOR",
+     "pos": "SF/PF",
+     "inj": "OUT",
+     "rank": 14,
+     "line": {
+      "PTS": 23.16,
+      "REB": 6.02,
+      "AST": 3.16,
+      "STL": 1.82,
+      "BLK": 0.56,
+      "3PM": 2.23,
+      "DD": 0.08
+     },
+     "helps": [
+      "REB",
+      "STL",
+      "3PM"
+     ]
+    },
+    {
+     "id": "3907497",
+     "name": "Dejounte Murray",
+     "team": "PHO",
+     "pos": "PG/SG",
+     "inj": "OUT",
+     "rank": 75,
+     "line": {
+      "PTS": 15.88,
+      "REB": 4.78,
+      "AST": 5.26,
+      "STL": 1.43,
+      "BLK": 0.37,
+      "3PM": 1.46,
+      "DD": 0.09
+     },
+     "helps": [
+      "AST",
+      "REB",
+      "STL"
+     ]
+    },
+    {
+     "id": "3064440",
+     "name": "Zach LaVine",
+     "team": "SAC",
+     "pos": "SG/SF",
+     "inj": "OUT",
+     "rank": 57,
+     "line": {
+      "PTS": 19.29,
+      "REB": 3.63,
+      "AST": 2.68,
+      "STL": 0.86,
+      "BLK": 0.37,
+      "3PM": 2.62,
+      "DD": 0.0
+     },
+     "helps": [
+      "3PM",
+      "REB",
+      "AST"
+     ]
+    }
+   ],
+   "open_slots": 3,
+   "after_moves": [
+    "skip adding Jaylen Wells"
+   ]
+  },
+  "hold:4781746": {
+   "scoring_period": 50,
+   "date": "2026-12-08",
+   "starters": [
+    {
+     "id": "5104157",
+     "name": "Victor Wembanyama",
+     "team": "SAS",
+     "pos": "C",
+     "inj": "",
+     "rank": 1,
+     "slot": "UT",
+     "opp": "MEM",
+     "tip": "20:30",
+     "home_away": "away",
+     "matchup_value": 0.7212,
+     "line": {
+      "PTS": 30.73,
+      "REB": 11.56,
+      "AST": 3.06,
+      "STL": 1.53,
+      "BLK": 3.16,
+      "3PM": 2.14,
+      "DD": 0.72
+     },
+     "helps": [
+      "REB",
+      "BLK",
+      "FGM"
+     ]
+    },
+    {
+     "id": "4592479",
+     "name": "Julian Champagnie",
+     "team": "SAS",
+     "pos": "SF/PF",
+     "inj": "",
+     "rank": 130,
+     "slot": "SF",
+     "opp": "MEM",
+     "tip": "20:30",
+     "home_away": "away",
+     "matchup_value": 0.3023,
+     "line": {
+      "PTS": 10.87,
+      "REB": 4.68,
+      "AST": 1.72,
+      "STL": 0.86,
+      "BLK": 0.65,
+      "3PM": 2.62,
+      "DD": 0.07
+     },
+     "helps": [
+      "3PM",
+      "REB",
+      "STL"
+     ]
+    },
+    {
+     "id": "5112087",
+     "name": "Jaylen Wells",
+     "team": "MEM",
+     "pos": "SG/SF",
+     "inj": "",
+     "rank": 184,
+     "slot": "SG",
+     "opp": "SAS",
+     "tip": "20:30",
+     "home_away": "home",
+     "matchup_value": 0.2344,
+     "line": {
+      "PTS": 10.4,
+      "REB": 3.34,
+      "AST": 1.15,
+      "STL": 0.57,
+      "BLK": 0.28,
+      "3PM": 1.94,
+      "DD": 0.0
+     },
+     "helps": [
+      "3PM",
+      "REB",
+      "STL"
+     ]
+    },
+    {
+     "id": "4432810",
+     "name": "Isaiah Stewart",
+     "team": "MEM",
+     "pos": "PF/C",
+     "inj": "",
+     "rank": 218,
+     "slot": "PF",
+     "opp": "SAS",
+     "tip": "20:30",
+     "home_away": "home",
+     "matchup_value": 0.2046,
+     "line": {
+      "PTS": 9.93,
+      "REB": 4.59,
+      "AST": 0.77,
+      "STL": 0.19,
+      "BLK": 1.02,
+      "3PM": 0.87,
+      "DD": 0.01
+     },
+     "helps": [
+      "REB",
+      "BLK",
+      "FGM"
+     ]
+    },
+    {
+     "id": "5149077",
+     "name": "Kingston Flemings",
+     "team": "ATL",
+     "pos": "SG/PG",
+     "inj": "",
+     "rank": 283,
+     "slot": "PG",
+     "opp": "BOS",
+     "tip": "18:00",
+     "home_away": "home",
+     "matchup_value": 0.1956,
+     "line": {
+      "PTS": 6.71,
+      "REB": 3.25,
+      "AST": 4.4,
+      "STL": 0.67,
+      "BLK": 0.28,
+      "3PM": 0.39,
+      "DD": 0.0
+     },
+     "helps": [
+      "AST",
+      "REB",
+      "STL"
+     ]
+    },
+    {
+     "id": "4395723",
+     "name": "Keldon Johnson",
+     "team": "SAS",
+     "pos": "SF/PF",
+     "inj": "",
+     "rank": 261,
+     "slot": "F",
+     "opp": "MEM",
+     "tip": "20:30",
+     "home_away": "away",
+     "matchup_value": 0.1955,
+     "line": {
+      "PTS": 8.41,
+      "REB": 4.87,
+      "AST": 1.91,
+      "STL": 0.57,
+      "BLK": 0.09,
+      "3PM": 0.58,
+      "DD": 0.03
+     },
+     "helps": [
+      "REB",
+      "AST",
+      "STL"
+     ]
+    },
+    {
+     "id": "3146557",
+     "name": "Jock Landale",
+     "team": "ATL",
+     "pos": "C",
+     "inj": "",
+     "rank": 271,
+     "slot": "C",
+     "opp": "BOS",
+     "tip": "18:00",
+     "home_away": "home",
+     "matchup_value": 0.1901,
+     "line": {
+      "PTS": 7.94,
+      "REB": 4.78,
+      "AST": 1.53,
+      "STL": 0.38,
+      "BLK": 0.46,
+      "3PM": 0.78,
+      "DD": 0.06
+     },
+     "helps": [
+      "REB",
+      "AST",
+      "3PM"
+     ]
+    }
+   ],
+   "bench": [],
+   "no_game": [
+    {
+     "id": "3908809",
+     "name": "Donovan Mitchell",
+     "team": "CLE",
+     "pos": "PG/SG",
+     "inj": "",
+     "rank": 20,
+     "why": "no game",
+     "line": {
+      "PTS": 24.87,
+      "REB": 4.11,
+      "AST": 5.17,
+      "STL": 1.72,
+      "BLK": 0.56,
+      "3PM": 2.33,
+      "DD": 0.05
+     },
+     "helps": [
+      "AST",
+      "STL",
+      "3PM"
+     ]
+    },
+    {
+     "id": "3934672",
+     "name": "Jalen Brunson",
+     "team": "NYK",
+     "pos": "PG",
+     "inj": "",
+     "rank": 56,
+     "why": "no game",
+     "line": {
+      "PTS": 23.83,
+      "REB": 2.96,
+      "AST": 6.03,
+      "STL": 0.76,
+      "BLK": 0.19,
+      "3PM": 2.23,
+      "DD": 0.05
+     },
+     "helps": [
+      "AST",
+      "3PM",
+      "FGM"
+     ]
+    },
+    {
+     "id": "4277905",
+     "name": "Trae Young",
+     "team": "WAS",
+     "pos": "PG",
+     "inj": "",
+     "rank": 24,
+     "why": "no game",
+     "line": {
+      "PTS": 17.02,
+      "REB": 2.39,
+      "AST": 9.09,
+      "STL": 1.15,
+      "BLK": 0.09,
+      "3PM": 2.53,
+      "DD": 0.5
+     },
+     "helps": [
+      "AST",
+      "3PM",
+      "STL"
+     ]
+    },
+    {
+     "id": "4396907",
+     "name": "Darius Garland",
+     "team": "LAC",
+     "pos": "PG",
+     "inj": "",
+     "rank": 67,
+     "why": "no game",
+     "line": {
+      "PTS": 18.06,
+      "REB": 2.2,
+      "AST": 6.7,
+      "STL": 0.67,
+      "BLK": 0.09,
+      "3PM": 2.43,
+      "DD": 0.07
+     },
+     "helps": [
+      "AST",
+      "3PM",
+      "FGM"
+     ]
+    },
+    {
+     "id": "4395628",
+     "name": "Zion Williamson",
+     "team": "NOP",
+     "pos": "PF/C",
+     "inj": "",
+     "rank": 23,
+     "why": "no game",
+     "line": {
+      "PTS": 22.6,
+      "REB": 6.12,
+      "AST": 3.25,
+      "STL": 1.24,
+      "BLK": 0.93,
+      "3PM": 0.49,
+      "DD": 0.12
+     },
+     "helps": [
+      "REB",
+      "FGM",
+      "AST"
+     ]
+    },
+    {
+     "id": "6583",
+     "name": "Anthony Davis",
+     "team": "WAS",
+     "pos": "PF/C",
+     "inj": "",
+     "rank": 7,
+     "why": "no game",
+     "line": {
+      "PTS": 23.92,
+      "REB": 10.7,
+      "AST": 2.77,
+      "STL": 1.15,
+      "BLK": 1.49,
+      "3PM": 0.58,
+      "DD": 0.65
+     },
+     "helps": [
+      "REB",
+      "DD",
+      "FGM"
+     ]
+    },
+    {
+     "id": "4278067",
+     "name": "Nic Claxton",
+     "team": "CHI",
+     "pos": "C",
+     "inj": "",
+     "rank": 194,
+     "why": "no game",
+     "line": {
+      "PTS": 8.7,
+      "REB": 4.97,
+      "AST": 1.82,
+      "STL": 0.57,
+      "BLK": 1.02,
+      "3PM": 0.0,
+      "DD": 0.06
+     },
+     "helps": [
+      "REB",
+      "AST",
+      "BLK"
+     ]
+    }
+   ],
+   "ir": [
+    {
+     "id": "6450",
+     "name": "Kawhi Leonard",
+     "team": "TOR",
+     "pos": "SF/PF",
+     "inj": "OUT",
+     "rank": 14,
+     "line": {
+      "PTS": 23.16,
+      "REB": 6.02,
+      "AST": 3.16,
+      "STL": 1.82,
+      "BLK": 0.56,
+      "3PM": 2.23,
+      "DD": 0.08
+     },
+     "helps": [
+      "REB",
+      "STL",
+      "3PM"
+     ]
+    },
+    {
+     "id": "3907497",
+     "name": "Dejounte Murray",
+     "team": "PHO",
+     "pos": "PG/SG",
+     "inj": "OUT",
+     "rank": 75,
+     "line": {
+      "PTS": 15.88,
+      "REB": 4.78,
+      "AST": 5.26,
+      "STL": 1.43,
+      "BLK": 0.37,
+      "3PM": 1.46,
+      "DD": 0.09
+     },
+     "helps": [
+      "AST",
+      "REB",
+      "STL"
+     ]
+    },
+    {
+     "id": "3064440",
+     "name": "Zach LaVine",
+     "team": "SAC",
+     "pos": "SG/SF",
+     "inj": "OUT",
+     "rank": 57,
+     "line": {
+      "PTS": 19.29,
+      "REB": 3.63,
+      "AST": 2.68,
+      "STL": 0.86,
+      "BLK": 0.37,
+      "3PM": 2.62,
+      "DD": 0.0
+     },
+     "helps": [
+      "3PM",
+      "REB",
+      "AST"
+     ]
+    }
+   ],
+   "open_slots": 3,
+   "after_moves": [
+    "skip adding Javon Small"
+   ]
+  },
+  "hold:4432810": {
+   "scoring_period": 50,
+   "date": "2026-12-08",
+   "starters": [
+    {
+     "id": "5104157",
+     "name": "Victor Wembanyama",
+     "team": "SAS",
+     "pos": "C",
+     "inj": "",
+     "rank": 1,
+     "slot": "UT",
+     "opp": "MEM",
+     "tip": "20:30",
+     "home_away": "away",
+     "matchup_value": 0.7212,
+     "line": {
+      "PTS": 30.73,
+      "REB": 11.56,
+      "AST": 3.06,
+      "STL": 1.53,
+      "BLK": 3.16,
+      "3PM": 2.14,
+      "DD": 0.72
+     },
+     "helps": [
+      "REB",
+      "BLK",
+      "FGM"
+     ]
+    },
+    {
+     "id": "4592479",
+     "name": "Julian Champagnie",
+     "team": "SAS",
+     "pos": "SF/PF",
+     "inj": "",
+     "rank": 130,
+     "slot": "PF",
+     "opp": "MEM",
+     "tip": "20:30",
+     "home_away": "away",
+     "matchup_value": 0.3023,
+     "line": {
+      "PTS": 10.87,
+      "REB": 4.68,
+      "AST": 1.72,
+      "STL": 0.86,
+      "BLK": 0.65,
+      "3PM": 2.62,
+      "DD": 0.07
+     },
+     "helps": [
+      "3PM",
+      "REB",
+      "STL"
+     ]
+    },
+    {
+     "id": "5112087",
+     "name": "Jaylen Wells",
+     "team": "MEM",
+     "pos": "SG/SF",
+     "inj": "",
+     "rank": 184,
+     "slot": "SG",
+     "opp": "SAS",
+     "tip": "20:30",
+     "home_away": "home",
+     "matchup_value": 0.2344,
+     "line": {
+      "PTS": 10.4,
+      "REB": 3.34,
+      "AST": 1.15,
+      "STL": 0.57,
+      "BLK": 0.28,
+      "3PM": 1.94,
+      "DD": 0.0
+     },
+     "helps": [
+      "3PM",
+      "REB",
+      "STL"
+     ]
+    },
+    {
+     "id": "4781746",
+     "name": "Javon Small",
+     "team": "MEM",
+     "pos": "PG",
+     "inj": "",
+     "rank": 238,
+     "slot": "G",
+     "opp": "SAS",
+     "tip": "20:30",
+     "home_away": "home",
+     "matchup_value": 0.2072,
+     "line": {
+      "PTS": 7.56,
+      "REB": 2.68,
+      "AST": 3.25,
+      "STL": 0.76,
+      "BLK": 0.09,
+      "3PM": 1.07,
+      "DD": 0.03
+     },
+     "helps": [
+      "AST",
+      "REB",
+      "STL"
+     ]
+    },
+    {
+     "id": "5149077",
+     "name": "Kingston Flemings",
+     "team": "ATL",
+     "pos": "SG/PG",
+     "inj": "",
+     "rank": 283,
+     "slot": "PG",
+     "opp": "BOS",
+     "tip": "18:00",
+     "home_away": "home",
+     "matchup_value": 0.1956,
+     "line": {
+      "PTS": 6.71,
+      "REB": 3.25,
+      "AST": 4.4,
+      "STL": 0.67,
+      "BLK": 0.28,
+      "3PM": 0.39,
+      "DD": 0.0
+     },
+     "helps": [
+      "AST",
+      "REB",
+      "STL"
+     ]
+    },
+    {
+     "id": "4395723",
+     "name": "Keldon Johnson",
+     "team": "SAS",
+     "pos": "SF/PF",
+     "inj": "",
+     "rank": 261,
+     "slot": "SF",
+     "opp": "MEM",
+     "tip": "20:30",
+     "home_away": "away",
+     "matchup_value": 0.1955,
+     "line": {
+      "PTS": 8.41,
+      "REB": 4.87,
+      "AST": 1.91,
+      "STL": 0.57,
+      "BLK": 0.09,
+      "3PM": 0.58,
+      "DD": 0.03
+     },
+     "helps": [
+      "REB",
+      "AST",
+      "STL"
+     ]
+    },
+    {
+     "id": "3146557",
+     "name": "Jock Landale",
+     "team": "ATL",
+     "pos": "C",
+     "inj": "",
+     "rank": 271,
+     "slot": "C",
+     "opp": "BOS",
+     "tip": "18:00",
+     "home_away": "home",
+     "matchup_value": 0.1901,
+     "line": {
+      "PTS": 7.94,
+      "REB": 4.78,
+      "AST": 1.53,
+      "STL": 0.38,
+      "BLK": 0.46,
+      "3PM": 0.78,
+      "DD": 0.06
+     },
+     "helps": [
+      "REB",
+      "AST",
+      "3PM"
+     ]
+    }
+   ],
+   "bench": [],
+   "no_game": [
+    {
+     "id": "3908809",
+     "name": "Donovan Mitchell",
+     "team": "CLE",
+     "pos": "PG/SG",
+     "inj": "",
+     "rank": 20,
+     "why": "no game",
+     "line": {
+      "PTS": 24.87,
+      "REB": 4.11,
+      "AST": 5.17,
+      "STL": 1.72,
+      "BLK": 0.56,
+      "3PM": 2.33,
+      "DD": 0.05
+     },
+     "helps": [
+      "AST",
+      "STL",
+      "3PM"
+     ]
+    },
+    {
+     "id": "3934672",
+     "name": "Jalen Brunson",
+     "team": "NYK",
+     "pos": "PG",
+     "inj": "",
+     "rank": 56,
+     "why": "no game",
+     "line": {
+      "PTS": 23.83,
+      "REB": 2.96,
+      "AST": 6.03,
+      "STL": 0.76,
+      "BLK": 0.19,
+      "3PM": 2.23,
+      "DD": 0.05
+     },
+     "helps": [
+      "AST",
+      "3PM",
+      "FGM"
+     ]
+    },
+    {
+     "id": "4277905",
+     "name": "Trae Young",
+     "team": "WAS",
+     "pos": "PG",
+     "inj": "",
+     "rank": 24,
+     "why": "no game",
+     "line": {
+      "PTS": 17.02,
+      "REB": 2.39,
+      "AST": 9.09,
+      "STL": 1.15,
+      "BLK": 0.09,
+      "3PM": 2.53,
+      "DD": 0.5
+     },
+     "helps": [
+      "AST",
+      "3PM",
+      "STL"
+     ]
+    },
+    {
+     "id": "4396907",
+     "name": "Darius Garland",
+     "team": "LAC",
+     "pos": "PG",
+     "inj": "",
+     "rank": 67,
+     "why": "no game",
+     "line": {
+      "PTS": 18.06,
+      "REB": 2.2,
+      "AST": 6.7,
+      "STL": 0.67,
+      "BLK": 0.09,
+      "3PM": 2.43,
+      "DD": 0.07
+     },
+     "helps": [
+      "AST",
+      "3PM",
+      "FGM"
+     ]
+    },
+    {
+     "id": "4395628",
+     "name": "Zion Williamson",
+     "team": "NOP",
+     "pos": "PF/C",
+     "inj": "",
+     "rank": 23,
+     "why": "no game",
+     "line": {
+      "PTS": 22.6,
+      "REB": 6.12,
+      "AST": 3.25,
+      "STL": 1.24,
+      "BLK": 0.93,
+      "3PM": 0.49,
+      "DD": 0.12
+     },
+     "helps": [
+      "REB",
+      "FGM",
+      "AST"
+     ]
+    },
+    {
+     "id": "6583",
+     "name": "Anthony Davis",
+     "team": "WAS",
+     "pos": "PF/C",
+     "inj": "",
+     "rank": 7,
+     "why": "no game",
+     "line": {
+      "PTS": 23.92,
+      "REB": 10.7,
+      "AST": 2.77,
+      "STL": 1.15,
+      "BLK": 1.49,
+      "3PM": 0.58,
+      "DD": 0.65
+     },
+     "helps": [
+      "REB",
+      "DD",
+      "FGM"
+     ]
+    },
+    {
+     "id": "4397886",
+     "name": "Charles Bassey",
+     "team": "GSW",
+     "pos": "C",
+     "inj": "",
+     "rank": 165,
+     "why": "no game",
+     "line": {
+      "PTS": 9.27,
+      "REB": 6.59,
+      "AST": 1.05,
+      "STL": 0.57,
+      "BLK": 0.74,
+      "3PM": 0.0,
+      "DD": 0.2
+     },
+     "helps": [
+      "REB",
+      "FGM",
+      "STL"
+     ]
+    }
+   ],
+   "ir": [
+    {
+     "id": "6450",
+     "name": "Kawhi Leonard",
+     "team": "TOR",
+     "pos": "SF/PF",
+     "inj": "OUT",
+     "rank": 14,
+     "line": {
+      "PTS": 23.16,
+      "REB": 6.02,
+      "AST": 3.16,
+      "STL": 1.82,
+      "BLK": 0.56,
+      "3PM": 2.23,
+      "DD": 0.08
+     },
+     "helps": [
+      "REB",
+      "STL",
+      "3PM"
+     ]
+    },
+    {
+     "id": "3907497",
+     "name": "Dejounte Murray",
+     "team": "PHO",
+     "pos": "PG/SG",
+     "inj": "OUT",
+     "rank": 75,
+     "line": {
+      "PTS": 15.88,
+      "REB": 4.78,
+      "AST": 5.26,
+      "STL": 1.43,
+      "BLK": 0.37,
+      "3PM": 1.46,
+      "DD": 0.09
+     },
+     "helps": [
+      "AST",
+      "REB",
+      "STL"
+     ]
+    },
+    {
+     "id": "3064440",
+     "name": "Zach LaVine",
+     "team": "SAC",
+     "pos": "SG/SF",
+     "inj": "OUT",
+     "rank": 57,
+     "line": {
+      "PTS": 19.29,
+      "REB": 3.63,
+      "AST": 2.68,
+      "STL": 0.86,
+      "BLK": 0.37,
+      "3PM": 2.62,
+      "DD": 0.0
+     },
+     "helps": [
+      "3PM",
+      "REB",
+      "AST"
+     ]
+    }
+   ],
+   "open_slots": 3,
+   "after_moves": [
+    "skip adding Isaiah Stewart"
+   ]
+  },
+  "hold:5149077": {
+   "scoring_period": 50,
+   "date": "2026-12-08",
+   "starters": [
+    {
+     "id": "5104157",
+     "name": "Victor Wembanyama",
+     "team": "SAS",
+     "pos": "C",
+     "inj": "",
+     "rank": 1,
+     "slot": "UT",
+     "opp": "MEM",
+     "tip": "20:30",
+     "home_away": "away",
+     "matchup_value": 0.7212,
+     "line": {
+      "PTS": 30.73,
+      "REB": 11.56,
+      "AST": 3.06,
+      "STL": 1.53,
+      "BLK": 3.16,
+      "3PM": 2.14,
+      "DD": 0.72
+     },
+     "helps": [
+      "REB",
+      "BLK",
+      "FGM"
+     ]
+    },
+    {
+     "id": "4592479",
+     "name": "Julian Champagnie",
+     "team": "SAS",
+     "pos": "SF/PF",
+     "inj": "",
+     "rank": 130,
+     "slot": "SF",
+     "opp": "MEM",
+     "tip": "20:30",
+     "home_away": "away",
+     "matchup_value": 0.3023,
+     "line": {
+      "PTS": 10.87,
+      "REB": 4.68,
+      "AST": 1.72,
+      "STL": 0.86,
+      "BLK": 0.65,
+      "3PM": 2.62,
+      "DD": 0.07
+     },
+     "helps": [
+      "3PM",
+      "REB",
+      "STL"
+     ]
+    },
+    {
+     "id": "5112087",
+     "name": "Jaylen Wells",
+     "team": "MEM",
+     "pos": "SG/SF",
+     "inj": "",
+     "rank": 184,
+     "slot": "SG",
+     "opp": "SAS",
+     "tip": "20:30",
+     "home_away": "home",
+     "matchup_value": 0.2344,
+     "line": {
+      "PTS": 10.4,
+      "REB": 3.34,
+      "AST": 1.15,
+      "STL": 0.57,
+      "BLK": 0.28,
+      "3PM": 1.94,
+      "DD": 0.0
+     },
+     "helps": [
+      "3PM",
+      "REB",
+      "STL"
+     ]
+    },
+    {
+     "id": "4781746",
+     "name": "Javon Small",
+     "team": "MEM",
+     "pos": "PG",
+     "inj": "",
+     "rank": 238,
+     "slot": "PG",
+     "opp": "SAS",
+     "tip": "20:30",
+     "home_away": "home",
+     "matchup_value": 0.2072,
+     "line": {
+      "PTS": 7.56,
+      "REB": 2.68,
+      "AST": 3.25,
+      "STL": 0.76,
+      "BLK": 0.09,
+      "3PM": 1.07,
+      "DD": 0.03
+     },
+     "helps": [
+      "AST",
+      "REB",
+      "STL"
+     ]
+    },
+    {
+     "id": "4432810",
+     "name": "Isaiah Stewart",
+     "team": "MEM",
+     "pos": "PF/C",
+     "inj": "",
+     "rank": 218,
+     "slot": "PF",
+     "opp": "SAS",
+     "tip": "20:30",
+     "home_away": "home",
+     "matchup_value": 0.2046,
+     "line": {
+      "PTS": 9.93,
+      "REB": 4.59,
+      "AST": 0.77,
+      "STL": 0.19,
+      "BLK": 1.02,
+      "3PM": 0.87,
+      "DD": 0.01
+     },
+     "helps": [
+      "REB",
+      "BLK",
+      "FGM"
+     ]
+    },
+    {
+     "id": "4395723",
+     "name": "Keldon Johnson",
+     "team": "SAS",
+     "pos": "SF/PF",
+     "inj": "",
+     "rank": 261,
+     "slot": "F",
+     "opp": "MEM",
+     "tip": "20:30",
+     "home_away": "away",
+     "matchup_value": 0.1955,
+     "line": {
+      "PTS": 8.41,
+      "REB": 4.87,
+      "AST": 1.91,
+      "STL": 0.57,
+      "BLK": 0.09,
+      "3PM": 0.58,
+      "DD": 0.03
+     },
+     "helps": [
+      "REB",
+      "AST",
+      "STL"
+     ]
+    },
+    {
+     "id": "3146557",
+     "name": "Jock Landale",
+     "team": "ATL",
+     "pos": "C",
+     "inj": "",
+     "rank": 271,
+     "slot": "C",
+     "opp": "BOS",
+     "tip": "18:00",
+     "home_away": "home",
+     "matchup_value": 0.1901,
+     "line": {
+      "PTS": 7.94,
+      "REB": 4.78,
+      "AST": 1.53,
+      "STL": 0.38,
+      "BLK": 0.46,
+      "3PM": 0.78,
+      "DD": 0.06
+     },
+     "helps": [
+      "REB",
+      "AST",
+      "3PM"
+     ]
+    }
+   ],
+   "bench": [],
+   "no_game": [
+    {
+     "id": "3908809",
+     "name": "Donovan Mitchell",
+     "team": "CLE",
+     "pos": "PG/SG",
+     "inj": "",
+     "rank": 20,
+     "why": "no game",
+     "line": {
+      "PTS": 24.87,
+      "REB": 4.11,
+      "AST": 5.17,
+      "STL": 1.72,
+      "BLK": 0.56,
+      "3PM": 2.33,
+      "DD": 0.05
+     },
+     "helps": [
+      "AST",
+      "STL",
+      "3PM"
+     ]
+    },
+    {
+     "id": "3934672",
+     "name": "Jalen Brunson",
+     "team": "NYK",
+     "pos": "PG",
+     "inj": "",
+     "rank": 56,
+     "why": "no game",
+     "line": {
+      "PTS": 23.83,
+      "REB": 2.96,
+      "AST": 6.03,
+      "STL": 0.76,
+      "BLK": 0.19,
+      "3PM": 2.23,
+      "DD": 0.05
+     },
+     "helps": [
+      "AST",
+      "3PM",
+      "FGM"
+     ]
+    },
+    {
+     "id": "4277905",
+     "name": "Trae Young",
+     "team": "WAS",
+     "pos": "PG",
+     "inj": "",
+     "rank": 24,
+     "why": "no game",
+     "line": {
+      "PTS": 17.02,
+      "REB": 2.39,
+      "AST": 9.09,
+      "STL": 1.15,
+      "BLK": 0.09,
+      "3PM": 2.53,
+      "DD": 0.5
+     },
+     "helps": [
+      "AST",
+      "3PM",
+      "STL"
+     ]
+    },
+    {
+     "id": "4396907",
+     "name": "Darius Garland",
+     "team": "LAC",
+     "pos": "PG",
+     "inj": "",
+     "rank": 67,
+     "why": "no game",
+     "line": {
+      "PTS": 18.06,
+      "REB": 2.2,
+      "AST": 6.7,
+      "STL": 0.67,
+      "BLK": 0.09,
+      "3PM": 2.43,
+      "DD": 0.07
+     },
+     "helps": [
+      "AST",
+      "3PM",
+      "FGM"
+     ]
+    },
+    {
+     "id": "4395628",
+     "name": "Zion Williamson",
+     "team": "NOP",
+     "pos": "PF/C",
+     "inj": "",
+     "rank": 23,
+     "why": "no game",
+     "line": {
+      "PTS": 22.6,
+      "REB": 6.12,
+      "AST": 3.25,
+      "STL": 1.24,
+      "BLK": 0.93,
+      "3PM": 0.49,
+      "DD": 0.12
+     },
+     "helps": [
+      "REB",
+      "FGM",
+      "AST"
+     ]
+    },
+    {
+     "id": "6583",
+     "name": "Anthony Davis",
+     "team": "WAS",
+     "pos": "PF/C",
+     "inj": "",
+     "rank": 7,
+     "why": "no game",
+     "line": {
+      "PTS": 23.92,
+      "REB": 10.7,
+      "AST": 2.77,
+      "STL": 1.15,
+      "BLK": 1.49,
+      "3PM": 0.58,
+      "DD": 0.65
+     },
+     "helps": [
+      "REB",
+      "DD",
+      "FGM"
+     ]
+    },
+    {
+     "id": "5093267",
+     "name": "Collin Murray-Boyles",
+     "team": "TOR",
+     "pos": "PF",
+     "inj": "",
+     "rank": 141,
+     "why": "no game",
+     "line": {
+      "PTS": 9.55,
+      "REB": 5.26,
+      "AST": 1.34,
+      "STL": 1.72,
+      "BLK": 1.02,
+      "3PM": 0.39,
+      "DD": 0.01
+     },
+     "helps": [
+      "STL",
+      "REB",
+      "BLK"
+     ]
+    }
+   ],
+   "ir": [
+    {
+     "id": "6450",
+     "name": "Kawhi Leonard",
+     "team": "TOR",
+     "pos": "SF/PF",
+     "inj": "OUT",
+     "rank": 14,
+     "line": {
+      "PTS": 23.16,
+      "REB": 6.02,
+      "AST": 3.16,
+      "STL": 1.82,
+      "BLK": 0.56,
+      "3PM": 2.23,
+      "DD": 0.08
+     },
+     "helps": [
+      "REB",
+      "STL",
+      "3PM"
+     ]
+    },
+    {
+     "id": "3907497",
+     "name": "Dejounte Murray",
+     "team": "PHO",
+     "pos": "PG/SG",
+     "inj": "OUT",
+     "rank": 75,
+     "line": {
+      "PTS": 15.88,
+      "REB": 4.78,
+      "AST": 5.26,
+      "STL": 1.43,
+      "BLK": 0.37,
+      "3PM": 1.46,
+      "DD": 0.09
+     },
+     "helps": [
+      "AST",
+      "REB",
+      "STL"
+     ]
+    },
+    {
+     "id": "3064440",
+     "name": "Zach LaVine",
+     "team": "SAC",
+     "pos": "SG/SF",
+     "inj": "OUT",
+     "rank": 57,
+     "line": {
+      "PTS": 19.29,
+      "REB": 3.63,
+      "AST": 2.68,
+      "STL": 0.86,
+      "BLK": 0.37,
+      "3PM": 2.62,
+      "DD": 0.0
+     },
+     "helps": [
+      "3PM",
+      "REB",
+      "AST"
+     ]
+    }
+   ],
+   "open_slots": 3,
+   "after_moves": [
+    "skip adding Kingston Flemings"
+   ]
+  },
+  "hold:4395723": {
+   "scoring_period": 50,
+   "date": "2026-12-08",
+   "starters": [
+    {
+     "id": "5104157",
+     "name": "Victor Wembanyama",
+     "team": "SAS",
+     "pos": "C",
+     "inj": "",
+     "rank": 1,
+     "slot": "UT",
+     "opp": "MEM",
+     "tip": "20:30",
+     "home_away": "away",
+     "matchup_value": 0.7212,
+     "line": {
+      "PTS": 30.73,
+      "REB": 11.56,
+      "AST": 3.06,
+      "STL": 1.53,
+      "BLK": 3.16,
+      "3PM": 2.14,
+      "DD": 0.72
+     },
+     "helps": [
+      "REB",
+      "BLK",
+      "FGM"
+     ]
+    },
+    {
+     "id": "4592479",
+     "name": "Julian Champagnie",
+     "team": "SAS",
+     "pos": "SF/PF",
+     "inj": "",
+     "rank": 130,
+     "slot": "SF",
+     "opp": "MEM",
+     "tip": "20:30",
+     "home_away": "away",
+     "matchup_value": 0.3023,
+     "line": {
+      "PTS": 10.87,
+      "REB": 4.68,
+      "AST": 1.72,
+      "STL": 0.86,
+      "BLK": 0.65,
+      "3PM": 2.62,
+      "DD": 0.07
+     },
+     "helps": [
+      "3PM",
+      "REB",
+      "STL"
+     ]
+    },
+    {
+     "id": "5112087",
+     "name": "Jaylen Wells",
+     "team": "MEM",
+     "pos": "SG/SF",
+     "inj": "",
+     "rank": 184,
+     "slot": "SG",
+     "opp": "SAS",
+     "tip": "20:30",
+     "home_away": "home",
+     "matchup_value": 0.2344,
+     "line": {
+      "PTS": 10.4,
+      "REB": 3.34,
+      "AST": 1.15,
+      "STL": 0.57,
+      "BLK": 0.28,
+      "3PM": 1.94,
+      "DD": 0.0
+     },
+     "helps": [
+      "3PM",
+      "REB",
+      "STL"
+     ]
+    },
+    {
+     "id": "4781746",
+     "name": "Javon Small",
+     "team": "MEM",
+     "pos": "PG",
+     "inj": "",
+     "rank": 238,
+     "slot": "G",
+     "opp": "SAS",
+     "tip": "20:30",
+     "home_away": "home",
+     "matchup_value": 0.2072,
+     "line": {
+      "PTS": 7.56,
+      "REB": 2.68,
+      "AST": 3.25,
+      "STL": 0.76,
+      "BLK": 0.09,
+      "3PM": 1.07,
+      "DD": 0.03
+     },
+     "helps": [
+      "AST",
+      "REB",
+      "STL"
+     ]
+    },
+    {
+     "id": "4432810",
+     "name": "Isaiah Stewart",
+     "team": "MEM",
+     "pos": "PF/C",
+     "inj": "",
+     "rank": 218,
+     "slot": "PF",
+     "opp": "SAS",
+     "tip": "20:30",
+     "home_away": "home",
+     "matchup_value": 0.2046,
+     "line": {
+      "PTS": 9.93,
+      "REB": 4.59,
+      "AST": 0.77,
+      "STL": 0.19,
+      "BLK": 1.02,
+      "3PM": 0.87,
+      "DD": 0.01
+     },
+     "helps": [
+      "REB",
+      "BLK",
+      "FGM"
+     ]
+    },
+    {
+     "id": "5149077",
+     "name": "Kingston Flemings",
+     "team": "ATL",
+     "pos": "SG/PG",
+     "inj": "",
+     "rank": 283,
+     "slot": "PG",
+     "opp": "BOS",
+     "tip": "18:00",
+     "home_away": "home",
+     "matchup_value": 0.1956,
+     "line": {
+      "PTS": 6.71,
+      "REB": 3.25,
+      "AST": 4.4,
+      "STL": 0.67,
+      "BLK": 0.28,
+      "3PM": 0.39,
+      "DD": 0.0
+     },
+     "helps": [
+      "AST",
+      "REB",
+      "STL"
+     ]
+    },
+    {
+     "id": "3146557",
+     "name": "Jock Landale",
+     "team": "ATL",
+     "pos": "C",
+     "inj": "",
+     "rank": 271,
+     "slot": "C",
+     "opp": "BOS",
+     "tip": "18:00",
+     "home_away": "home",
+     "matchup_value": 0.1901,
+     "line": {
+      "PTS": 7.94,
+      "REB": 4.78,
+      "AST": 1.53,
+      "STL": 0.38,
+      "BLK": 0.46,
+      "3PM": 0.78,
+      "DD": 0.06
+     },
+     "helps": [
+      "REB",
+      "AST",
+      "3PM"
+     ]
+    }
+   ],
+   "bench": [],
+   "no_game": [
+    {
+     "id": "3908809",
+     "name": "Donovan Mitchell",
+     "team": "CLE",
+     "pos": "PG/SG",
+     "inj": "",
+     "rank": 20,
+     "why": "no game",
+     "line": {
+      "PTS": 24.87,
+      "REB": 4.11,
+      "AST": 5.17,
+      "STL": 1.72,
+      "BLK": 0.56,
+      "3PM": 2.33,
+      "DD": 0.05
+     },
+     "helps": [
+      "AST",
+      "STL",
+      "3PM"
+     ]
+    },
+    {
+     "id": "3934672",
+     "name": "Jalen Brunson",
+     "team": "NYK",
+     "pos": "PG",
+     "inj": "",
+     "rank": 56,
+     "why": "no game",
+     "line": {
+      "PTS": 23.83,
+      "REB": 2.96,
+      "AST": 6.03,
+      "STL": 0.76,
+      "BLK": 0.19,
+      "3PM": 2.23,
+      "DD": 0.05
+     },
+     "helps": [
+      "AST",
+      "3PM",
+      "FGM"
+     ]
+    },
+    {
+     "id": "4277905",
+     "name": "Trae Young",
+     "team": "WAS",
+     "pos": "PG",
+     "inj": "",
+     "rank": 24,
+     "why": "no game",
+     "line": {
+      "PTS": 17.02,
+      "REB": 2.39,
+      "AST": 9.09,
+      "STL": 1.15,
+      "BLK": 0.09,
+      "3PM": 2.53,
+      "DD": 0.5
+     },
+     "helps": [
+      "AST",
+      "3PM",
+      "STL"
+     ]
+    },
+    {
+     "id": "4396907",
+     "name": "Darius Garland",
+     "team": "LAC",
+     "pos": "PG",
+     "inj": "",
+     "rank": 67,
+     "why": "no game",
+     "line": {
+      "PTS": 18.06,
+      "REB": 2.2,
+      "AST": 6.7,
+      "STL": 0.67,
+      "BLK": 0.09,
+      "3PM": 2.43,
+      "DD": 0.07
+     },
+     "helps": [
+      "AST",
+      "3PM",
+      "FGM"
+     ]
+    },
+    {
+     "id": "4395628",
+     "name": "Zion Williamson",
+     "team": "NOP",
+     "pos": "PF/C",
+     "inj": "",
+     "rank": 23,
+     "why": "no game",
+     "line": {
+      "PTS": 22.6,
+      "REB": 6.12,
+      "AST": 3.25,
+      "STL": 1.24,
+      "BLK": 0.93,
+      "3PM": 0.49,
+      "DD": 0.12
+     },
+     "helps": [
+      "REB",
+      "FGM",
+      "AST"
+     ]
+    },
+    {
+     "id": "6583",
+     "name": "Anthony Davis",
+     "team": "WAS",
+     "pos": "PF/C",
+     "inj": "",
+     "rank": 7,
+     "why": "no game",
+     "line": {
+      "PTS": 23.92,
+      "REB": 10.7,
+      "AST": 2.77,
+      "STL": 1.15,
+      "BLK": 1.49,
+      "3PM": 0.58,
+      "DD": 0.65
+     },
+     "helps": [
+      "REB",
+      "DD",
+      "FGM"
+     ]
+    },
+    {
+     "id": "4066436",
+     "name": "De'Anthony Melton",
+     "team": "GSW",
+     "pos": "PG/SG",
+     "inj": "",
+     "rank": 136,
+     "why": "no game",
+     "line": {
+      "PTS": 9.83,
+      "REB": 3.73,
+      "AST": 3.64,
+      "STL": 1.63,
+      "BLK": 0.46,
+      "3PM": 2.14,
+      "DD": 0.0
+     },
+     "helps": [
+      "STL",
+      "AST",
+      "3PM"
+     ]
+    }
+   ],
+   "ir": [
+    {
+     "id": "6450",
+     "name": "Kawhi Leonard",
+     "team": "TOR",
+     "pos": "SF/PF",
+     "inj": "OUT",
+     "rank": 14,
+     "line": {
+      "PTS": 23.16,
+      "REB": 6.02,
+      "AST": 3.16,
+      "STL": 1.82,
+      "BLK": 0.56,
+      "3PM": 2.23,
+      "DD": 0.08
+     },
+     "helps": [
+      "REB",
+      "STL",
+      "3PM"
+     ]
+    },
+    {
+     "id": "3907497",
+     "name": "Dejounte Murray",
+     "team": "PHO",
+     "pos": "PG/SG",
+     "inj": "OUT",
+     "rank": 75,
+     "line": {
+      "PTS": 15.88,
+      "REB": 4.78,
+      "AST": 5.26,
+      "STL": 1.43,
+      "BLK": 0.37,
+      "3PM": 1.46,
+      "DD": 0.09
+     },
+     "helps": [
+      "AST",
+      "REB",
+      "STL"
+     ]
+    },
+    {
+     "id": "3064440",
+     "name": "Zach LaVine",
+     "team": "SAC",
+     "pos": "SG/SF",
+     "inj": "OUT",
+     "rank": 57,
+     "line": {
+      "PTS": 19.29,
+      "REB": 3.63,
+      "AST": 2.68,
+      "STL": 0.86,
+      "BLK": 0.37,
+      "3PM": 2.62,
+      "DD": 0.0
+     },
+     "helps": [
+      "3PM",
+      "REB",
+      "AST"
+     ]
+    }
+   ],
+   "open_slots": 3,
+   "after_moves": [
+    "skip adding Keldon Johnson"
+   ]
+  },
+  "hold:3146557": {
+   "scoring_period": 50,
+   "date": "2026-12-08",
+   "starters": [
+    {
+     "id": "5104157",
+     "name": "Victor Wembanyama",
+     "team": "SAS",
+     "pos": "C",
+     "inj": "",
+     "rank": 1,
+     "slot": "UT",
+     "opp": "MEM",
+     "tip": "20:30",
+     "home_away": "away",
+     "matchup_value": 0.7212,
+     "line": {
+      "PTS": 30.73,
+      "REB": 11.56,
+      "AST": 3.06,
+      "STL": 1.53,
+      "BLK": 3.16,
+      "3PM": 2.14,
+      "DD": 0.72
+     },
+     "helps": [
+      "REB",
+      "BLK",
+      "FGM"
+     ]
+    },
+    {
+     "id": "4592479",
+     "name": "Julian Champagnie",
+     "team": "SAS",
+     "pos": "SF/PF",
+     "inj": "",
+     "rank": 130,
+     "slot": "PF",
+     "opp": "MEM",
+     "tip": "20:30",
+     "home_away": "away",
+     "matchup_value": 0.3023,
+     "line": {
+      "PTS": 10.87,
+      "REB": 4.68,
+      "AST": 1.72,
+      "STL": 0.86,
+      "BLK": 0.65,
+      "3PM": 2.62,
+      "DD": 0.07
+     },
+     "helps": [
+      "3PM",
+      "REB",
+      "STL"
+     ]
+    },
+    {
+     "id": "5112087",
+     "name": "Jaylen Wells",
+     "team": "MEM",
+     "pos": "SG/SF",
+     "inj": "",
+     "rank": 184,
+     "slot": "SG",
+     "opp": "SAS",
+     "tip": "20:30",
+     "home_away": "home",
+     "matchup_value": 0.2344,
+     "line": {
+      "PTS": 10.4,
+      "REB": 3.34,
+      "AST": 1.15,
+      "STL": 0.57,
+      "BLK": 0.28,
+      "3PM": 1.94,
+      "DD": 0.0
+     },
+     "helps": [
+      "3PM",
+      "REB",
+      "STL"
+     ]
+    },
+    {
+     "id": "4781746",
+     "name": "Javon Small",
+     "team": "MEM",
+     "pos": "PG",
+     "inj": "",
+     "rank": 238,
+     "slot": "G",
+     "opp": "SAS",
+     "tip": "20:30",
+     "home_away": "home",
+     "matchup_value": 0.2072,
+     "line": {
+      "PTS": 7.56,
+      "REB": 2.68,
+      "AST": 3.25,
+      "STL": 0.76,
+      "BLK": 0.09,
+      "3PM": 1.07,
+      "DD": 0.03
+     },
+     "helps": [
+      "AST",
+      "REB",
+      "STL"
+     ]
+    },
+    {
+     "id": "4432810",
+     "name": "Isaiah Stewart",
+     "team": "MEM",
+     "pos": "PF/C",
+     "inj": "",
+     "rank": 218,
+     "slot": "C",
+     "opp": "SAS",
+     "tip": "20:30",
+     "home_away": "home",
+     "matchup_value": 0.2046,
+     "line": {
+      "PTS": 9.93,
+      "REB": 4.59,
+      "AST": 0.77,
+      "STL": 0.19,
+      "BLK": 1.02,
+      "3PM": 0.87,
+      "DD": 0.01
+     },
+     "helps": [
+      "REB",
+      "BLK",
+      "FGM"
+     ]
+    },
+    {
+     "id": "5149077",
+     "name": "Kingston Flemings",
+     "team": "ATL",
+     "pos": "SG/PG",
+     "inj": "",
+     "rank": 283,
+     "slot": "PG",
+     "opp": "BOS",
+     "tip": "18:00",
+     "home_away": "home",
+     "matchup_value": 0.1956,
+     "line": {
+      "PTS": 6.71,
+      "REB": 3.25,
+      "AST": 4.4,
+      "STL": 0.67,
+      "BLK": 0.28,
+      "3PM": 0.39,
+      "DD": 0.0
+     },
+     "helps": [
+      "AST",
+      "REB",
+      "STL"
+     ]
+    },
+    {
+     "id": "4395723",
+     "name": "Keldon Johnson",
+     "team": "SAS",
+     "pos": "SF/PF",
+     "inj": "",
+     "rank": 261,
+     "slot": "SF",
+     "opp": "MEM",
+     "tip": "20:30",
+     "home_away": "away",
+     "matchup_value": 0.1955,
+     "line": {
+      "PTS": 8.41,
+      "REB": 4.87,
+      "AST": 1.91,
+      "STL": 0.57,
+      "BLK": 0.09,
+      "3PM": 0.58,
+      "DD": 0.03
+     },
+     "helps": [
+      "REB",
+      "AST",
+      "STL"
+     ]
+    }
+   ],
+   "bench": [],
+   "no_game": [
+    {
+     "id": "3908809",
+     "name": "Donovan Mitchell",
+     "team": "CLE",
+     "pos": "PG/SG",
+     "inj": "",
+     "rank": 20,
+     "why": "no game",
+     "line": {
+      "PTS": 24.87,
+      "REB": 4.11,
+      "AST": 5.17,
+      "STL": 1.72,
+      "BLK": 0.56,
+      "3PM": 2.33,
+      "DD": 0.05
+     },
+     "helps": [
+      "AST",
+      "STL",
+      "3PM"
+     ]
+    },
+    {
+     "id": "3934672",
+     "name": "Jalen Brunson",
+     "team": "NYK",
+     "pos": "PG",
+     "inj": "",
+     "rank": 56,
+     "why": "no game",
+     "line": {
+      "PTS": 23.83,
+      "REB": 2.96,
+      "AST": 6.03,
+      "STL": 0.76,
+      "BLK": 0.19,
+      "3PM": 2.23,
+      "DD": 0.05
+     },
+     "helps": [
+      "AST",
+      "3PM",
+      "FGM"
+     ]
+    },
+    {
+     "id": "4277905",
+     "name": "Trae Young",
+     "team": "WAS",
+     "pos": "PG",
+     "inj": "",
+     "rank": 24,
+     "why": "no game",
+     "line": {
+      "PTS": 17.02,
+      "REB": 2.39,
+      "AST": 9.09,
+      "STL": 1.15,
+      "BLK": 0.09,
+      "3PM": 2.53,
+      "DD": 0.5
+     },
+     "helps": [
+      "AST",
+      "3PM",
+      "STL"
+     ]
+    },
+    {
+     "id": "4396907",
+     "name": "Darius Garland",
+     "team": "LAC",
+     "pos": "PG",
+     "inj": "",
+     "rank": 67,
+     "why": "no game",
+     "line": {
+      "PTS": 18.06,
+      "REB": 2.2,
+      "AST": 6.7,
+      "STL": 0.67,
+      "BLK": 0.09,
+      "3PM": 2.43,
+      "DD": 0.07
+     },
+     "helps": [
+      "AST",
+      "3PM",
+      "FGM"
+     ]
+    },
+    {
+     "id": "4395628",
+     "name": "Zion Williamson",
+     "team": "NOP",
+     "pos": "PF/C",
+     "inj": "",
+     "rank": 23,
+     "why": "no game",
+     "line": {
+      "PTS": 22.6,
+      "REB": 6.12,
+      "AST": 3.25,
+      "STL": 1.24,
+      "BLK": 0.93,
+      "3PM": 0.49,
+      "DD": 0.12
+     },
+     "helps": [
+      "REB",
+      "FGM",
+      "AST"
+     ]
+    },
+    {
+     "id": "6583",
+     "name": "Anthony Davis",
+     "team": "WAS",
+     "pos": "PF/C",
+     "inj": "",
+     "rank": 7,
+     "why": "no game",
+     "line": {
+      "PTS": 23.92,
+      "REB": 10.7,
+      "AST": 2.77,
+      "STL": 1.15,
+      "BLK": 1.49,
+      "3PM": 0.58,
+      "DD": 0.65
+     },
+     "helps": [
+      "REB",
+      "DD",
+      "FGM"
+     ]
+    },
+    {
+     "id": "3134908",
+     "name": "Jakob Poeltl",
+     "team": "TOR",
+     "pos": "C",
+     "inj": "",
+     "rank": 91,
+     "why": "no game",
+     "line": {
+      "PTS": 10.97,
+      "REB": 7.74,
+      "AST": 2.3,
+      "STL": 0.96,
+      "BLK": 1.02,
+      "3PM": 0.0,
+      "DD": 0.31
+     },
+     "helps": [
+      "REB",
+      "STL",
+      "AST"
+     ]
+    }
+   ],
+   "ir": [
+    {
+     "id": "6450",
+     "name": "Kawhi Leonard",
+     "team": "TOR",
+     "pos": "SF/PF",
+     "inj": "OUT",
+     "rank": 14,
+     "line": {
+      "PTS": 23.16,
+      "REB": 6.02,
+      "AST": 3.16,
+      "STL": 1.82,
+      "BLK": 0.56,
+      "3PM": 2.23,
+      "DD": 0.08
+     },
+     "helps": [
+      "REB",
+      "STL",
+      "3PM"
+     ]
+    },
+    {
+     "id": "3907497",
+     "name": "Dejounte Murray",
+     "team": "PHO",
+     "pos": "PG/SG",
+     "inj": "OUT",
+     "rank": 75,
+     "line": {
+      "PTS": 15.88,
+      "REB": 4.78,
+      "AST": 5.26,
+      "STL": 1.43,
+      "BLK": 0.37,
+      "3PM": 1.46,
+      "DD": 0.09
+     },
+     "helps": [
+      "AST",
+      "REB",
+      "STL"
+     ]
+    },
+    {
+     "id": "3064440",
+     "name": "Zach LaVine",
+     "team": "SAC",
+     "pos": "SG/SF",
+     "inj": "OUT",
+     "rank": 57,
+     "line": {
+      "PTS": 19.29,
+      "REB": 3.63,
+      "AST": 2.68,
+      "STL": 0.86,
+      "BLK": 0.37,
+      "3PM": 2.62,
+      "DD": 0.0
+     },
+     "helps": [
+      "3PM",
+      "REB",
+      "AST"
+     ]
+    }
+   ],
+   "open_slots": 3,
+   "after_moves": [
+    "skip adding Jock Landale"
+   ]
+  }
+ },
  "prebuilt": {
-  "for_date": "2026-12-07",
+  "for_date": "2026-12-08",
   "kind": "prelock",
-  "built_ct": "2026-12-07T23:45-06:00",
-  "clock_ct": "2026-12-07T23:45-06:00",
-  "data_run_ct": "2026-12-07T23:43-06:00",
+  "built_ct": "2026-12-08T00:17-06:00",
+  "clock_ct": "2026-12-08T00:17-06:00",
+  "data_run_ct": "2026-12-08T00:16-06:00",
   "error": null
  }
 }
