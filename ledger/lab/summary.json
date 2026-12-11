@@ -1,12 +1,12 @@
 {
- "updated_ct": "2026-12-10T00:57-06:00",
+ "updated_ct": "2026-12-11T02:35-06:00",
  "control": "current",
  "active": "fill_all",
  "since": "2026-11-23",
  "rule": "A test is flagged when it has 4+ weeks of evidence (2+ live), wins 0.5+ more categories a week than the previous plan, is 90% likely to be better, not lucky, and also wins 0.5+ more a week than the plan in use.",
  "week": {
   "matchup_period": 8,
-  "days_scored": 2,
+  "days_scored": 3,
   "opponent_team_id": "8",
   "opponent": "Team 8"
  },
@@ -20,8 +20,8 @@
    "effort": "About 1 add a day",
    "is_control": true,
    "week": {
-    "cats_won": 8.0,
-    "days": 2
+    "cats_won": 10.0,
+    "days": 3
    },
    "season": {
     "weeks": 5,
@@ -34,10 +34,7 @@
    },
    "adds_per_day": 1.02,
    "status": "control",
-   "today": [
-    "Drop Terrence Shannon Jr., then move Dejounte Murray off IR",
-    "Add Jakob Poeltl for Julian Champagnie"
-   ]
+   "today": []
   },
   {
    "id": "fill_all",
@@ -46,8 +43,8 @@
    "effort": "2 to 5 adds a day",
    "is_control": false,
    "week": {
-    "cats_won": 9.5,
-    "days": 2
+    "cats_won": 10.0,
+    "days": 3
    },
    "season": {
     "weeks": 5,
@@ -58,14 +55,9 @@
     "smooth_edge": 2.256,
     "worst_week": 0.5
    },
-   "adds_per_day": 3.65,
+   "adds_per_day": 3.63,
    "status": "proven",
-   "today": [
-    "Drop Baylor Scheierman, then move Dejounte Murray off IR",
-    "Add Alex Caruso for Sam Hauser",
-    "Add Jakob Poeltl for Taylor Hendricks",
-    "Add Matisse Thybulle for Javon Small"
-   ]
+   "today": []
   },
   {
    "id": "smart_fill",
@@ -74,8 +66,8 @@
    "effort": "1 to 3 adds a day",
    "is_control": false,
    "week": {
-    "cats_won": 11.0,
-    "days": 2
+    "cats_won": 10.0,
+    "days": 3
    },
    "season": {
     "weeks": 5,
@@ -86,11 +78,9 @@
     "smooth_edge": 1.381,
     "worst_week": -5.0
    },
-   "adds_per_day": 2.21,
+   "adds_per_day": 2.16,
    "status": "ahead",
-   "today": [
-    "Drop Javon Small, then move Dejounte Murray off IR"
-   ]
+   "today": []
   },
   {
    "id": "two_spots",
@@ -100,7 +90,7 @@
    "is_control": false,
    "week": {
     "cats_won": 10.0,
-    "days": 2
+    "days": 3
    },
    "season": {
     "weeks": 5,
@@ -111,13 +101,9 @@
     "smooth_edge": 0.669,
     "worst_week": -1.0
    },
-   "adds_per_day": 1.54,
+   "adds_per_day": 1.55,
    "status": "ahead",
-   "today": [
-    "Drop Ty Jerome, then move Dejounte Murray off IR",
-    "Add Jakob Poeltl for Julian Champagnie",
-    "Spot B: add Jalen Smith for Scotty Pippen Jr."
-   ]
+   "today": []
   },
   {
    "id": "schedule_stack",
@@ -149,8 +135,8 @@
    "effort": "Under 1 add a week",
    "is_control": false,
    "week": {
-    "cats_won": 9.0,
-    "days": 2
+    "cats_won": 10.0,
+    "days": 3
    },
    "season": {
     "weeks": 5,
@@ -163,9 +149,7 @@
    },
    "adds_per_day": 0.35,
    "status": "reference",
-   "today": [
-    "Drop Terrence Shannon Jr., then move Dejounte Murray off IR"
-   ]
+   "today": []
   }
  ],
  "ready": null,
