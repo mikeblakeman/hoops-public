@@ -1,8 +1,8 @@
 {
- "date": "2026-12-11",
+ "date": "2026-12-12",
  "kind": "morning",
- "generated_ct": "2026-12-11T18:32-06:00",
- "data_run_ct": "2026-12-11T18:32-06:00",
+ "generated_ct": "2026-12-12T06:30-06:00",
+ "data_run_ct": "2026-12-11T19:56-06:00",
  "headline": "",
  "summary": "",
  "matchup": {
@@ -11,18 +11,18 @@
    "start": "2026-12-07",
    "end": "2026-12-13",
    "source": "espn/inferred:allstar",
-   "days_left": 3,
+   "days_left": 2,
    "playoffs": false
   },
   "in_progress": true,
   "me": {
    "team_id": "4",
-   "name": "My team"
+   "name": null
   },
   "opponent": {
    "team_id": "8",
-   "name": "Team 8",
-   "owners": ""
+   "name": null,
+   "owners": null
   },
   "expected_cats": 10.77,
   "player_games_left": {
@@ -253,6 +253,24 @@
      "AST": 0.971,
      "FG%": 0.479
     }
+   },
+   {
+    "date": "2026-12-12",
+    "expected_cats": 10.77,
+    "p": {
+     "FT%": 0.878,
+     "3PT%": 0.73,
+     "DD": 0.978,
+     "REB": 1.0,
+     "FGM": 1.0,
+     "FTM": 1.0,
+     "PTS": 1.0,
+     "BLK": 0.748,
+     "3PM": 1.0,
+     "STL": 0.991,
+     "AST": 0.971,
+     "FG%": 0.479
+    }
    }
   ]
  },
@@ -262,40 +280,91 @@
    "text": "Plan ahead: Fill every slot picks each day's adds that morning.",
    "why": "Light days: Sun 12/13 (6 games, 6 slots empty). Expect adds into the empty slots on those days. Make each add in the morning, before the day's first tip. Each day has backups in case another manager takes the planned player first.",
    "plan": []
-  },
-  {
-   "kind": "watch",
-   "text": "10 lineup spots empty today (only 0 of your players have games).",
-   "why": "Your roster is full and no add is worth a drop today, so leave them open."
   }
  ],
  "lineup": {
-  "scoring_period": 53,
-  "date": "2026-12-11",
-  "starters": [],
-  "bench": [],
-  "no_game": [
+  "scoring_period": 54,
+  "date": "2026-12-12",
+  "starters": [
    {
-    "id": "5104157",
-    "name": "Victor Wembanyama",
-    "team": "SAS",
-    "pos": "C",
-    "inj": "DAY_TO_DAY",
-    "rank": 1,
-    "why": "no game",
+    "id": "6583",
+    "name": "Anthony Davis",
+    "team": "WAS",
+    "pos": "PF/C",
+    "inj": "",
+    "rank": 7,
+    "slot": "C",
+    "opp": "CHA",
+    "tip": "18:00",
+    "home_away": "home",
+    "matchup_value": 0.1693,
     "line": {
-     "PTS": 30.26,
-     "REB": 11.47,
-     "AST": 2.86,
-     "STL": 1.43,
-     "BLK": 3.26,
-     "3PM": 2.24,
+     "PTS": 22.6,
+     "REB": 11.28,
+     "AST": 3.53,
+     "STL": 0.96,
+     "BLK": 1.95,
+     "3PM": 0.39,
      "DD": 0.72
     },
     "helps": [
      "BLK",
      "DD",
-     "FG%"
+     "AST"
+    ]
+   },
+   {
+    "id": "4277905",
+    "name": "Trae Young",
+    "team": "WAS",
+    "pos": "PG",
+    "inj": "",
+    "rank": 19,
+    "slot": "UT",
+    "opp": "CHA",
+    "tip": "18:00",
+    "home_away": "home",
+    "matchup_value": 0.0836,
+    "line": {
+     "PTS": 18.16,
+     "REB": 2.58,
+     "AST": 9.07,
+     "STL": 1.05,
+     "BLK": 0.28,
+     "3PM": 2.92,
+     "DD": 0.49
+    },
+    "helps": [
+     "AST",
+     "BLK",
+     "DD"
+    ]
+   },
+   {
+    "id": "4702382",
+    "name": "Tristan da Silva",
+    "team": "ORL",
+    "pos": "SF/PF",
+    "inj": "",
+    "rank": 106,
+    "slot": "PF",
+    "opp": "PHL",
+    "tip": "18:30",
+    "home_away": "away",
+    "matchup_value": 0.0603,
+    "line": {
+     "PTS": 12.77,
+     "REB": 3.54,
+     "AST": 1.34,
+     "STL": 0.48,
+     "BLK": 0.28,
+     "3PM": 3.31,
+     "DD": 0.02
+    },
+    "helps": [
+     "3PT%",
+     "BLK",
+     "AST"
     ]
    },
    {
@@ -305,7 +374,11 @@
     "pos": "PG/SG",
     "inj": "",
     "rank": 23,
-    "why": "no game",
+    "slot": "UT",
+    "opp": "GSW",
+    "tip": "19:00",
+    "home_away": "home",
+    "matchup_value": 0.0468,
     "line": {
      "PTS": 24.02,
      "REB": 4.21,
@@ -322,13 +395,71 @@
     ]
    },
    {
+    "id": "4397140",
+    "name": "Kevin Porter Jr.",
+    "team": "ORL",
+    "pos": "PG/SG",
+    "inj": "",
+    "rank": 97,
+    "slot": "UT",
+    "opp": "PHL",
+    "tip": "18:30",
+    "home_away": "away",
+    "matchup_value": 0.0448,
+    "line": {
+     "PTS": 12.67,
+     "REB": 4.11,
+     "AST": 5.06,
+     "STL": 1.53,
+     "BLK": 0.28,
+     "3PM": 0.97,
+     "DD": 0.13
+    },
+    "helps": [
+     "AST",
+     "BLK",
+     "STL"
+    ]
+   },
+   {
+    "id": "3907497",
+    "name": "Dejounte Murray",
+    "team": "PHO",
+    "pos": "PG/SG",
+    "inj": "",
+    "rank": 77,
+    "slot": "SG",
+    "opp": "MIN",
+    "tip": "20:00",
+    "home_away": "home",
+    "matchup_value": 0.0428,
+    "line": {
+     "PTS": 15.51,
+     "REB": 4.59,
+     "AST": 5.06,
+     "STL": 1.53,
+     "BLK": 0.37,
+     "3PM": 1.46,
+     "DD": 0.08
+    },
+    "helps": [
+     "AST",
+     "BLK",
+     "FT%"
+    ]
+   },
+   {
     "id": "3934672",
     "name": "Jalen Brunson",
     "team": "NYK",
     "pos": "PG",
     "inj": "",
     "rank": 48,
-    "why": "no game",
+    "slot": "G",
+    "opp": "MIA",
+    "tip": "19:30",
+    "home_away": "away",
+    "matchup_value": 0.0208,
     "line": {
      "PTS": 24.02,
      "REB": 2.77,
@@ -345,26 +476,110 @@
     ]
    },
    {
-    "id": "4277905",
-    "name": "Trae Young",
-    "team": "WAS",
+    "id": "4684806",
+    "name": "Taylor Hendricks",
+    "team": "MEM",
+    "pos": "PF",
+    "inj": "",
+    "rank": 235,
+    "slot": "F",
+    "opp": "MIL",
+    "tip": "16:00",
+    "home_away": "home",
+    "matchup_value": 0.0201,
+    "line": {
+     "PTS": 8.7,
+     "REB": 3.92,
+     "AST": 0.76,
+     "STL": 0.67,
+     "BLK": 0.28,
+     "3PM": 1.17,
+     "DD": 0.03
+    },
+    "helps": [
+     "BLK",
+     "AST",
+     "STL"
+    ]
+   },
+   {
+    "id": "5112087",
+    "name": "Jaylen Wells",
+    "team": "MEM",
+    "pos": "SG/SF",
+    "inj": "",
+    "rank": 224,
+    "slot": "SF",
+    "opp": "MIL",
+    "tip": "16:00",
+    "home_away": "home",
+    "matchup_value": 0.0182,
+    "line": {
+     "PTS": 9.74,
+     "REB": 3.44,
+     "AST": 1.15,
+     "STL": 0.57,
+     "BLK": 0.28,
+     "3PM": 1.75,
+     "DD": 0.0
+    },
+    "helps": [
+     "BLK",
+     "AST",
+     "STL"
+    ]
+   },
+   {
+    "id": "4781746",
+    "name": "Javon Small",
+    "team": "MEM",
     "pos": "PG",
     "inj": "",
-    "rank": 19,
-    "why": "no game",
+    "rank": 237,
+    "slot": "PG",
+    "opp": "MIL",
+    "tip": "16:00",
+    "home_away": "home",
+    "matchup_value": 0.0175,
     "line": {
-     "PTS": 18.16,
-     "REB": 2.58,
-     "AST": 9.07,
-     "STL": 1.05,
-     "BLK": 0.28,
-     "3PM": 2.92,
-     "DD": 0.49
+     "PTS": 7.38,
+     "REB": 2.68,
+     "AST": 3.25,
+     "STL": 0.67,
+     "BLK": 0.09,
+     "3PM": 1.07,
+     "DD": 0.03
     },
     "helps": [
      "AST",
      "BLK",
-     "DD"
+     "STL"
+    ]
+   }
+  ],
+  "bench": [],
+  "no_game": [
+   {
+    "id": "5104157",
+    "name": "Victor Wembanyama",
+    "team": "SAS",
+    "pos": "C",
+    "inj": "",
+    "rank": 1,
+    "why": "no game",
+    "line": {
+     "PTS": 30.26,
+     "REB": 11.47,
+     "AST": 2.86,
+     "STL": 1.43,
+     "BLK": 3.26,
+     "3PM": 2.24,
+     "DD": 0.72
+    },
+    "helps": [
+     "BLK",
+     "DD",
+     "FG%"
     ]
    },
    {
@@ -414,144 +629,6 @@
     ]
    },
    {
-    "id": "3907497",
-    "name": "Dejounte Murray",
-    "team": "PHO",
-    "pos": "PG/SG",
-    "inj": "",
-    "rank": 77,
-    "why": "no game",
-    "line": {
-     "PTS": 15.51,
-     "REB": 4.59,
-     "AST": 5.06,
-     "STL": 1.53,
-     "BLK": 0.37,
-     "3PM": 1.46,
-     "DD": 0.08
-    },
-    "helps": [
-     "AST",
-     "BLK",
-     "FT%"
-    ]
-   },
-   {
-    "id": "6583",
-    "name": "Anthony Davis",
-    "team": "WAS",
-    "pos": "PF/C",
-    "inj": "",
-    "rank": 7,
-    "why": "no game",
-    "line": {
-     "PTS": 22.6,
-     "REB": 11.28,
-     "AST": 3.53,
-     "STL": 0.96,
-     "BLK": 1.95,
-     "3PM": 0.39,
-     "DD": 0.72
-    },
-    "helps": [
-     "BLK",
-     "DD",
-     "AST"
-    ]
-   },
-   {
-    "id": "5112087",
-    "name": "Jaylen Wells",
-    "team": "MEM",
-    "pos": "SG/SF",
-    "inj": "",
-    "rank": 224,
-    "why": "no game",
-    "line": {
-     "PTS": 9.74,
-     "REB": 3.44,
-     "AST": 1.15,
-     "STL": 0.57,
-     "BLK": 0.28,
-     "3PM": 1.75,
-     "DD": 0.0
-    },
-    "helps": [
-     "BLK",
-     "AST",
-     "STL"
-    ]
-   },
-   {
-    "id": "4781746",
-    "name": "Javon Small",
-    "team": "MEM",
-    "pos": "PG",
-    "inj": "",
-    "rank": 237,
-    "why": "no game",
-    "line": {
-     "PTS": 7.38,
-     "REB": 2.68,
-     "AST": 3.25,
-     "STL": 0.67,
-     "BLK": 0.09,
-     "3PM": 1.07,
-     "DD": 0.03
-    },
-    "helps": [
-     "AST",
-     "BLK",
-     "STL"
-    ]
-   },
-   {
-    "id": "4684806",
-    "name": "Taylor Hendricks",
-    "team": "MEM",
-    "pos": "PF",
-    "inj": "",
-    "rank": 235,
-    "why": "no game",
-    "line": {
-     "PTS": 8.7,
-     "REB": 3.92,
-     "AST": 0.76,
-     "STL": 0.67,
-     "BLK": 0.28,
-     "3PM": 1.17,
-     "DD": 0.03
-    },
-    "helps": [
-     "BLK",
-     "AST",
-     "STL"
-    ]
-   },
-   {
-    "id": "4397140",
-    "name": "Kevin Porter Jr.",
-    "team": "ORL",
-    "pos": "PG/SG",
-    "inj": "",
-    "rank": 97,
-    "why": "no game",
-    "line": {
-     "PTS": 12.67,
-     "REB": 4.11,
-     "AST": 5.06,
-     "STL": 1.53,
-     "BLK": 0.28,
-     "3PM": 0.97,
-     "DD": 0.13
-    },
-    "helps": [
-     "AST",
-     "BLK",
-     "STL"
-    ]
-   },
-   {
     "id": "3134908",
     "name": "Jakob Poeltl",
     "team": "TOR",
@@ -571,29 +648,6 @@
     "helps": [
      "BLK",
      "FG%",
-     "AST"
-    ]
-   },
-   {
-    "id": "4702382",
-    "name": "Tristan da Silva",
-    "team": "ORL",
-    "pos": "SF/PF",
-    "inj": "",
-    "rank": 106,
-    "why": "no game",
-    "line": {
-     "PTS": 12.77,
-     "REB": 3.54,
-     "AST": 1.34,
-     "STL": 0.48,
-     "BLK": 0.28,
-     "3PM": 3.31,
-     "DD": 0.02
-    },
-    "helps": [
-     "3PT%",
-     "BLK",
      "AST"
     ]
    }
@@ -644,7 +698,7 @@
     ]
    }
   ],
-  "open_slots": 10
+  "open_slots": 0
  },
  "moves": [],
  "alternatives": [],
@@ -656,37 +710,6 @@
  "ir_returns_later": [],
  "week": {
   "coverage": [
-   {
-    "date": "2026-12-11",
-    "nba_games": 0,
-    "my_starters": 0,
-    "my_open_slots": [
-     "PG",
-     "SG",
-     "SF",
-     "PF",
-     "C",
-     "G",
-     "F",
-     "UT",
-     "UT",
-     "UT"
-    ],
-    "my_no_slot": [],
-    "opp_starters": 0,
-    "opp_open_slots": [
-     "PG",
-     "SG",
-     "SF",
-     "PF",
-     "C",
-     "G",
-     "F",
-     "UT",
-     "UT",
-     "UT"
-    ]
-   },
    {
     "date": "2026-12-12",
     "nba_games": 8,
@@ -722,7 +745,6 @@
    }
   ],
   "light_days": [
-   "2026-12-11",
    "2026-12-13"
   ],
   "expected_cats": 10.28,
@@ -734,7 +756,7 @@
    "plans": {},
    "second_spot": null
   },
-  "plan_date": "2026-12-11",
+  "plan_date": "2026-12-12",
   "strategy": "fill_all"
  },
  "next_opponent": {
@@ -2304,19 +2326,14 @@
  ],
  "injury_notes": [
   {
-   "name": "Zach LaVine",
-   "status": "Out",
-   "comment": "LaVine (knee) remains sidelined for at least two more weeks after an MRI revealed patellofemoral pain, James Ham of ESPN 1320 Sacramento reports."
-  },
-  {
    "name": "Kawhi Leonard",
    "status": "Out",
    "comment": "Leonard (knee) was recalled from the G League's Raptors 905 on Thursday, Vivek Jacob of the Raptors' official site reports."
   },
   {
-   "name": "Victor Wembanyama",
-   "status": "Day-To-Day",
-   "comment": "ESPN's Shams Charania reports Friday that Wembanyama (knee) is expected to play in the NBA Cup Final versus Boston."
+   "name": "Zach LaVine",
+   "status": "Out",
+   "comment": "LaVine (knee) remains sidelined for at least two more weeks after an MRI revealed patellofemoral pain, James Ham of ESPN 1320 Sacramento reports."
   }
  ],
  "news": [],
@@ -2324,6 +2341,7 @@
  "prelock": null,
  "weekly": null,
  "notes": [
+  "Data warning: the newest data is from Fri 7:56 PM CT (11 hours old). Every section was rebuilt for today from it, but games and roster moves since then (including any you made last night) are not counted yet. Check ESPN before acting.",
   "Moves follow the Fill every slot strategy, approved 2026-11-23."
  ],
  "data_status": {
@@ -2501,11 +2519,11 @@
  },
  "lineup_options": {},
  "prebuilt": {
-  "for_date": "2026-12-11",
+  "for_date": "2026-12-12",
   "kind": "morning",
-  "built_ct": "2026-12-11T18:32-06:00",
-  "clock_ct": "2026-12-11T18:32-06:00",
-  "data_run_ct": "2026-12-11T18:32-06:00",
+  "built_ct": "2026-12-11T19:56-06:00",
+  "clock_ct": "2026-12-12T06:30-06:00",
+  "data_run_ct": "2026-12-11T19:56-06:00",
   "error": null
  }
 }
