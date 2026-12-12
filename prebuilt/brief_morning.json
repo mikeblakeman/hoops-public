@@ -2,7 +2,7 @@
  "date": "2026-12-12",
  "kind": "morning",
  "generated_ct": "2026-12-12T06:30-06:00",
- "data_run_ct": "2026-12-11T19:56-06:00",
+ "data_run_ct": "2026-12-11T21:28-06:00",
  "headline": "",
  "summary": "",
  "matchup": {
@@ -767,94 +767,94 @@
   },
   "opponent_team_id": "6",
   "forecast": {
-   "expected_cats": 10.57,
+   "expected_cats": 10.69,
    "player_games": {
     "mine": 60.2,
-    "theirs": 49.5
+    "theirs": 48.7
    },
    "categories": [
     {
      "cat": "FT%",
      "mine": 0.801,
-     "theirs": 0.806,
-     "p": 0.462,
+     "theirs": 0.808,
+     "p": 0.444,
      "label": "toss-up"
     },
     {
      "cat": "3PT%",
      "mine": 0.377,
-     "theirs": 0.342,
-     "p": 0.738,
+     "theirs": 0.344,
+     "p": 0.728,
      "label": "favored"
     },
     {
      "cat": "DD",
      "mine": 12.4,
-     "theirs": 5.8,
-     "p": 0.975,
+     "theirs": 5.7,
+     "p": 0.978,
      "label": "safe"
     },
     {
      "cat": "REB",
      "mine": 319.1,
-     "theirs": 232.7,
+     "theirs": 228.9,
      "p": 1.0,
      "label": "safe"
     },
     {
      "cat": "FGM",
      "mine": 373.7,
-     "theirs": 273.0,
+     "theirs": 267.0,
      "p": 1.0,
      "label": "safe"
     },
     {
      "cat": "FTM",
      "mine": 194.8,
-     "theirs": 156.0,
-     "p": 0.93,
+     "theirs": 151.3,
+     "p": 0.952,
      "label": "safe"
     },
     {
      "cat": "PTS",
      "mine": 1046.6,
-     "theirs": 786.1,
-     "p": 0.999,
+     "theirs": 770.6,
+     "p": 1.0,
      "label": "safe"
     },
     {
      "cat": "BLK",
      "mine": 47.1,
-     "theirs": 18.0,
+     "theirs": 17.3,
      "p": 0.999,
      "label": "safe"
     },
     {
      "cat": "3PM",
      "mine": 105.0,
-     "theirs": 85.0,
-     "p": 0.913,
+     "theirs": 86.2,
+     "p": 0.898,
      "label": "safe"
     },
     {
      "cat": "STL",
      "mine": 62.0,
-     "theirs": 44.8,
-     "p": 0.96,
+     "theirs": 45.1,
+     "p": 0.956,
      "label": "safe"
     },
     {
      "cat": "AST",
      "mine": 238.9,
-     "theirs": 222.9,
-     "p": 0.727,
+     "theirs": 212.6,
+     "p": 0.843,
      "label": "favored"
     },
     {
      "cat": "FG%",
      "mine": 0.481,
-     "theirs": 0.442,
-     "p": 0.871,
+     "theirs": 0.437,
+     "p": 0.896,
      "label": "safe"
     }
    ],
@@ -873,9 +873,9 @@
     "date": "2026-12-15",
     "nba_games": 2,
     "my_expected_games": 2.0,
-    "opp_expected_games": 2.0,
+    "opp_expected_games": 1.0,
     "my_open_slots": 8,
-    "opp_open_slots": 8
+    "opp_open_slots": 9
    },
    {
     "date": "2026-12-16",
@@ -1082,7 +1082,7 @@
       "name": "Yaxel Lendeborg",
       "team": "GSW",
       "games": 23,
-      "delta": 0.036,
+      "delta": 0.03,
       "actual": {
        "PTS": 19.2,
        "REB": 7.6,
@@ -1105,7 +1105,7 @@
       "name": "Anthony Black",
       "team": "ORL",
       "games": 18,
-      "delta": 0.029,
+      "delta": 0.023,
       "actual": {
        "PTS": 13.6,
        "REB": 5.1,
@@ -1128,7 +1128,7 @@
       "name": "Andrew Nembhard",
       "team": "IND",
       "games": 20,
-      "delta": 0.021,
+      "delta": 0.018,
       "actual": {
        "PTS": 13.7,
        "REB": 2.3,
@@ -1149,34 +1149,11 @@
     ],
     "cold": [
      {
-      "id": "4279888",
-      "name": "Ja Morant",
-      "team": "POR",
-      "games": 9,
-      "delta": -0.055,
-      "actual": {
-       "PTS": 16.8,
-       "REB": 2.7,
-       "AST": 4.4,
-       "3PM": 1.7,
-       "STL": 0.9,
-       "BLK": 0.2
-      },
-      "projected": {
-       "PTS": 21.6,
-       "REB": 3.9,
-       "AST": 7.4,
-       "3PM": 1.5,
-       "STL": 1.1,
-       "BLK": 0.3
-      }
-     },
-     {
       "id": "6478",
       "name": "Nikola Vucevic",
       "team": "ORL",
       "games": 19,
-      "delta": -0.048,
+      "delta": -0.042,
       "actual": {
        "PTS": 4.0,
        "REB": 3.4,
@@ -1195,11 +1172,34 @@
       }
      },
      {
+      "id": "4279888",
+      "name": "Ja Morant",
+      "team": "POR",
+      "games": 9,
+      "delta": -0.041,
+      "actual": {
+       "PTS": 16.8,
+       "REB": 2.7,
+       "AST": 4.4,
+       "3PM": 1.7,
+       "STL": 0.9,
+       "BLK": 0.2
+      },
+      "projected": {
+       "PTS": 21.6,
+       "REB": 3.9,
+       "AST": 7.4,
+       "3PM": 1.5,
+       "STL": 1.1,
+       "BLK": 0.3
+      }
+     },
+     {
       "id": "4278073",
       "name": "Shai Gilgeous-Alexander",
       "team": "OKC",
       "games": 23,
-      "delta": -0.047,
+      "delta": -0.04,
       "actual": {
        "PTS": 31.3,
        "REB": 4.3,
@@ -1279,6 +1279,16 @@
    ],
    "injuries": [
     {
+     "name": "De'Aaron Fox",
+     "team": "SAS",
+     "status": "OUT",
+     "return_date": "2026-12-13",
+     "rank": 141,
+     "scheduled_games": 4,
+     "games_missed": 0,
+     "comment": "Fox won't return to Friday's NBA Cup game against the Celtics due to a right hamstring injury, NBA reporter Matthew Tynan reports."
+    },
+    {
      "name": "Myles Turner",
      "team": "MIL",
      "status": "OUT",
@@ -1352,9 +1362,9 @@
     },
     "shape": "1-for-2",
     "my_cats_per_week": 0.096,
-    "their_cats_per_week": 0.303,
+    "their_cats_per_week": 0.296,
     "my_playoff_cats_per_week": -0.004,
-    "their_playoff_cats_per_week": 0.266,
+    "their_playoff_cats_per_week": 0.262,
     "my_categories": [
      {
       "cat": "FT%",
@@ -1362,15 +1372,15 @@
      },
      {
       "cat": "DD",
-      "delta": 0.074
+      "delta": 0.073
      },
      {
       "cat": "REB",
-      "delta": 0.059
+      "delta": 0.058
      },
      {
       "cat": "FTM",
-      "delta": 0.057
+      "delta": 0.056
      },
      {
       "cat": "AST",
@@ -1378,7 +1388,7 @@
      },
      {
       "cat": "STL",
-      "delta": -0.047
+      "delta": -0.046
      },
      {
       "cat": "3PT%",
@@ -1392,23 +1402,23 @@
     "their_categories": [
      {
       "cat": "FG%",
-      "delta": 0.216
+      "delta": 0.217
      },
      {
       "cat": "STL",
-      "delta": 0.168
+      "delta": 0.167
      },
      {
       "cat": "FGM",
-      "delta": 0.151
+      "delta": 0.146
      },
      {
       "cat": "PTS",
-      "delta": 0.093
+      "delta": 0.09
      },
      {
       "cat": "3PT%",
-      "delta": 0.088
+      "delta": 0.089
      },
      {
       "cat": "FTM",
@@ -1424,7 +1434,7 @@
      },
      {
       "cat": "FT%",
-      "delta": -0.217
+      "delta": -0.218
      }
     ],
     "value_given": 10.1,
@@ -1515,21 +1525,17 @@
     },
     "shape": "1-for-2",
     "my_cats_per_week": 0.166,
-    "their_cats_per_week": 0.131,
-    "my_playoff_cats_per_week": 0.168,
-    "their_playoff_cats_per_week": 0.022,
+    "their_cats_per_week": 0.121,
+    "my_playoff_cats_per_week": 0.167,
+    "their_playoff_cats_per_week": 0.004,
     "my_categories": [
      {
       "cat": "AST",
-      "delta": 0.139
+      "delta": 0.138
      },
      {
       "cat": "DD",
       "delta": 0.062
-     },
-     {
-      "cat": "FTM",
-      "delta": 0.03
      },
      {
       "cat": "3PT%",
@@ -1547,19 +1553,15 @@
      },
      {
       "cat": "3PT%",
-      "delta": 0.091
+      "delta": 0.092
      },
      {
       "cat": "STL",
-      "delta": 0.079
-     },
-     {
-      "cat": "REB",
-      "delta": 0.03
+      "delta": 0.078
      },
      {
       "cat": "DD",
-      "delta": -0.047
+      "delta": -0.046
      },
      {
       "cat": "FT%",
@@ -1567,7 +1569,7 @@
      },
      {
       "cat": "AST",
-      "delta": -0.139
+      "delta": -0.144
      }
     ],
     "value_given": 4.2,
@@ -1615,15 +1617,15 @@
     ],
     "gets": [
      {
-      "id": "4395724",
-      "name": "Immanuel Quickley",
-      "pos": "PG/SG",
-      "team": "TOR",
-      "rank": 62,
-      "age": "27",
+      "id": "5175737",
+      "name": "Yaxel Lendeborg",
+      "pos": "SF/PF",
+      "team": "GSW",
+      "rank": 66,
+      "age": "24",
       "inj": "",
       "ret": "",
-      "young": false
+      "young": true
      },
      {
       "id": "3133628",
@@ -1638,87 +1640,71 @@
      }
     ],
     "get": {
-     "id": "4395724",
-     "name": "Immanuel Quickley",
-     "pos": "PG/SG",
-     "team": "TOR",
-     "rank": 62,
-     "age": "27",
+     "id": "5175737",
+     "name": "Yaxel Lendeborg",
+     "pos": "SF/PF",
+     "team": "GSW",
+     "rank": 66,
+     "age": "24",
      "inj": "",
      "ret": "",
-     "young": false
+     "young": true
     },
     "shape": "1-for-2",
-    "my_cats_per_week": 0.181,
-    "their_cats_per_week": 0.079,
-    "my_playoff_cats_per_week": 0.16,
-    "their_playoff_cats_per_week": -0.044,
+    "my_cats_per_week": 0.136,
+    "their_cats_per_week": 0.153,
+    "my_playoff_cats_per_week": 0.182,
+    "their_playoff_cats_per_week": -0.015,
     "my_categories": [
      {
+      "cat": "REB",
+      "delta": 0.104
+     },
+     {
       "cat": "AST",
-      "delta": 0.206
+      "delta": 0.076
      },
      {
-      "cat": "DD",
-      "delta": 0.077
+      "cat": "3PT%",
+      "delta": -0.031
      },
      {
-      "cat": "FTM",
-      "delta": -0.033
+      "cat": "3PM",
+      "delta": -0.031
      },
      {
-      "cat": "FG%",
-      "delta": -0.055
+      "cat": "FT%",
+      "delta": -0.057
      }
     ],
     "their_categories": [
      {
       "cat": "FG%",
-      "delta": 0.107
+      "delta": 0.074
      },
      {
       "cat": "STL",
-      "delta": 0.105
-     },
-     {
-      "cat": "FTM",
       "delta": 0.071
      },
      {
       "cat": "3PT%",
-      "delta": 0.06
-     },
-     {
-      "cat": "BLK",
-      "delta": 0.059
+      "delta": 0.069
      },
      {
       "cat": "FGM",
-      "delta": 0.056
+      "delta": 0.033
      },
      {
-      "cat": "PTS",
-      "delta": 0.045
-     },
-     {
-      "cat": "FT%",
-      "delta": -0.05
-     },
-     {
-      "cat": "3PM",
-      "delta": -0.061
-     },
-     {
-      "cat": "DD",
-      "delta": -0.065
+      "cat": "REB",
+      "delta": -0.041
      },
      {
       "cat": "AST",
-      "delta": -0.259
+      "delta": -0.084
      }
     ],
     "value_given": 4.2,
-    "value_got": 3.6,
+    "value_got": 3.3,
     "value_label": "they get more",
     "my_drop": {
      "id": "5112087",
@@ -1737,11 +1723,15 @@
     "fill_spot": false,
     "keeper": {
      "mine": 0.0,
-     "theirs": 0.0,
+     "theirs": -0.16,
      "my_four_in": [],
      "my_four_out": [],
-     "their_four_in": [],
-     "their_four_out": []
+     "their_four_in": [
+      "Immanuel Quickley"
+     ],
+     "their_four_out": [
+      "Yaxel Lendeborg"
+     ]
     },
     "partner": "Team 6"
    }
@@ -1779,7 +1769,7 @@
    "days": 112
   },
   "n_checked": 7760,
-  "n_candidates": 427,
+  "n_candidates": 425,
   "protected_keepers": [
    "Anthony Davis",
    "Donovan Mitchell",
@@ -2341,7 +2331,7 @@
  "prelock": null,
  "weekly": null,
  "notes": [
-  "Data warning: the newest data is from Fri 7:56 PM CT (11 hours old). Every section was rebuilt for today from it, but games and roster moves since then (including any you made last night) are not counted yet. Check ESPN before acting.",
+  "Data warning: the newest data is from Fri 9:28 PM CT (9 hours old). Every section was rebuilt for today from it, but games and roster moves since then (including any you made last night) are not counted yet. Check ESPN before acting.",
   "Moves follow the Fill every slot strategy, approved 2026-11-23."
  ],
  "data_status": {
@@ -2521,9 +2511,9 @@
  "prebuilt": {
   "for_date": "2026-12-12",
   "kind": "morning",
-  "built_ct": "2026-12-11T19:56-06:00",
+  "built_ct": "2026-12-11T21:29-06:00",
   "clock_ct": "2026-12-12T06:30-06:00",
-  "data_run_ct": "2026-12-11T19:56-06:00",
+  "data_run_ct": "2026-12-11T21:28-06:00",
   "error": null
  }
 }
