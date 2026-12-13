@@ -1,16 +1,16 @@
 {
- "updated_ct": "2026-12-12T02:50-06:00",
+ "updated_ct": "2026-12-13T00:55-06:00",
  "control": "current",
  "active": "fill_all",
  "since": "2026-11-23",
  "rule": "A test is flagged when it has 4+ weeks of evidence (2+ live), wins 0.5+ more categories a week than the previous plan, is 90% likely to be better, not lucky, and also wins 0.5+ more a week than the plan in use.",
  "week": {
   "matchup_period": 8,
-  "days_scored": 3,
+  "days_scored": 4,
   "opponent_team_id": "8",
   "opponent": "Team 8"
  },
- "decided": "2026-12-12",
+ "decided": "2026-12-13",
  "decision_mode": "live",
  "strategies": [
   {
@@ -20,8 +20,8 @@
    "effort": "About 1 add a day",
    "is_control": true,
    "week": {
-    "cats_won": 10.0,
-    "days": 3
+    "cats_won": 9.0,
+    "days": 4
    },
    "season": {
     "weeks": 5,
@@ -32,12 +32,11 @@
     "smooth_edge": 0.0,
     "worst_week": 0.0
    },
-   "adds_per_day": 1.02,
+   "adds_per_day": 1.04,
    "status": "control",
    "today": [
-    "Move Ty Jerome to IR",
-    "Add Devin Vassell",
-    "Add Wendell Carter Jr. for Jakob Poeltl"
+    "Drop Kevin Porter Jr., then move Zach LaVine off IR",
+    "Add Day'Ron Sharpe for Wendell Carter Jr."
    ]
   },
   {
@@ -48,7 +47,7 @@
    "is_control": false,
    "week": {
     "cats_won": 10.0,
-    "days": 3
+    "days": 4
    },
    "season": {
     "weeks": 5,
@@ -59,14 +58,14 @@
     "smooth_edge": 2.256,
     "worst_week": 0.5
    },
-   "adds_per_day": 3.63,
+   "adds_per_day": 3.64,
    "status": "proven",
    "today": [
-    "Move Ty Jerome to IR",
-    "Add Mo Bamba",
-    "Add Goga Bitadze for Matisse Thybulle",
-    "Add Ryan Kalkbrenner for Jakob Poeltl",
-    "Add Dominick Barlow for Julian Champagnie"
+    "Drop Jaylen Wells, then move Zach LaVine off IR",
+    "Add Buddy Hield for Mo Bamba",
+    "Add Danny Wolf for Goga Bitadze",
+    "Add Reed Sheppard for Ryan Kalkbrenner",
+    "Add Jamison Battle for Dominick Barlow"
    ]
   },
   {
@@ -77,7 +76,7 @@
    "is_control": false,
    "week": {
     "cats_won": 10.0,
-    "days": 3
+    "days": 4
    },
    "season": {
     "weeks": 5,
@@ -88,13 +87,12 @@
     "smooth_edge": 1.381,
     "worst_week": -5.0
    },
-   "adds_per_day": 2.16,
+   "adds_per_day": 2.18,
    "status": "ahead",
    "today": [
-    "Move Ty Jerome to IR",
-    "Add Kevin Porter Jr.",
-    "Add Dominick Barlow for Julian Champagnie",
-    "Add Wendell Carter Jr. for Buddy Hield"
+    "Drop De'Anthony Melton, then move Zach LaVine off IR",
+    "Add Isaiah Jackson for Dominick Barlow",
+    "Add Maxime Raynaud for Wendell Carter Jr."
    ]
   },
   {
@@ -104,8 +102,8 @@
    "effort": "About 2 adds a day",
    "is_control": false,
    "week": {
-    "cats_won": 10.0,
-    "days": 3
+    "cats_won": 9.5,
+    "days": 4
    },
    "season": {
     "weeks": 5,
@@ -116,11 +114,12 @@
     "smooth_edge": 0.669,
     "worst_week": -1.0
    },
-   "adds_per_day": 1.55,
+   "adds_per_day": 1.56,
    "status": "ahead",
    "today": [
-    "Add Scotty Pippen Jr. for Jakob Poeltl",
-    "Spot B: add Wendell Carter Jr. for Jalen Smith"
+    "Drop Kevin Porter Jr., then move Zach LaVine off IR",
+    "Add Day'Ron Sharpe for Scotty Pippen Jr.",
+    "Spot B: add Jakob Poeltl for Wendell Carter Jr."
    ]
   },
   {
@@ -153,8 +152,8 @@
    "effort": "Under 1 add a week",
    "is_control": false,
    "week": {
-    "cats_won": 10.0,
-    "days": 3
+    "cats_won": 9.0,
+    "days": 4
    },
    "season": {
     "weeks": 5,
@@ -165,11 +164,10 @@
     "smooth_edge": -0.503,
     "worst_week": -3.0
    },
-   "adds_per_day": 0.35,
+   "adds_per_day": 0.36,
    "status": "reference",
    "today": [
-    "Move Ty Jerome to IR",
-    "Add Devin Vassell"
+    "Drop Kevin Porter Jr., then move Zach LaVine off IR"
    ]
   }
  ],
