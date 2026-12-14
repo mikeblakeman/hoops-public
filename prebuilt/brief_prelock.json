@@ -1,8 +1,8 @@
 {
  "date": "2026-12-14",
  "kind": "prelock",
- "generated_ct": "2026-12-14T01:06-06:00",
- "data_run_ct": "2026-12-14T01:05-06:00",
+ "generated_ct": "2026-12-14T02:20-06:00",
+ "data_run_ct": "2026-12-14T02:18-06:00",
  "headline": "",
  "summary": "",
  "matchup": {
@@ -10,11 +10,11 @@
   "period": {
    "start": "2026-12-14",
    "end": "2026-12-20",
-   "source": "inferred:allstar",
+   "source": "espn/inferred:allstar",
    "days_left": 7,
    "playoffs": false
   },
-  "in_progress": true,
+  "in_progress": false,
   "me": {
    "team_id": "4",
    "name": "My team"
@@ -24,7 +24,7 @@
    "name": "Team 6",
    "owners": ""
   },
-  "expected_cats": 10.52,
+  "expected_cats": 10.28,
   "player_games_left": {
    "mine": 52.5,
    "theirs": 49.4
@@ -32,135 +32,135 @@
   "categories": [
    {
     "cat": "FT%",
-    "mine": 0.807,
-    "theirs": 0.811,
-    "now_mine": 0.789,
-    "now_theirs": 0.802,
-    "p": 0.451,
+    "mine": 0.813,
+    "theirs": 0.816,
+    "now_mine": null,
+    "now_theirs": null,
+    "p": 0.476,
     "label": "toss-up",
-    "weight": 11.89694,
-    "att_mine": 322.1
+    "weight": 8.01718,
+    "att_mine": 219.5
    },
    {
     "cat": "3PT%",
-    "mine": 0.373,
-    "theirs": 0.354,
-    "now_mine": 0.364,
-    "now_theirs": 0.365,
-    "p": 0.694,
+    "mine": 0.378,
+    "theirs": 0.349,
+    "now_mine": null,
+    "now_theirs": null,
+    "p": 0.701,
     "label": "favored",
-    "weight": 9.41196,
-    "att_mine": 386.7
+    "weight": 6.23455,
+    "att_mine": 255.5
    },
    {
     "cat": "DD",
-    "mine": 16.4,
-    "theirs": 6.9,
-    "now_mine": 6.0,
-    "now_theirs": 2.0,
-    "p": 0.999,
+    "mine": 10.5,
+    "theirs": 4.9,
+    "now_mine": 0.0,
+    "now_theirs": 0.0,
+    "p": 0.972,
     "label": "safe",
-    "weight": 0.00072,
+    "weight": 0.02167,
     "att_mine": null
    },
    {
     "cat": "REB",
-    "mine": 440.6,
-    "theirs": 355.7,
-    "now_mine": 181.0,
-    "now_theirs": 134.0,
-    "p": 1.0,
+    "mine": 263.4,
+    "theirs": 221.7,
+    "now_mine": 0.0,
+    "now_theirs": 0.0,
+    "p": 0.958,
     "label": "safe",
-    "weight": 3e-05,
+    "weight": 0.00372,
     "att_mine": null
    },
    {
     "cat": "FGM",
-    "mine": 532.2,
-    "theirs": 401.2,
-    "now_mine": 189.0,
-    "now_theirs": 133.0,
-    "p": 1.0,
+    "mine": 348.4,
+    "theirs": 268.2,
+    "now_mine": 0.0,
+    "now_theirs": 0.0,
+    "p": 0.997,
     "label": "safe",
-    "weight": 0.0,
+    "weight": 0.00032,
     "att_mine": null
    },
    {
     "cat": "FTM",
-    "mine": 260.0,
-    "theirs": 225.6,
-    "now_mine": 86.0,
-    "now_theirs": 73.0,
-    "p": 0.911,
-    "label": "safe",
-    "weight": 0.0063,
+    "mine": 178.4,
+    "theirs": 152.6,
+    "now_mine": 0.0,
+    "now_theirs": 0.0,
+    "p": 0.842,
+    "label": "favored",
+    "weight": 0.00935,
     "att_mine": null
    },
    {
     "cat": "PTS",
-    "mine": 1468.7,
-    "theirs": 1154.5,
-    "now_mine": 512.0,
-    "now_theirs": 381.0,
-    "p": 1.0,
+    "mine": 971.8,
+    "theirs": 773.4,
+    "now_mine": 0.0,
+    "now_theirs": 0.0,
+    "p": 0.992,
     "label": "safe",
-    "weight": 0.0,
+    "weight": 0.00027,
     "att_mine": null
    },
    {
     "cat": "BLK",
-    "mine": 62.9,
-    "theirs": 27.0,
-    "now_mine": 24.0,
-    "now_theirs": 7.0,
-    "p": 1.0,
+    "mine": 39.7,
+    "theirs": 20.0,
+    "now_mine": 0.0,
+    "now_theirs": 0.0,
+    "p": 0.985,
     "label": "safe",
-    "weight": 2e-05,
+    "weight": 0.00409,
     "att_mine": null
    },
    {
     "cat": "3PM",
-    "mine": 144.2,
-    "theirs": 127.1,
-    "now_mine": 48.0,
-    "now_theirs": 42.0,
-    "p": 0.88,
-    "label": "safe",
-    "weight": 0.01373,
+    "mine": 96.6,
+    "theirs": 85.1,
+    "now_mine": 0.0,
+    "now_theirs": 0.0,
+    "p": 0.785,
+    "label": "favored",
+    "weight": 0.02003,
     "att_mine": null
    },
    {
     "cat": "STL",
-    "mine": 96.2,
-    "theirs": 67.2,
-    "now_mine": 34.0,
-    "now_theirs": 26.0,
-    "p": 0.999,
+    "mine": 62.5,
+    "theirs": 41.2,
+    "now_mine": 0.0,
+    "now_theirs": 0.0,
+    "p": 0.985,
     "label": "safe",
-    "weight": 0.0005,
+    "weight": 0.00386,
     "att_mine": null
    },
    {
     "cat": "AST",
-    "mine": 341.4,
-    "theirs": 328.3,
-    "now_mine": 110.0,
-    "now_theirs": 115.0,
-    "p": 0.692,
+    "mine": 230.7,
+    "theirs": 213.3,
+    "now_mine": 0.0,
+    "now_theirs": 0.0,
+    "p": 0.748,
     "label": "favored",
-    "weight": 0.01344,
+    "weight": 0.01221,
     "att_mine": null
    },
    {
     "cat": "FG%",
-    "mine": 0.477,
-    "theirs": 0.447,
-    "now_mine": 0.476,
-    "now_theirs": 0.451,
-    "p": 0.899,
-    "label": "safe",
-    "weight": 7.50245,
-    "att_mine": 1115.1
+    "mine": 0.48,
+    "theirs": 0.445,
+    "now_mine": null,
+    "now_theirs": null,
+    "p": 0.836,
+    "label": "favored",
+    "weight": 6.93992,
+    "att_mine": 725.3
    }
   ],
   "trend": []
@@ -169,7 +169,7 @@
   {
    "kind": "ir",
    "text": "Drop Alex Caruso, then move Kawhi Leonard (TOR) off IR.",
-   "why": "ESPN blocks every add until a healthy player leaves IR. Kawhi plays tonight at CHA at 6:00 PM. About +0.20 expected categories this week.",
+   "why": "ESPN blocks every add until a healthy player leaves IR. Kawhi plays tonight at CHA at 6:00 PM. About +0.29 expected categories this week.",
    "activate": true
   },
   {
@@ -225,7 +225,7 @@
     "opp": "BOS",
     "tip": "18:30",
     "home_away": "away",
-    "matchup_value": 0.1879,
+    "matchup_value": 0.2334,
     "line": {
      "PTS": 17.98,
      "REB": 2.48,
@@ -252,7 +252,7 @@
     "opp": "CHA",
     "tip": "18:00",
     "home_away": "away",
-    "matchup_value": 0.1205,
+    "matchup_value": 0.1831,
     "line": {
      "PTS": 23.18,
      "REB": 6.02,
@@ -263,9 +263,36 @@
      "DD": 0.08
     },
     "helps": [
-     "AST",
      "3PM",
-     "FTM"
+     "FTM",
+     "AST"
+    ]
+   },
+   {
+    "id": "6583",
+    "name": "Anthony Davis",
+    "team": "WAS",
+    "pos": "PF/C",
+    "inj": "",
+    "rank": 7,
+    "slot": "PF",
+    "opp": "BOS",
+    "tip": "18:30",
+    "home_away": "away",
+    "matchup_value": 0.165,
+    "line": {
+     "PTS": 21.67,
+     "REB": 11.08,
+     "AST": 3.25,
+     "STL": 1.15,
+     "BLK": 1.96,
+     "3PM": 0.39,
+     "DD": 0.73
+    },
+    "helps": [
+     "FTM",
+     "REB",
+     "AST"
     ]
    },
    {
@@ -274,12 +301,12 @@
     "team": "MIN",
     "pos": "PG",
     "inj": "",
-    "rank": 91,
+    "rank": 89,
     "slot": "PG",
     "opp": "UTA",
     "tip": "20:00",
     "home_away": "away",
-    "matchup_value": 0.1144,
+    "matchup_value": 0.1517,
     "line": {
      "PTS": 14.19,
      "REB": 2.58,
@@ -290,8 +317,8 @@
      "DD": 0.0
     },
     "helps": [
-     "AST",
      "3PM",
+     "AST",
      "3PT%"
     ]
    },
@@ -306,7 +333,7 @@
     "opp": "ATL",
     "tip": "20:00",
     "home_away": "home",
-    "matchup_value": 0.1028,
+    "matchup_value": 0.1411,
     "line": {
      "PTS": 14.95,
      "REB": 4.68,
@@ -323,30 +350,30 @@
     ]
    },
    {
-    "id": "4432241",
-    "name": "Jamal Shead",
-    "team": "TOR",
-    "pos": "PG",
+    "id": "4395628",
+    "name": "Zion Williamson",
+    "team": "NOP",
+    "pos": "PF/C",
     "inj": "",
-    "rank": 214,
-    "slot": "UT",
-    "opp": "CHA",
-    "tip": "18:00",
+    "rank": 17,
+    "slot": "F",
+    "opp": "LAL",
+    "tip": "21:00",
     "home_away": "away",
-    "matchup_value": 0.0905,
+    "matchup_value": 0.1356,
     "line": {
-     "PTS": 8.14,
-     "REB": 1.72,
-     "AST": 5.54,
-     "STL": 0.86,
-     "BLK": 0.28,
-     "3PM": 0.97,
-     "DD": 0.04
+     "PTS": 23.08,
+     "REB": 5.92,
+     "AST": 3.53,
+     "STL": 1.44,
+     "BLK": 1.12,
+     "3PM": 0.58,
+     "DD": 0.12
     },
     "helps": [
+     "FTM",
      "AST",
-     "3PM",
-     "FTM"
+     "REB"
     ]
    },
    {
@@ -355,12 +382,12 @@
     "team": "NYK",
     "pos": "PG",
     "inj": "DAY_TO_DAY",
-    "rank": 60,
-    "slot": "G",
+    "rank": 62,
+    "slot": "UT",
     "opp": "HOU",
     "tip": "19:30",
     "home_away": "away",
-    "matchup_value": 0.0887,
+    "matchup_value": 0.1166,
     "line": {
      "PTS": 23.84,
      "REB": 2.77,
@@ -377,71 +404,17 @@
     ]
    },
    {
-    "id": "6583",
-    "name": "Anthony Davis",
-    "team": "WAS",
-    "pos": "PF/C",
-    "inj": "",
-    "rank": 7,
-    "slot": "PF",
-    "opp": "BOS",
-    "tip": "18:30",
-    "home_away": "away",
-    "matchup_value": 0.0765,
-    "line": {
-     "PTS": 21.67,
-     "REB": 11.08,
-     "AST": 3.25,
-     "STL": 1.15,
-     "BLK": 1.96,
-     "3PM": 0.39,
-     "DD": 0.73
-    },
-    "helps": [
-     "AST",
-     "FTM",
-     "3PM"
-    ]
-   },
-   {
-    "id": "4395628",
-    "name": "Zion Williamson",
-    "team": "NOP",
-    "pos": "PF/C",
-    "inj": "",
-    "rank": 17,
-    "slot": "F",
-    "opp": "LAL",
-    "tip": "21:00",
-    "home_away": "away",
-    "matchup_value": 0.075,
-    "line": {
-     "PTS": 23.09,
-     "REB": 5.92,
-     "AST": 3.53,
-     "STL": 1.44,
-     "BLK": 1.12,
-     "3PM": 0.58,
-     "DD": 0.12
-    },
-    "helps": [
-     "AST",
-     "FTM",
-     "FG%"
-    ]
-   },
-   {
     "id": "4432194",
     "name": "Day'Ron Sharpe",
     "team": "BKN",
     "pos": "C",
     "inj": "",
-    "rank": 92,
+    "rank": 91,
     "slot": "UT",
     "opp": "DET",
     "tip": "18:00",
     "home_away": "away",
-    "matchup_value": 0.059,
+    "matchup_value": 0.1074,
     "line": {
      "PTS": 9.08,
      "REB": 7.83,
@@ -453,8 +426,35 @@
     },
     "helps": [
      "AST",
-     "FTM",
-     "FG%"
+     "REB",
+     "FTM"
+    ]
+   },
+   {
+    "id": "4432241",
+    "name": "Jamal Shead",
+    "team": "TOR",
+    "pos": "PG",
+    "inj": "",
+    "rank": 216,
+    "slot": "G",
+    "opp": "CHA",
+    "tip": "18:00",
+    "home_away": "away",
+    "matchup_value": 0.1067,
+    "line": {
+     "PTS": 8.14,
+     "REB": 1.72,
+     "AST": 5.54,
+     "STL": 0.86,
+     "BLK": 0.28,
+     "3PM": 0.97,
+     "DD": 0.04
+    },
+    "helps": [
+     "AST",
+     "3PM",
+     "FTM"
     ]
    },
    {
@@ -468,7 +468,7 @@
     "opp": "CHA",
     "tip": "18:00",
     "home_away": "away",
-    "matchup_value": 0.0386,
+    "matchup_value": 0.0911,
     "line": {
      "PTS": 10.6,
      "REB": 8.12,
@@ -479,9 +479,9 @@
      "DD": 0.32
     },
     "helps": [
+     "REB",
      "AST",
-     "FTM",
-     "FG%"
+     "FTM"
     ]
    }
   ],
@@ -496,7 +496,7 @@
     "rank": 1,
     "why": "no game",
     "line": {
-     "PTS": 31.89,
+     "PTS": 31.88,
      "REB": 11.46,
      "AST": 3.34,
      "STL": 1.44,
@@ -506,8 +506,8 @@
     },
     "helps": [
      "FTM",
-     "AST",
-     "3PM"
+     "3PM",
+     "REB"
     ]
    },
    {
@@ -575,8 +575,8 @@
     },
     "helps": [
      "3PM",
-     "AST",
-     "FTM"
+     "FTM",
+     "AST"
     ]
    }
   ],
@@ -716,9 +716,9 @@
      "DD": 0.08
     },
     "helps": [
-     "AST",
      "3PM",
-     "FTM"
+     "FTM",
+     "AST"
     ]
    },
    "drop": {
@@ -727,7 +727,7 @@
     "team": "OKC",
     "pos": "PG/SG",
     "inj": "",
-    "rank": 143,
+    "rank": 142,
     "line": {
      "PTS": 9.46,
      "REB": 3.53,
@@ -738,12 +738,12 @@
      "DD": 0.0
     },
     "helps": [
-     "AST",
      "3PM",
+     "AST",
      "FTM"
     ]
    },
-   "gain": 0.202,
+   "gain": 0.29,
    "plays_today": true,
    "tip": "18:00",
    "game": "at CHA at 6:00 PM",
@@ -800,8 +800,8 @@
     "my_open_slots": [],
     "my_no_slot": [
      "Jalen Brunson",
-     "Zion Williamson",
      "Day'Ron Sharpe",
+     "Jamal Shead",
      "Jakob Poeltl"
     ],
     "opp_starters": 10,
@@ -841,8 +841,8 @@
     "my_open_slots": [],
     "my_no_slot": [
      "Jalen Brunson",
-     "Zion Williamson",
      "Day'Ron Sharpe",
+     "Jamal Shead",
      "Jakob Poeltl"
     ],
     "opp_starters": 10,
@@ -880,7 +880,7 @@
     "my_starters": 10,
     "my_open_slots": [],
     "my_no_slot": [
-     "Day'Ron Sharpe",
+     "Jamal Shead",
      "Jakob Poeltl"
     ],
     "opp_starters": 8,
@@ -895,12 +895,12 @@
    "2026-12-17",
    "2026-12-19"
   ],
-  "expected_cats": 9.24,
+  "expected_cats": 8.32,
   "banked_past_days_at_projection": false,
   "plan_used": "daily",
   "stream_plan": {
    "occupant_now": "T.J. McConnell",
-   "expected_cats_keep": 9.24,
+   "expected_cats_keep": 8.32,
    "plans": {},
    "second_spot": null
   },
@@ -911,6 +911,342 @@
  "trades": {
   "offers": [],
   "ideas": [
+   {
+    "partner_team_id": "6",
+    "give": [
+     {
+      "id": "4395628",
+      "name": "Zion Williamson",
+      "pos": "PF/C",
+      "team": "NOP",
+      "rank": 17,
+      "age": "26",
+      "inj": "",
+      "ret": "",
+      "young": false
+     },
+     {
+      "id": "3064440",
+      "name": "Zach LaVine",
+      "pos": "SG/SF",
+      "team": "SAC",
+      "rank": 57,
+      "age": "31",
+      "inj": "",
+      "ret": "",
+      "young": false
+     }
+    ],
+    "gets": [
+     {
+      "id": "3059318",
+      "name": "Joel Embiid",
+      "pos": "C",
+      "team": "PHL",
+      "rank": 24,
+      "age": "32",
+      "inj": "",
+      "ret": "",
+      "young": false
+     },
+     {
+      "id": "4066259",
+      "name": "De'Aaron Fox",
+      "pos": "PG/SG",
+      "team": "SAS",
+      "rank": 132,
+      "age": "28",
+      "inj": "OUT",
+      "ret": "2026-12-15",
+      "young": false
+     }
+    ],
+    "get": {
+     "id": "3059318",
+     "name": "Joel Embiid",
+     "pos": "C",
+     "team": "PHL",
+     "rank": 24,
+     "age": "32",
+     "inj": "",
+     "ret": "",
+     "young": false
+    },
+    "shape": "2-for-2",
+    "my_cats_per_week": 0.24,
+    "their_cats_per_week": 0.363,
+    "my_playoff_cats_per_week": 0.151,
+    "their_playoff_cats_per_week": 0.419,
+    "my_categories": [
+     {
+      "cat": "REB",
+      "delta": 0.176
+     },
+     {
+      "cat": "DD",
+      "delta": 0.146
+     },
+     {
+      "cat": "FT%",
+      "delta": 0.14
+     },
+     {
+      "cat": "AST",
+      "delta": 0.062
+     },
+     {
+      "cat": "BLK",
+      "delta": 0.044
+     },
+     {
+      "cat": "3PT%",
+      "delta": -0.068
+     },
+     {
+      "cat": "3PM",
+      "delta": -0.079
+     },
+     {
+      "cat": "FG%",
+      "delta": -0.134
+     }
+    ],
+    "their_categories": [
+     {
+      "cat": "FGM",
+      "delta": 0.187
+     },
+     {
+      "cat": "FG%",
+      "delta": 0.167
+     },
+     {
+      "cat": "PTS",
+      "delta": 0.142
+     },
+     {
+      "cat": "3PM",
+      "delta": 0.117
+     },
+     {
+      "cat": "3PT%",
+      "delta": 0.102
+     },
+     {
+      "cat": "STL",
+      "delta": 0.096
+     },
+     {
+      "cat": "FTM",
+      "delta": -0.043
+     },
+     {
+      "cat": "DD",
+      "delta": -0.083
+     },
+     {
+      "cat": "AST",
+      "delta": -0.138
+     },
+     {
+      "cat": "FT%",
+      "delta": -0.161
+     }
+    ],
+    "value_given": 14.2,
+    "value_got": 8.0,
+    "value_label": "they get more",
+    "my_drop": null,
+    "their_drop": null,
+    "my_add": null,
+    "gets_extra_spot": false,
+    "fill_spot": false,
+    "keeper": {
+     "mine": -2.73,
+     "theirs": 4.89,
+     "my_four_in": [
+      "Trae Young"
+     ],
+     "my_four_out": [
+      "Zion Williamson"
+     ],
+     "their_four_in": [
+      "Zion Williamson"
+     ],
+     "their_four_out": [
+      "Joel Embiid"
+     ]
+    },
+    "partner": "Team 6"
+   },
+   {
+    "partner_team_id": "6",
+    "give": [
+     {
+      "id": "4395628",
+      "name": "Zion Williamson",
+      "pos": "PF/C",
+      "team": "NOP",
+      "rank": 17,
+      "age": "26",
+      "inj": "",
+      "ret": "",
+      "young": false
+     },
+     {
+      "id": "3064440",
+      "name": "Zach LaVine",
+      "pos": "SG/SF",
+      "team": "SAC",
+      "rank": 57,
+      "age": "31",
+      "inj": "",
+      "ret": "",
+      "young": false
+     }
+    ],
+    "gets": [
+     {
+      "id": "3059318",
+      "name": "Joel Embiid",
+      "pos": "C",
+      "team": "PHL",
+      "rank": 24,
+      "age": "32",
+      "inj": "",
+      "ret": "",
+      "young": false
+     },
+     {
+      "id": "4431767",
+      "name": "Christian Braun",
+      "pos": "SG/SF",
+      "team": "DEN",
+      "rank": 148,
+      "age": "25",
+      "inj": "",
+      "ret": "",
+      "young": false
+     }
+    ],
+    "get": {
+     "id": "3059318",
+     "name": "Joel Embiid",
+     "pos": "C",
+     "team": "PHL",
+     "rank": 24,
+     "age": "32",
+     "inj": "",
+     "ret": "",
+     "young": false
+    },
+    "shape": "2-for-2",
+    "my_cats_per_week": 0.237,
+    "their_cats_per_week": 0.331,
+    "my_playoff_cats_per_week": 0.147,
+    "their_playoff_cats_per_week": 0.434,
+    "my_categories": [
+     {
+      "cat": "REB",
+      "delta": 0.176
+     },
+     {
+      "cat": "DD",
+      "delta": 0.145
+     },
+     {
+      "cat": "FT%",
+      "delta": 0.141
+     },
+     {
+      "cat": "AST",
+      "delta": 0.053
+     },
+     {
+      "cat": "BLK",
+      "delta": 0.044
+     },
+     {
+      "cat": "3PT%",
+      "delta": -0.066
+     },
+     {
+      "cat": "3PM",
+      "delta": -0.076
+     },
+     {
+      "cat": "FG%",
+      "delta": -0.132
+     }
+    ],
+    "their_categories": [
+     {
+      "cat": "FGM",
+      "delta": 0.169
+     },
+     {
+      "cat": "FG%",
+      "delta": 0.154
+     },
+     {
+      "cat": "PTS",
+      "delta": 0.134
+     },
+     {
+      "cat": "3PM",
+      "delta": 0.09
+     },
+     {
+      "cat": "3PT%",
+      "delta": 0.086
+     },
+     {
+      "cat": "STL",
+      "delta": 0.036
+     },
+     {
+      "cat": "REB",
+      "delta": -0.034
+     },
+     {
+      "cat": "AST",
+      "delta": -0.066
+     },
+     {
+      "cat": "DD",
+      "delta": -0.07
+     },
+     {
+      "cat": "FT%",
+      "delta": -0.168
+     }
+    ],
+    "value_given": 14.2,
+    "value_got": 8.0,
+    "value_label": "they get more",
+    "my_drop": null,
+    "their_drop": null,
+    "my_add": null,
+    "gets_extra_spot": false,
+    "fill_spot": false,
+    "keeper": {
+     "mine": -2.73,
+     "theirs": 4.89,
+     "my_four_in": [
+      "Trae Young"
+     ],
+     "my_four_out": [
+      "Zion Williamson"
+     ],
+     "their_four_in": [
+      "Zion Williamson"
+     ],
+     "their_four_out": [
+      "Joel Embiid"
+     ]
+    },
+    "partner": "Team 6"
+   },
    {
     "partner_team_id": "1",
     "give": [
@@ -943,7 +1279,7 @@
       "name": "Moussa Diabate",
       "pos": "PF/C",
       "team": "CHA",
-      "rank": 74,
+      "rank": 72,
       "age": "24",
       "inj": "",
       "ret": "",
@@ -966,25 +1302,25 @@
      "name": "Moussa Diabate",
      "pos": "PF/C",
      "team": "CHA",
-     "rank": 74,
+     "rank": 72,
      "age": "24",
      "inj": "",
      "ret": "",
      "young": true
     },
     "shape": "2-for-2",
-    "my_cats_per_week": 0.23,
-    "their_cats_per_week": 0.149,
-    "my_playoff_cats_per_week": 0.292,
-    "their_playoff_cats_per_week": -0.016,
+    "my_cats_per_week": 0.232,
+    "their_cats_per_week": 0.148,
+    "my_playoff_cats_per_week": 0.295,
+    "their_playoff_cats_per_week": -0.019,
     "my_categories": [
      {
       "cat": "REB",
-      "delta": 0.234
+      "delta": 0.235
      },
      {
       "cat": "DD",
-      "delta": 0.189
+      "delta": 0.19
      },
      {
       "cat": "FG%",
@@ -1008,7 +1344,7 @@
      },
      {
       "cat": "3PM",
-      "delta": -0.141
+      "delta": -0.14
      }
     ],
     "their_categories": [
@@ -1046,16 +1382,16 @@
      },
      {
       "cat": "DD",
-      "delta": -0.152
+      "delta": -0.153
      },
      {
       "cat": "REB",
-      "delta": -0.169
+      "delta": -0.171
      }
     ],
-    "value_given": 6.5,
-    "value_got": 5.5,
-    "value_label": "they get more",
+    "value_given": 6.4,
+    "value_got": 5.6,
+    "value_label": "even",
     "my_drop": null,
     "their_drop": null,
     "my_add": null,
@@ -1070,6 +1406,309 @@
      "their_four_out": []
     },
     "partner": "Team 1"
+   },
+   {
+    "partner_team_id": "5",
+    "give": [
+     {
+      "id": "4396907",
+      "name": "Darius Garland",
+      "pos": "PG",
+      "team": "LAC",
+      "rank": 63,
+      "age": "26",
+      "inj": "",
+      "ret": "",
+      "young": false
+     },
+     {
+      "id": "4395628",
+      "name": "Zion Williamson",
+      "pos": "PF/C",
+      "team": "NOP",
+      "rank": 17,
+      "age": "26",
+      "inj": "",
+      "ret": "",
+      "young": false
+     }
+    ],
+    "gets": [
+     {
+      "id": "4871144",
+      "name": "Alperen Sengun",
+      "pos": "C",
+      "team": "HOU",
+      "rank": 15,
+      "age": "24",
+      "inj": "",
+      "ret": "",
+      "young": true
+     }
+    ],
+    "get": {
+     "id": "4871144",
+     "name": "Alperen Sengun",
+     "pos": "C",
+     "team": "HOU",
+     "rank": 15,
+     "age": "24",
+     "inj": "",
+     "ret": "",
+     "young": true
+    },
+    "shape": "2-for-1",
+    "my_cats_per_week": 0.215,
+    "their_cats_per_week": 0.153,
+    "my_playoff_cats_per_week": 0.095,
+    "their_playoff_cats_per_week": 0.153,
+    "my_categories": [
+     {
+      "cat": "REB",
+      "delta": 0.246
+     },
+     {
+      "cat": "DD",
+      "delta": 0.183
+     },
+     {
+      "cat": "BLK",
+      "delta": 0.038
+     },
+     {
+      "cat": "3PT%",
+      "delta": -0.041
+     },
+     {
+      "cat": "3PM",
+      "delta": -0.08
+     },
+     {
+      "cat": "FTM",
+      "delta": -0.099
+     }
+    ],
+    "their_categories": [
+     {
+      "cat": "FTM",
+      "delta": 0.122
+     },
+     {
+      "cat": "FGM",
+      "delta": 0.117
+     },
+     {
+      "cat": "PTS",
+      "delta": 0.111
+     },
+     {
+      "cat": "STL",
+      "delta": 0.111
+     },
+     {
+      "cat": "3PM",
+      "delta": 0.038
+     },
+     {
+      "cat": "AST",
+      "delta": 0.038
+     },
+     {
+      "cat": "REB",
+      "delta": -0.212
+     },
+     {
+      "cat": "DD",
+      "delta": -0.218
+     }
+    ],
+    "value_given": 13.7,
+    "value_got": 10.2,
+    "value_label": "they get more",
+    "my_drop": null,
+    "their_drop": {
+     "id": "5107173",
+     "name": "Danny Wolf",
+     "pos": "PF/C",
+     "team": "BKN",
+     "rank": 110,
+     "age": "22",
+     "inj": "",
+     "ret": "",
+     "young": true
+    },
+    "my_add": null,
+    "gets_extra_spot": true,
+    "fill_spot": true,
+    "keeper": {
+     "mine": 1.89,
+     "theirs": -1.89,
+     "my_four_in": [
+      "Alperen Sengun"
+     ],
+     "my_four_out": [
+      "Zion Williamson"
+     ],
+     "their_four_in": [
+      "Zion Williamson"
+     ],
+     "their_four_out": [
+      "Alperen Sengun"
+     ]
+    },
+    "partner": "Team 5"
+   },
+   {
+    "partner_team_id": "5",
+    "give": [
+     {
+      "id": "4396907",
+      "name": "Darius Garland",
+      "pos": "PG",
+      "team": "LAC",
+      "rank": 63,
+      "age": "26",
+      "inj": "",
+      "ret": "",
+      "young": false
+     },
+     {
+      "id": "4395628",
+      "name": "Zion Williamson",
+      "pos": "PF/C",
+      "team": "NOP",
+      "rank": 17,
+      "age": "26",
+      "inj": "",
+      "ret": "",
+      "young": false
+     }
+    ],
+    "gets": [
+     {
+      "id": "4871144",
+      "name": "Alperen Sengun",
+      "pos": "C",
+      "team": "HOU",
+      "rank": 15,
+      "age": "24",
+      "inj": "",
+      "ret": "",
+      "young": true
+     },
+     {
+      "id": "5107173",
+      "name": "Danny Wolf",
+      "pos": "PF/C",
+      "team": "BKN",
+      "rank": 110,
+      "age": "22",
+      "inj": "",
+      "ret": "",
+      "young": true
+     }
+    ],
+    "get": {
+     "id": "4871144",
+     "name": "Alperen Sengun",
+     "pos": "C",
+     "team": "HOU",
+     "rank": 15,
+     "age": "24",
+     "inj": "",
+     "ret": "",
+     "young": true
+    },
+    "shape": "2-for-2",
+    "my_cats_per_week": 0.215,
+    "their_cats_per_week": 0.153,
+    "my_playoff_cats_per_week": 0.095,
+    "their_playoff_cats_per_week": 0.153,
+    "my_categories": [
+     {
+      "cat": "REB",
+      "delta": 0.246
+     },
+     {
+      "cat": "DD",
+      "delta": 0.183
+     },
+     {
+      "cat": "BLK",
+      "delta": 0.038
+     },
+     {
+      "cat": "3PT%",
+      "delta": -0.041
+     },
+     {
+      "cat": "3PM",
+      "delta": -0.08
+     },
+     {
+      "cat": "FTM",
+      "delta": -0.099
+     }
+    ],
+    "their_categories": [
+     {
+      "cat": "FTM",
+      "delta": 0.122
+     },
+     {
+      "cat": "FGM",
+      "delta": 0.117
+     },
+     {
+      "cat": "PTS",
+      "delta": 0.111
+     },
+     {
+      "cat": "STL",
+      "delta": 0.111
+     },
+     {
+      "cat": "3PM",
+      "delta": 0.038
+     },
+     {
+      "cat": "AST",
+      "delta": 0.038
+     },
+     {
+      "cat": "REB",
+      "delta": -0.212
+     },
+     {
+      "cat": "DD",
+      "delta": -0.218
+     }
+    ],
+    "value_given": 13.7,
+    "value_got": 10.7,
+    "value_label": "they get more",
+    "my_drop": null,
+    "their_drop": null,
+    "my_add": null,
+    "gets_extra_spot": false,
+    "fill_spot": false,
+    "keeper": {
+     "mine": 1.89,
+     "theirs": -1.89,
+     "my_four_in": [
+      "Alperen Sengun"
+     ],
+     "my_four_out": [
+      "Zion Williamson"
+     ],
+     "their_four_in": [
+      "Zion Williamson"
+     ],
+     "their_four_out": [
+      "Alperen Sengun"
+     ]
+    },
+    "partner": "Team 5"
    }
   ],
   "near": [
@@ -1105,7 +1744,7 @@
       "name": "Moussa Diabate",
       "pos": "PF/C",
       "team": "CHA",
-      "rank": 74,
+      "rank": 72,
       "age": "24",
       "inj": "",
       "ret": "",
@@ -1128,21 +1767,21 @@
      "name": "Moussa Diabate",
      "pos": "PF/C",
      "team": "CHA",
-     "rank": 74,
+     "rank": 72,
      "age": "24",
      "inj": "",
      "ret": "",
      "young": true
     },
     "shape": "2-for-2",
-    "my_cats_per_week": 0.307,
-    "their_cats_per_week": 0.056,
-    "my_playoff_cats_per_week": 0.302,
-    "their_playoff_cats_per_week": -0.054,
+    "my_cats_per_week": 0.311,
+    "their_cats_per_week": 0.055,
+    "my_playoff_cats_per_week": 0.308,
+    "their_playoff_cats_per_week": -0.058,
     "my_categories": [
      {
       "cat": "REB",
-      "delta": 0.35
+      "delta": 0.352
      },
      {
       "cat": "DD",
@@ -1166,7 +1805,7 @@
      },
      {
       "cat": "3PM",
-      "delta": -0.122
+      "delta": -0.121
      },
      {
       "cat": "FT%",
@@ -1176,7 +1815,7 @@
     "their_categories": [
      {
       "cat": "3PM",
-      "delta": 0.185
+      "delta": 0.186
      },
      {
       "cat": "PTS",
@@ -1216,12 +1855,12 @@
      },
      {
       "cat": "REB",
-      "delta": -0.281
+      "delta": -0.283
      }
     ],
-    "value_given": 6.5,
+    "value_given": 6.4,
     "value_got": 5.5,
-    "value_label": "they get more",
+    "value_label": "even",
     "my_drop": null,
     "their_drop": null,
     "my_add": null,
@@ -1256,7 +1895,7 @@
       "name": "Day'Ron Sharpe",
       "pos": "C",
       "team": "BKN",
-      "rank": 92,
+      "rank": 91,
       "age": "24",
       "inj": "",
       "ret": "",
@@ -1299,8 +1938,8 @@
      "young": false
     },
     "shape": "2-for-2",
-    "my_cats_per_week": 0.178,
-    "their_cats_per_week": 0.324,
+    "my_cats_per_week": 0.179,
+    "their_cats_per_week": 0.323,
     "my_playoff_cats_per_week": 0.104,
     "their_playoff_cats_per_week": 0.273,
     "my_categories": [
@@ -1372,7 +2011,7 @@
      }
     ],
     "value_given": 11.9,
-    "value_got": 8.1,
+    "value_got": 8.0,
     "value_label": "they get more",
     "my_drop": null,
     "their_drop": null,
@@ -1380,8 +2019,8 @@
     "gets_extra_spot": false,
     "fill_spot": false,
     "keeper": {
-     "mine": -2.72,
-     "theirs": 4.83,
+     "mine": -2.73,
+     "theirs": 4.89,
      "my_four_in": [
       "Trae Young"
      ],
@@ -1398,172 +2037,159 @@
     "partner": "Team 6"
    },
    {
-    "partner_team_id": "1",
+    "partner_team_id": "5",
     "give": [
      {
-      "id": "3064440",
-      "name": "Zach LaVine",
-      "pos": "SG/SF",
-      "team": "SAC",
-      "rank": 57,
-      "age": "31",
+      "id": "4395628",
+      "name": "Zion Williamson",
+      "pos": "PF/C",
+      "team": "NOP",
+      "rank": 17,
+      "age": "26",
       "inj": "",
       "ret": "",
       "young": false
      },
      {
-      "id": "4432194",
-      "name": "Day'Ron Sharpe",
-      "pos": "C",
-      "team": "BKN",
-      "rank": 92,
-      "age": "24",
+      "id": "3907497",
+      "name": "Dejounte Murray",
+      "pos": "PG/SG",
+      "team": "PHO",
+      "rank": 86,
+      "age": "30",
       "inj": "",
       "ret": "",
-      "young": true
+      "young": false
      }
     ],
     "gets": [
      {
-      "id": "4433249",
-      "name": "Moussa Diabate",
-      "pos": "PF/C",
-      "team": "CHA",
-      "rank": 74,
-      "age": "24",
-      "inj": "",
-      "ret": "",
-      "young": true
-     },
-     {
-      "id": "5105565",
-      "name": "Donovan Clingan",
+      "id": "4871144",
+      "name": "Alperen Sengun",
       "pos": "C",
-      "team": "POR",
-      "rank": 76,
-      "age": "22",
+      "team": "HOU",
+      "rank": 15,
+      "age": "24",
       "inj": "",
       "ret": "",
       "young": true
      }
     ],
     "get": {
-     "id": "4433249",
-     "name": "Moussa Diabate",
-     "pos": "PF/C",
-     "team": "CHA",
-     "rank": 74,
+     "id": "4871144",
+     "name": "Alperen Sengun",
+     "pos": "C",
+     "team": "HOU",
+     "rank": 15,
      "age": "24",
      "inj": "",
      "ret": "",
      "young": true
     },
-    "shape": "2-for-2",
-    "my_cats_per_week": 0.299,
-    "their_cats_per_week": 0.052,
-    "my_playoff_cats_per_week": 0.277,
-    "their_playoff_cats_per_week": 0.082,
+    "shape": "2-for-1",
+    "my_cats_per_week": 0.236,
+    "their_cats_per_week": 0.074,
+    "my_playoff_cats_per_week": 0.235,
+    "their_playoff_cats_per_week": -0.028,
     "my_categories": [
      {
-      "cat": "REB",
-      "delta": 0.337
-     },
-     {
       "cat": "DD",
-      "delta": 0.246
+      "delta": 0.181
      },
      {
-      "cat": "BLK",
-      "delta": 0.096
-     },
-     {
-      "cat": "FG%",
-      "delta": 0.096
+      "cat": "REB",
+      "delta": 0.171
      },
      {
       "cat": "AST",
-      "delta": -0.088
+      "delta": 0.036
      },
      {
-      "cat": "FTM",
-      "delta": -0.094
+      "cat": "FG%",
+      "delta": 0.035
      },
      {
       "cat": "3PM",
-      "delta": -0.117
+      "delta": -0.033
      },
      {
-      "cat": "FT%",
-      "delta": -0.119
+      "cat": "STL",
+      "delta": -0.036
+     },
+     {
+      "cat": "FTM",
+      "delta": -0.099
      }
     ],
     "their_categories": [
      {
-      "cat": "3PM",
-      "delta": 0.134
-     },
-     {
-      "cat": "PTS",
-      "delta": 0.096
-     },
-     {
-      "cat": "FT%",
-      "delta": 0.088
-     },
-     {
-      "cat": "FGM",
-      "delta": 0.078
+      "cat": "STL",
+      "delta": 0.207
      },
      {
       "cat": "FTM",
-      "delta": 0.075
-     },
-     {
-      "cat": "STL",
-      "delta": 0.063
-     },
-     {
-      "cat": "AST",
-      "delta": 0.051
-     },
-     {
-      "cat": "3PT%",
-      "delta": 0.034
-     },
-     {
-      "cat": "FG%",
-      "delta": -0.055
+      "delta": 0.121
      },
      {
       "cat": "BLK",
-      "delta": -0.11
+      "delta": 0.067
      },
      {
-      "cat": "DD",
-      "delta": -0.191
+      "cat": "FGM",
+      "delta": 0.066
+     },
+     {
+      "cat": "PTS",
+      "delta": 0.065
+     },
+     {
+      "cat": "AST",
+      "delta": -0.05
      },
      {
       "cat": "REB",
-      "delta": -0.211
+      "delta": -0.134
+     },
+     {
+      "cat": "DD",
+      "delta": -0.216
      }
     ],
-    "value_given": 6.3,
-    "value_got": 5.5,
-    "value_label": "even",
+    "value_given": 12.0,
+    "value_got": 10.2,
+    "value_label": "they get more",
     "my_drop": null,
-    "their_drop": null,
-    "my_add": null,
-    "gets_extra_spot": false,
-    "fill_spot": false,
-    "keeper": {
-     "mine": 0.0,
-     "theirs": 0.0,
-     "my_four_in": [],
-     "my_four_out": [],
-     "their_four_in": [],
-     "their_four_out": []
+    "their_drop": {
+     "id": "5107173",
+     "name": "Danny Wolf",
+     "pos": "PF/C",
+     "team": "BKN",
+     "rank": 110,
+     "age": "22",
+     "inj": "",
+     "ret": "",
+     "young": true
     },
-    "partner": "Team 1"
+    "my_add": null,
+    "gets_extra_spot": true,
+    "fill_spot": true,
+    "keeper": {
+     "mine": 1.89,
+     "theirs": -1.89,
+     "my_four_in": [
+      "Alperen Sengun"
+     ],
+     "my_four_out": [
+      "Zion Williamson"
+     ],
+     "their_four_in": [
+      "Zion Williamson"
+     ],
+     "their_four_out": [
+      "Alperen Sengun"
+     ]
+    },
+    "partner": "Team 5"
    }
   ],
   "bar": {
@@ -1598,8 +2224,8 @@
    "skipped": [],
    "days": 112
   },
-  "n_checked": 7667,
-  "n_candidates": 774,
+  "n_checked": 7558,
+  "n_candidates": 920,
   "protected_keepers": [
    "Anthony Davis",
    "Donovan Mitchell",
@@ -1657,35 +2283,35 @@
  "model_check": {
   "through": "2026-12-13",
   "days": 52,
-  "player_games": 7919,
+  "player_games": 7920,
   "min_games_needed": 600,
   "active": true,
   "raw_ratio": {
-   "PTS": 0.936,
-   "REB": 0.947,
-   "AST": 0.9467,
-   "STL": 0.9506,
-   "BLK": 0.9197,
-   "3PM": 0.9699,
+   "PTS": 0.9359,
+   "REB": 0.9469,
+   "AST": 0.9466,
+   "STL": 0.9505,
+   "BLK": 0.9196,
+   "3PM": 0.9698,
    "3PA": 0.9797,
-   "FGM": 0.926,
-   "FGA": 0.9418,
+   "FGM": 0.9259,
+   "FGA": 0.9417,
    "FTM": 0.9573,
    "FTA": 0.9608,
    "DD": 0.921
   },
   "factors": {
-   "PTS": 0.9462,
+   "PTS": 0.9461,
    "REB": 0.9554,
-   "AST": 0.9552,
+   "AST": 0.9551,
    "STL": 0.9584,
-   "BLK": 0.9325,
-   "3PM": 0.9747,
-   "3PA": 0.9829,
+   "BLK": 0.9324,
+   "3PM": 0.9746,
+   "3PA": 0.983,
    "FGM": 0.9377,
    "FGA": 0.951,
    "FTM": 0.9641,
-   "FTA": 0.9671,
+   "FTA": 0.967,
    "DD": 0.9335
   }
  },
@@ -1707,8 +2333,8 @@
     "DD": 0.11
    },
    "helps": [
-    "AST",
     "3PM",
+    "AST",
     "FTM"
    ]
   },
@@ -1729,9 +2355,9 @@
     "DD": 0.09
    },
    "helps": [
-    "AST",
     "3PM",
-    "FTM"
+    "AST",
+    "REB"
    ]
   },
   {
@@ -1776,7 +2402,7 @@
   "warnings": []
  },
  "lab": {
-  "updated_ct": "2026-12-14T01:06-06:00",
+  "updated_ct": "2026-12-14T02:20-06:00",
   "control": "current",
   "active": "fill_all",
   "since": "2026-11-23",
@@ -1857,8 +2483,8 @@
      "live_weeks": 4,
      "avg_cats_won": 8.17,
      "edge": 0.75,
-     "confidence": 0.877,
-     "smooth_edge": 1.287,
+     "confidence": 0.876,
+     "smooth_edge": 1.286,
      "worst_week": -5.0
     },
     "adds_per_day": 2.18,
@@ -1911,7 +2537,7 @@
      "avg_cats_won": 6.25,
      "edge": -1.12,
      "confidence": 0.097,
-     "smooth_edge": -0.846,
+     "smooth_edge": -0.845,
      "worst_week": -3.0
     },
     "adds_per_day": 0.68,
@@ -1934,7 +2560,7 @@
      "avg_cats_won": 6.83,
      "edge": -0.58,
      "confidence": 0.081,
-     "smooth_edge": -0.429,
+     "smooth_edge": -0.428,
      "worst_week": -3.0
     },
     "adds_per_day": 0.35,
@@ -1983,7 +2609,7 @@
      "opp": "BOS",
      "tip": "18:30",
      "home_away": "away",
-     "matchup_value": 0.1879,
+     "matchup_value": 0.2334,
      "line": {
       "PTS": 17.98,
       "REB": 2.48,
@@ -2010,7 +2636,7 @@
      "opp": "CHA",
      "tip": "18:00",
      "home_away": "away",
-     "matchup_value": 0.1205,
+     "matchup_value": 0.1831,
      "line": {
       "PTS": 23.18,
       "REB": 6.02,
@@ -2021,9 +2647,36 @@
       "DD": 0.08
      },
      "helps": [
-      "AST",
       "3PM",
-      "FTM"
+      "FTM",
+      "AST"
+     ]
+    },
+    {
+     "id": "6583",
+     "name": "Anthony Davis",
+     "team": "WAS",
+     "pos": "PF/C",
+     "inj": "",
+     "rank": 7,
+     "slot": "PF",
+     "opp": "BOS",
+     "tip": "18:30",
+     "home_away": "away",
+     "matchup_value": 0.165,
+     "line": {
+      "PTS": 21.67,
+      "REB": 11.08,
+      "AST": 3.25,
+      "STL": 1.15,
+      "BLK": 1.96,
+      "3PM": 0.39,
+      "DD": 0.73
+     },
+     "helps": [
+      "FTM",
+      "REB",
+      "AST"
      ]
     },
     {
@@ -2037,7 +2690,7 @@
      "opp": "BKN",
      "tip": "18:00",
      "home_away": "home",
-     "matchup_value": 0.109,
+     "matchup_value": 0.1415,
      "line": {
       "PTS": 13.91,
       "REB": 2.87,
@@ -2064,7 +2717,7 @@
      "opp": "ATL",
      "tip": "20:00",
      "home_away": "home",
-     "matchup_value": 0.1028,
+     "matchup_value": 0.1411,
      "line": {
       "PTS": 14.95,
       "REB": 4.68,
@@ -2081,30 +2734,30 @@
      ]
     },
     {
-     "id": "4432241",
-     "name": "Jamal Shead",
-     "team": "TOR",
-     "pos": "PG",
+     "id": "4395628",
+     "name": "Zion Williamson",
+     "team": "NOP",
+     "pos": "PF/C",
      "inj": "",
-     "rank": 214,
-     "slot": "UT",
-     "opp": "CHA",
-     "tip": "18:00",
+     "rank": 17,
+     "slot": "F",
+     "opp": "LAL",
+     "tip": "21:00",
      "home_away": "away",
-     "matchup_value": 0.0905,
+     "matchup_value": 0.1356,
      "line": {
-      "PTS": 8.14,
-      "REB": 1.72,
-      "AST": 5.54,
-      "STL": 0.86,
-      "BLK": 0.28,
-      "3PM": 0.97,
-      "DD": 0.04
+      "PTS": 23.08,
+      "REB": 5.92,
+      "AST": 3.53,
+      "STL": 1.44,
+      "BLK": 1.12,
+      "3PM": 0.58,
+      "DD": 0.12
      },
      "helps": [
+      "FTM",
       "AST",
-      "3PM",
-      "FTM"
+      "REB"
      ]
     },
     {
@@ -2113,12 +2766,12 @@
      "team": "NYK",
      "pos": "PG",
      "inj": "DAY_TO_DAY",
-     "rank": 60,
-     "slot": "G",
+     "rank": 62,
+     "slot": "UT",
      "opp": "HOU",
      "tip": "19:30",
      "home_away": "away",
-     "matchup_value": 0.0887,
+     "matchup_value": 0.1166,
      "line": {
       "PTS": 23.84,
       "REB": 2.77,
@@ -2135,71 +2788,17 @@
      ]
     },
     {
-     "id": "6583",
-     "name": "Anthony Davis",
-     "team": "WAS",
-     "pos": "PF/C",
-     "inj": "",
-     "rank": 7,
-     "slot": "PF",
-     "opp": "BOS",
-     "tip": "18:30",
-     "home_away": "away",
-     "matchup_value": 0.0765,
-     "line": {
-      "PTS": 21.67,
-      "REB": 11.08,
-      "AST": 3.25,
-      "STL": 1.15,
-      "BLK": 1.96,
-      "3PM": 0.39,
-      "DD": 0.73
-     },
-     "helps": [
-      "AST",
-      "FTM",
-      "3PM"
-     ]
-    },
-    {
-     "id": "4395628",
-     "name": "Zion Williamson",
-     "team": "NOP",
-     "pos": "PF/C",
-     "inj": "",
-     "rank": 17,
-     "slot": "F",
-     "opp": "LAL",
-     "tip": "21:00",
-     "home_away": "away",
-     "matchup_value": 0.075,
-     "line": {
-      "PTS": 23.09,
-      "REB": 5.92,
-      "AST": 3.53,
-      "STL": 1.44,
-      "BLK": 1.12,
-      "3PM": 0.58,
-      "DD": 0.12
-     },
-     "helps": [
-      "AST",
-      "FTM",
-      "FG%"
-     ]
-    },
-    {
      "id": "4432194",
      "name": "Day'Ron Sharpe",
      "team": "BKN",
      "pos": "C",
      "inj": "",
-     "rank": 92,
+     "rank": 91,
      "slot": "UT",
      "opp": "DET",
      "tip": "18:00",
      "home_away": "away",
-     "matchup_value": 0.059,
+     "matchup_value": 0.1074,
      "line": {
       "PTS": 9.08,
       "REB": 7.83,
@@ -2211,8 +2810,35 @@
      },
      "helps": [
       "AST",
-      "FTM",
-      "FG%"
+      "REB",
+      "FTM"
+     ]
+    },
+    {
+     "id": "4432241",
+     "name": "Jamal Shead",
+     "team": "TOR",
+     "pos": "PG",
+     "inj": "",
+     "rank": 216,
+     "slot": "G",
+     "opp": "CHA",
+     "tip": "18:00",
+     "home_away": "away",
+     "matchup_value": 0.1067,
+     "line": {
+      "PTS": 8.14,
+      "REB": 1.72,
+      "AST": 5.54,
+      "STL": 0.86,
+      "BLK": 0.28,
+      "3PM": 0.97,
+      "DD": 0.04
+     },
+     "helps": [
+      "AST",
+      "3PM",
+      "FTM"
      ]
     },
     {
@@ -2226,7 +2852,7 @@
      "opp": "CHA",
      "tip": "18:00",
      "home_away": "away",
-     "matchup_value": 0.0386,
+     "matchup_value": 0.0911,
      "line": {
       "PTS": 10.6,
       "REB": 8.12,
@@ -2237,9 +2863,9 @@
       "DD": 0.32
      },
      "helps": [
+      "REB",
       "AST",
-      "FTM",
-      "FG%"
+      "FTM"
      ]
     }
    ],
@@ -2254,7 +2880,7 @@
      "rank": 1,
      "why": "no game",
      "line": {
-      "PTS": 31.89,
+      "PTS": 31.88,
       "REB": 11.46,
       "AST": 3.34,
       "STL": 1.44,
@@ -2264,8 +2890,8 @@
      },
      "helps": [
       "FTM",
-      "AST",
-      "3PM"
+      "3PM",
+      "REB"
      ]
     },
     {
@@ -2333,8 +2959,8 @@
      },
      "helps": [
       "3PM",
-      "AST",
-      "FTM"
+      "FTM",
+      "AST"
      ]
     }
    ],
@@ -2359,7 +2985,7 @@
      "opp": "BOS",
      "tip": "18:30",
      "home_away": "away",
-     "matchup_value": 0.1879,
+     "matchup_value": 0.2334,
      "line": {
       "PTS": 17.98,
       "REB": 2.48,
@@ -2386,7 +3012,7 @@
      "opp": "CHA",
      "tip": "18:00",
      "home_away": "away",
-     "matchup_value": 0.1205,
+     "matchup_value": 0.1831,
      "line": {
       "PTS": 23.18,
       "REB": 6.02,
@@ -2397,9 +3023,36 @@
       "DD": 0.08
      },
      "helps": [
-      "AST",
       "3PM",
-      "FTM"
+      "FTM",
+      "AST"
+     ]
+    },
+    {
+     "id": "6583",
+     "name": "Anthony Davis",
+     "team": "WAS",
+     "pos": "PF/C",
+     "inj": "",
+     "rank": 7,
+     "slot": "PF",
+     "opp": "BOS",
+     "tip": "18:30",
+     "home_away": "away",
+     "matchup_value": 0.165,
+     "line": {
+      "PTS": 21.67,
+      "REB": 11.08,
+      "AST": 3.25,
+      "STL": 1.15,
+      "BLK": 1.96,
+      "3PM": 0.39,
+      "DD": 0.73
+     },
+     "helps": [
+      "FTM",
+      "REB",
+      "AST"
      ]
     },
     {
@@ -2413,7 +3066,7 @@
      "opp": "ATL",
      "tip": "20:00",
      "home_away": "home",
-     "matchup_value": 0.1028,
+     "matchup_value": 0.1411,
      "line": {
       "PTS": 14.95,
       "REB": 4.68,
@@ -2440,7 +3093,7 @@
      "opp": "TOR",
      "tip": "18:00",
      "home_away": "home",
-     "matchup_value": 0.1,
+     "matchup_value": 0.139,
      "line": {
       "PTS": 12.87,
       "REB": 3.34,
@@ -2451,36 +3104,36 @@
       "DD": 0.0
      },
      "helps": [
-      "AST",
       "3PM",
+      "AST",
       "FTM"
      ]
     },
     {
-     "id": "4432241",
-     "name": "Jamal Shead",
-     "team": "TOR",
-     "pos": "PG",
+     "id": "4395628",
+     "name": "Zion Williamson",
+     "team": "NOP",
+     "pos": "PF/C",
      "inj": "",
-     "rank": 214,
-     "slot": "UT",
-     "opp": "CHA",
-     "tip": "18:00",
+     "rank": 17,
+     "slot": "F",
+     "opp": "LAL",
+     "tip": "21:00",
      "home_away": "away",
-     "matchup_value": 0.0905,
+     "matchup_value": 0.1356,
      "line": {
-      "PTS": 8.14,
-      "REB": 1.72,
-      "AST": 5.54,
-      "STL": 0.86,
-      "BLK": 0.28,
-      "3PM": 0.97,
-      "DD": 0.04
+      "PTS": 23.08,
+      "REB": 5.92,
+      "AST": 3.53,
+      "STL": 1.44,
+      "BLK": 1.12,
+      "3PM": 0.58,
+      "DD": 0.12
      },
      "helps": [
+      "FTM",
       "AST",
-      "3PM",
-      "FTM"
+      "REB"
      ]
     },
     {
@@ -2489,12 +3142,12 @@
      "team": "NYK",
      "pos": "PG",
      "inj": "DAY_TO_DAY",
-     "rank": 60,
-     "slot": "G",
+     "rank": 62,
+     "slot": "UT",
      "opp": "HOU",
      "tip": "19:30",
      "home_away": "away",
-     "matchup_value": 0.0887,
+     "matchup_value": 0.1166,
      "line": {
       "PTS": 23.84,
       "REB": 2.77,
@@ -2511,71 +3164,17 @@
      ]
     },
     {
-     "id": "6583",
-     "name": "Anthony Davis",
-     "team": "WAS",
-     "pos": "PF/C",
-     "inj": "",
-     "rank": 7,
-     "slot": "PF",
-     "opp": "BOS",
-     "tip": "18:30",
-     "home_away": "away",
-     "matchup_value": 0.0765,
-     "line": {
-      "PTS": 21.67,
-      "REB": 11.08,
-      "AST": 3.25,
-      "STL": 1.15,
-      "BLK": 1.96,
-      "3PM": 0.39,
-      "DD": 0.73
-     },
-     "helps": [
-      "AST",
-      "FTM",
-      "3PM"
-     ]
-    },
-    {
-     "id": "4395628",
-     "name": "Zion Williamson",
-     "team": "NOP",
-     "pos": "PF/C",
-     "inj": "",
-     "rank": 17,
-     "slot": "F",
-     "opp": "LAL",
-     "tip": "21:00",
-     "home_away": "away",
-     "matchup_value": 0.075,
-     "line": {
-      "PTS": 23.09,
-      "REB": 5.92,
-      "AST": 3.53,
-      "STL": 1.44,
-      "BLK": 1.12,
-      "3PM": 0.58,
-      "DD": 0.12
-     },
-     "helps": [
-      "AST",
-      "FTM",
-      "FG%"
-     ]
-    },
-    {
      "id": "4432194",
      "name": "Day'Ron Sharpe",
      "team": "BKN",
      "pos": "C",
      "inj": "",
-     "rank": 92,
+     "rank": 91,
      "slot": "UT",
      "opp": "DET",
      "tip": "18:00",
      "home_away": "away",
-     "matchup_value": 0.059,
+     "matchup_value": 0.1074,
      "line": {
       "PTS": 9.08,
       "REB": 7.83,
@@ -2587,8 +3186,35 @@
      },
      "helps": [
       "AST",
-      "FTM",
-      "FG%"
+      "REB",
+      "FTM"
+     ]
+    },
+    {
+     "id": "4432241",
+     "name": "Jamal Shead",
+     "team": "TOR",
+     "pos": "PG",
+     "inj": "",
+     "rank": 216,
+     "slot": "G",
+     "opp": "CHA",
+     "tip": "18:00",
+     "home_away": "away",
+     "matchup_value": 0.1067,
+     "line": {
+      "PTS": 8.14,
+      "REB": 1.72,
+      "AST": 5.54,
+      "STL": 0.86,
+      "BLK": 0.28,
+      "3PM": 0.97,
+      "DD": 0.04
+     },
+     "helps": [
+      "AST",
+      "3PM",
+      "FTM"
      ]
     },
     {
@@ -2602,7 +3228,7 @@
      "opp": "CHA",
      "tip": "18:00",
      "home_away": "away",
-     "matchup_value": 0.0386,
+     "matchup_value": 0.0911,
      "line": {
       "PTS": 10.6,
       "REB": 8.12,
@@ -2613,9 +3239,9 @@
       "DD": 0.32
      },
      "helps": [
+      "REB",
       "AST",
-      "FTM",
-      "FG%"
+      "FTM"
      ]
     }
    ],
@@ -2630,7 +3256,7 @@
      "rank": 1,
      "why": "no game",
      "line": {
-      "PTS": 31.89,
+      "PTS": 31.88,
       "REB": 11.46,
       "AST": 3.34,
       "STL": 1.44,
@@ -2640,8 +3266,8 @@
      },
      "helps": [
       "FTM",
-      "AST",
-      "3PM"
+      "3PM",
+      "REB"
      ]
     },
     {
@@ -2709,8 +3335,8 @@
      },
      "helps": [
       "3PM",
-      "AST",
-      "FTM"
+      "FTM",
+      "AST"
      ]
     }
    ],
@@ -2735,7 +3361,7 @@
      "opp": "BOS",
      "tip": "18:30",
      "home_away": "away",
-     "matchup_value": 0.1879,
+     "matchup_value": 0.2334,
      "line": {
       "PTS": 17.98,
       "REB": 2.48,
@@ -2762,7 +3388,7 @@
      "opp": "CHA",
      "tip": "18:00",
      "home_away": "away",
-     "matchup_value": 0.1205,
+     "matchup_value": 0.1831,
      "line": {
       "PTS": 23.18,
       "REB": 6.02,
@@ -2773,9 +3399,36 @@
       "DD": 0.08
      },
      "helps": [
-      "AST",
       "3PM",
-      "FTM"
+      "FTM",
+      "AST"
+     ]
+    },
+    {
+     "id": "6583",
+     "name": "Anthony Davis",
+     "team": "WAS",
+     "pos": "PF/C",
+     "inj": "",
+     "rank": 7,
+     "slot": "PF",
+     "opp": "BOS",
+     "tip": "18:30",
+     "home_away": "away",
+     "matchup_value": 0.165,
+     "line": {
+      "PTS": 21.67,
+      "REB": 11.08,
+      "AST": 3.25,
+      "STL": 1.15,
+      "BLK": 1.96,
+      "3PM": 0.39,
+      "DD": 0.73
+     },
+     "helps": [
+      "FTM",
+      "REB",
+      "AST"
      ]
     },
     {
@@ -2789,7 +3442,7 @@
      "opp": "ATL",
      "tip": "20:00",
      "home_away": "home",
-     "matchup_value": 0.1028,
+     "matchup_value": 0.1411,
      "line": {
       "PTS": 14.95,
       "REB": 4.68,
@@ -2806,6 +3459,33 @@
      ]
     },
     {
+     "id": "4395628",
+     "name": "Zion Williamson",
+     "team": "NOP",
+     "pos": "PF/C",
+     "inj": "",
+     "rank": 17,
+     "slot": "F",
+     "opp": "LAL",
+     "tip": "21:00",
+     "home_away": "away",
+     "matchup_value": 0.1356,
+     "line": {
+      "PTS": 23.08,
+      "REB": 5.92,
+      "AST": 3.53,
+      "STL": 1.44,
+      "BLK": 1.12,
+      "3PM": 0.58,
+      "DD": 0.12
+     },
+     "helps": [
+      "FTM",
+      "AST",
+      "REB"
+     ]
+    },
+    {
      "id": "4397140",
      "name": "Kevin Porter Jr.",
      "team": "ORL",
@@ -2816,7 +3496,7 @@
      "opp": "PHL",
      "tip": "18:00",
      "home_away": "home",
-     "matchup_value": 0.0956,
+     "matchup_value": 0.13,
      "line": {
       "PTS": 12.68,
       "REB": 4.01,
@@ -2833,44 +3513,17 @@
      ]
     },
     {
-     "id": "4432241",
-     "name": "Jamal Shead",
-     "team": "TOR",
-     "pos": "PG",
-     "inj": "",
-     "rank": 214,
-     "slot": "UT",
-     "opp": "CHA",
-     "tip": "18:00",
-     "home_away": "away",
-     "matchup_value": 0.0905,
-     "line": {
-      "PTS": 8.14,
-      "REB": 1.72,
-      "AST": 5.54,
-      "STL": 0.86,
-      "BLK": 0.28,
-      "3PM": 0.97,
-      "DD": 0.04
-     },
-     "helps": [
-      "AST",
-      "3PM",
-      "FTM"
-     ]
-    },
-    {
      "id": "3934672",
      "name": "Jalen Brunson",
      "team": "NYK",
      "pos": "PG",
      "inj": "DAY_TO_DAY",
-     "rank": 60,
-     "slot": "G",
+     "rank": 62,
+     "slot": "UT",
      "opp": "HOU",
      "tip": "19:30",
      "home_away": "away",
-     "matchup_value": 0.0887,
+     "matchup_value": 0.1166,
      "line": {
       "PTS": 23.84,
       "REB": 2.77,
@@ -2887,71 +3540,17 @@
      ]
     },
     {
-     "id": "6583",
-     "name": "Anthony Davis",
-     "team": "WAS",
-     "pos": "PF/C",
-     "inj": "",
-     "rank": 7,
-     "slot": "PF",
-     "opp": "BOS",
-     "tip": "18:30",
-     "home_away": "away",
-     "matchup_value": 0.0765,
-     "line": {
-      "PTS": 21.67,
-      "REB": 11.08,
-      "AST": 3.25,
-      "STL": 1.15,
-      "BLK": 1.96,
-      "3PM": 0.39,
-      "DD": 0.73
-     },
-     "helps": [
-      "AST",
-      "FTM",
-      "3PM"
-     ]
-    },
-    {
-     "id": "4395628",
-     "name": "Zion Williamson",
-     "team": "NOP",
-     "pos": "PF/C",
-     "inj": "",
-     "rank": 17,
-     "slot": "F",
-     "opp": "LAL",
-     "tip": "21:00",
-     "home_away": "away",
-     "matchup_value": 0.075,
-     "line": {
-      "PTS": 23.09,
-      "REB": 5.92,
-      "AST": 3.53,
-      "STL": 1.44,
-      "BLK": 1.12,
-      "3PM": 0.58,
-      "DD": 0.12
-     },
-     "helps": [
-      "AST",
-      "FTM",
-      "FG%"
-     ]
-    },
-    {
      "id": "4432194",
      "name": "Day'Ron Sharpe",
      "team": "BKN",
      "pos": "C",
      "inj": "",
-     "rank": 92,
+     "rank": 91,
      "slot": "UT",
      "opp": "DET",
      "tip": "18:00",
      "home_away": "away",
-     "matchup_value": 0.059,
+     "matchup_value": 0.1074,
      "line": {
       "PTS": 9.08,
       "REB": 7.83,
@@ -2963,8 +3562,35 @@
      },
      "helps": [
       "AST",
-      "FTM",
-      "FG%"
+      "REB",
+      "FTM"
+     ]
+    },
+    {
+     "id": "4432241",
+     "name": "Jamal Shead",
+     "team": "TOR",
+     "pos": "PG",
+     "inj": "",
+     "rank": 216,
+     "slot": "G",
+     "opp": "CHA",
+     "tip": "18:00",
+     "home_away": "away",
+     "matchup_value": 0.1067,
+     "line": {
+      "PTS": 8.14,
+      "REB": 1.72,
+      "AST": 5.54,
+      "STL": 0.86,
+      "BLK": 0.28,
+      "3PM": 0.97,
+      "DD": 0.04
+     },
+     "helps": [
+      "AST",
+      "3PM",
+      "FTM"
      ]
     },
     {
@@ -2978,7 +3604,7 @@
      "opp": "CHA",
      "tip": "18:00",
      "home_away": "away",
-     "matchup_value": 0.0386,
+     "matchup_value": 0.0911,
      "line": {
       "PTS": 10.6,
       "REB": 8.12,
@@ -2989,9 +3615,9 @@
       "DD": 0.32
      },
      "helps": [
+      "REB",
       "AST",
-      "FTM",
-      "FG%"
+      "FTM"
      ]
     }
    ],
@@ -3006,7 +3632,7 @@
      "rank": 1,
      "why": "no game",
      "line": {
-      "PTS": 31.89,
+      "PTS": 31.88,
       "REB": 11.46,
       "AST": 3.34,
       "STL": 1.44,
@@ -3016,8 +3642,8 @@
      },
      "helps": [
       "FTM",
-      "AST",
-      "3PM"
+      "3PM",
+      "REB"
      ]
     },
     {
@@ -3085,8 +3711,8 @@
      },
      "helps": [
       "3PM",
-      "AST",
-      "FTM"
+      "FTM",
+      "AST"
      ]
     }
    ],
@@ -3111,7 +3737,7 @@
      "opp": "BOS",
      "tip": "18:30",
      "home_away": "away",
-     "matchup_value": 0.1879,
+     "matchup_value": 0.2334,
      "line": {
       "PTS": 17.98,
       "REB": 2.48,
@@ -3138,7 +3764,7 @@
      "opp": "CHA",
      "tip": "18:00",
      "home_away": "away",
-     "matchup_value": 0.1205,
+     "matchup_value": 0.1831,
      "line": {
       "PTS": 23.18,
       "REB": 6.02,
@@ -3149,9 +3775,36 @@
       "DD": 0.08
      },
      "helps": [
-      "AST",
       "3PM",
-      "FTM"
+      "FTM",
+      "AST"
+     ]
+    },
+    {
+     "id": "6583",
+     "name": "Anthony Davis",
+     "team": "WAS",
+     "pos": "PF/C",
+     "inj": "",
+     "rank": 7,
+     "slot": "PF",
+     "opp": "BOS",
+     "tip": "18:30",
+     "home_away": "away",
+     "matchup_value": 0.165,
+     "line": {
+      "PTS": 21.67,
+      "REB": 11.08,
+      "AST": 3.25,
+      "STL": 1.15,
+      "BLK": 1.96,
+      "3PM": 0.39,
+      "DD": 0.73
+     },
+     "helps": [
+      "FTM",
+      "REB",
+      "AST"
      ]
     },
     {
@@ -3165,7 +3818,7 @@
      "opp": "ATL",
      "tip": "20:00",
      "home_away": "home",
-     "matchup_value": 0.1028,
+     "matchup_value": 0.1411,
      "line": {
       "PTS": 14.95,
       "REB": 4.68,
@@ -3182,30 +3835,30 @@
      ]
     },
     {
-     "id": "4432241",
-     "name": "Jamal Shead",
-     "team": "TOR",
-     "pos": "PG",
+     "id": "4395628",
+     "name": "Zion Williamson",
+     "team": "NOP",
+     "pos": "PF/C",
      "inj": "",
-     "rank": 214,
-     "slot": "UT",
-     "opp": "CHA",
-     "tip": "18:00",
+     "rank": 17,
+     "slot": "F",
+     "opp": "LAL",
+     "tip": "21:00",
      "home_away": "away",
-     "matchup_value": 0.0905,
+     "matchup_value": 0.1356,
      "line": {
-      "PTS": 8.14,
-      "REB": 1.72,
-      "AST": 5.54,
-      "STL": 0.86,
-      "BLK": 0.28,
-      "3PM": 0.97,
-      "DD": 0.04
+      "PTS": 23.08,
+      "REB": 5.92,
+      "AST": 3.53,
+      "STL": 1.44,
+      "BLK": 1.12,
+      "3PM": 0.58,
+      "DD": 0.12
      },
      "helps": [
+      "FTM",
       "AST",
-      "3PM",
-      "FTM"
+      "REB"
      ]
     },
     {
@@ -3214,12 +3867,12 @@
      "team": "NYK",
      "pos": "PG",
      "inj": "DAY_TO_DAY",
-     "rank": 60,
-     "slot": "G",
+     "rank": 62,
+     "slot": "UT",
      "opp": "HOU",
      "tip": "19:30",
      "home_away": "away",
-     "matchup_value": 0.0887,
+     "matchup_value": 0.1166,
      "line": {
       "PTS": 23.84,
       "REB": 2.77,
@@ -3236,71 +3889,17 @@
      ]
     },
     {
-     "id": "6583",
-     "name": "Anthony Davis",
-     "team": "WAS",
-     "pos": "PF/C",
-     "inj": "",
-     "rank": 7,
-     "slot": "PF",
-     "opp": "BOS",
-     "tip": "18:30",
-     "home_away": "away",
-     "matchup_value": 0.0765,
-     "line": {
-      "PTS": 21.67,
-      "REB": 11.08,
-      "AST": 3.25,
-      "STL": 1.15,
-      "BLK": 1.96,
-      "3PM": 0.39,
-      "DD": 0.73
-     },
-     "helps": [
-      "AST",
-      "FTM",
-      "3PM"
-     ]
-    },
-    {
-     "id": "4395628",
-     "name": "Zion Williamson",
-     "team": "NOP",
-     "pos": "PF/C",
-     "inj": "",
-     "rank": 17,
-     "slot": "F",
-     "opp": "LAL",
-     "tip": "21:00",
-     "home_away": "away",
-     "matchup_value": 0.075,
-     "line": {
-      "PTS": 23.09,
-      "REB": 5.92,
-      "AST": 3.53,
-      "STL": 1.44,
-      "BLK": 1.12,
-      "3PM": 0.58,
-      "DD": 0.12
-     },
-     "helps": [
-      "AST",
-      "FTM",
-      "FG%"
-     ]
-    },
-    {
      "id": "4432194",
      "name": "Day'Ron Sharpe",
      "team": "BKN",
      "pos": "C",
      "inj": "",
-     "rank": 92,
+     "rank": 91,
      "slot": "UT",
      "opp": "DET",
      "tip": "18:00",
      "home_away": "away",
-     "matchup_value": 0.059,
+     "matchup_value": 0.1074,
      "line": {
       "PTS": 9.08,
       "REB": 7.83,
@@ -3312,8 +3911,35 @@
      },
      "helps": [
       "AST",
-      "FTM",
-      "FG%"
+      "REB",
+      "FTM"
+     ]
+    },
+    {
+     "id": "4432241",
+     "name": "Jamal Shead",
+     "team": "TOR",
+     "pos": "PG",
+     "inj": "",
+     "rank": 216,
+     "slot": "G",
+     "opp": "CHA",
+     "tip": "18:00",
+     "home_away": "away",
+     "matchup_value": 0.1067,
+     "line": {
+      "PTS": 8.14,
+      "REB": 1.72,
+      "AST": 5.54,
+      "STL": 0.86,
+      "BLK": 0.28,
+      "3PM": 0.97,
+      "DD": 0.04
+     },
+     "helps": [
+      "AST",
+      "3PM",
+      "FTM"
      ]
     },
     {
@@ -3327,7 +3953,7 @@
      "opp": "CHA",
      "tip": "18:00",
      "home_away": "away",
-     "matchup_value": 0.0386,
+     "matchup_value": 0.0911,
      "line": {
       "PTS": 10.6,
       "REB": 8.12,
@@ -3338,9 +3964,9 @@
       "DD": 0.32
      },
      "helps": [
+      "REB",
       "AST",
-      "FTM",
-      "FG%"
+      "FTM"
      ]
     }
    ],
@@ -3355,7 +3981,7 @@
      "rank": 1,
      "why": "no game",
      "line": {
-      "PTS": 31.89,
+      "PTS": 31.88,
       "REB": 11.46,
       "AST": 3.34,
       "STL": 1.44,
@@ -3365,8 +3991,8 @@
      },
      "helps": [
       "FTM",
-      "AST",
-      "3PM"
+      "3PM",
+      "REB"
      ]
     },
     {
@@ -3434,8 +4060,8 @@
      },
      "helps": [
       "3PM",
-      "AST",
-      "FTM"
+      "FTM",
+      "AST"
      ]
     },
     {
@@ -3457,8 +4083,8 @@
      },
      "helps": [
       "AST",
-      "FTM",
-      "3PM"
+      "REB",
+      "FTM"
      ]
     }
    ],
@@ -3472,9 +4098,9 @@
  "prebuilt": {
   "for_date": "2026-12-14",
   "kind": "prelock",
-  "built_ct": "2026-12-14T01:06-06:00",
-  "clock_ct": "2026-12-14T01:06-06:00",
-  "data_run_ct": "2026-12-14T01:05-06:00",
+  "built_ct": "2026-12-14T02:20-06:00",
+  "clock_ct": "2026-12-14T02:20-06:00",
+  "data_run_ct": "2026-12-14T02:18-06:00",
   "error": null
  }
 }
