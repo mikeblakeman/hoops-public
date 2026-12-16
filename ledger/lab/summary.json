@@ -1,16 +1,16 @@
 {
- "updated_ct": "2026-12-15T01:47-06:00",
+ "updated_ct": "2026-12-16T02:07-06:00",
  "control": "current",
  "active": "fill_all",
  "since": "2026-11-23",
  "rule": "A test is flagged when it has 4+ weeks of evidence (2+ live), wins 0.5+ more categories a week than the previous plan, is 90% likely to be better, not lucky, and also wins 0.5+ more a week than the plan in use.",
  "week": {
   "matchup_period": 9,
-  "days_scored": 1,
+  "days_scored": 2,
   "opponent_team_id": "6",
   "opponent": "Team 6"
  },
- "decided": "2026-12-15",
+ "decided": "2026-12-16",
  "decision_mode": "live",
  "strategies": [
   {
@@ -20,8 +20,8 @@
    "effort": "About 1 add a day",
    "is_control": true,
    "week": {
-    "cats_won": 4.5,
-    "days": 1
+    "cats_won": 11.0,
+    "days": 2
    },
    "season": {
     "weeks": 6,
@@ -32,12 +32,10 @@
     "smooth_edge": 0.0,
     "worst_week": 0.0
    },
-   "adds_per_day": 1.04,
+   "adds_per_day": 1.06,
    "status": "control",
    "today": [
-    "Move Kawhi Leonard to IR",
-    "Add Scoot Henderson",
-    "Add Meleek Thomas for Bones Hyland"
+    "Add Jaren Jackson Jr. for Meleek Thomas"
    ]
   },
   {
@@ -47,8 +45,8 @@
    "effort": "2 to 5 adds a day",
    "is_control": false,
    "week": {
-    "cats_won": 4.5,
-    "days": 1
+    "cats_won": 11.0,
+    "days": 2
    },
    "season": {
     "weeks": 6,
@@ -59,16 +57,9 @@
     "smooth_edge": 1.918,
     "worst_week": -1.0
    },
-   "adds_per_day": 3.6,
+   "adds_per_day": 3.62,
    "status": "proven",
-   "today": [
-    "Move Kawhi Leonard to IR",
-    "Add Meleek Thomas",
-    "Add Tobias Harris for Bones Hyland",
-    "Add Sam Merrill for Jamal Shead",
-    "Add Julian Champagnie for Jakob Poeltl",
-    "Add Scoot Henderson for Day'Ron Sharpe"
-   ]
+   "today": []
   },
   {
    "id": "smart_fill",
@@ -77,8 +68,8 @@
    "effort": "1 to 3 adds a day",
    "is_control": false,
    "week": {
-    "cats_won": 4.0,
-    "days": 1
+    "cats_won": 10.0,
+    "days": 2
    },
    "season": {
     "weeks": 6,
@@ -91,11 +82,7 @@
    },
    "adds_per_day": 2.15,
    "status": "ahead",
-   "today": [
-    "Move Kawhi Leonard to IR",
-    "Add Scoot Henderson",
-    "Add Aaron Gordon for Jamal Shead"
-   ]
+   "today": []
   },
   {
    "id": "two_spots",
@@ -104,8 +91,8 @@
    "effort": "About 2 adds a day",
    "is_control": false,
    "week": {
-    "cats_won": 5.5,
-    "days": 1
+    "cats_won": 11.0,
+    "days": 2
    },
    "season": {
     "weeks": 6,
@@ -116,13 +103,11 @@
     "smooth_edge": 0.633,
     "worst_week": -1.0
    },
-   "adds_per_day": 1.58,
+   "adds_per_day": 1.6,
    "status": "trails_active",
    "today": [
-    "Move Kawhi Leonard to IR",
-    "Add Scoot Henderson",
-    "Add Meleek Thomas for Bones Hyland",
-    "Spot B: add Sam Merrill for Tristan da Silva"
+    "Add Jaren Jackson Jr. for Meleek Thomas",
+    "Spot B: add Bones Hyland for Sam Merrill"
    ]
   },
   {
@@ -155,8 +140,8 @@
    "effort": "Under 1 add a week",
    "is_control": false,
    "week": {
-    "cats_won": 4.0,
-    "days": 1
+    "cats_won": 9.0,
+    "days": 2
    },
    "season": {
     "weeks": 6,
@@ -167,12 +152,9 @@
     "smooth_edge": -0.428,
     "worst_week": -3.0
    },
-   "adds_per_day": 0.35,
+   "adds_per_day": 0.36,
    "status": "reference",
-   "today": [
-    "Move Kawhi Leonard to IR",
-    "Add Scoot Henderson"
-   ]
+   "today": []
   }
  ],
  "ready": null,
