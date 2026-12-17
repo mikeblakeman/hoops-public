@@ -1,16 +1,16 @@
 {
- "updated_ct": "2026-12-16T02:07-06:00",
+ "updated_ct": "2026-12-17T05:33-06:00",
  "control": "current",
  "active": "fill_all",
  "since": "2026-11-23",
  "rule": "A test is flagged when it has 4+ weeks of evidence (2+ live), wins 0.5+ more categories a week than the previous plan, is 90% likely to be better, not lucky, and also wins 0.5+ more a week than the plan in use.",
  "week": {
   "matchup_period": 9,
-  "days_scored": 2,
+  "days_scored": 3,
   "opponent_team_id": "6",
   "opponent": "Team 6"
  },
- "decided": "2026-12-16",
+ "decided": "2026-12-17",
  "decision_mode": "live",
  "strategies": [
   {
@@ -21,7 +21,7 @@
    "is_control": true,
    "week": {
     "cats_won": 11.0,
-    "days": 2
+    "days": 3
    },
    "season": {
     "weeks": 6,
@@ -35,7 +35,7 @@
    "adds_per_day": 1.06,
    "status": "control",
    "today": [
-    "Add Jaren Jackson Jr. for Meleek Thomas"
+    "Add Aaron Nesmith for Jaren Jackson Jr."
    ]
   },
   {
@@ -46,7 +46,7 @@
    "is_control": false,
    "week": {
     "cats_won": 11.0,
-    "days": 2
+    "days": 3
    },
    "season": {
     "weeks": 6,
@@ -57,9 +57,15 @@
     "smooth_edge": 1.918,
     "worst_week": -1.0
    },
-   "adds_per_day": 3.62,
+   "adds_per_day": 3.56,
    "status": "proven",
-   "today": []
+   "today": [
+    "Move Tobias Harris to IR",
+    "Add Aaron Nesmith",
+    "Add Kingston Flemings for Julian Champagnie",
+    "Add Rui Hachimura for Meleek Thomas",
+    "Add Derrick Jones Jr. for Sam Merrill"
+   ]
   },
   {
    "id": "smart_fill",
@@ -68,8 +74,8 @@
    "effort": "1 to 3 adds a day",
    "is_control": false,
    "week": {
-    "cats_won": 10.0,
-    "days": 2
+    "cats_won": 11.0,
+    "days": 3
    },
    "season": {
     "weeks": 6,
@@ -80,9 +86,14 @@
     "smooth_edge": 1.286,
     "worst_week": -5.0
    },
-   "adds_per_day": 2.15,
+   "adds_per_day": 2.11,
    "status": "ahead",
-   "today": []
+   "today": [
+    "Add Rui Hachimura for Aaron Gordon",
+    "Add Aaron Wiggins for Grayson Allen",
+    "Add Kingston Flemings for Day'Ron Sharpe",
+    "Add Derrick Jones Jr. for Jakob Poeltl"
+   ]
   },
   {
    "id": "two_spots",
@@ -92,7 +103,7 @@
    "is_control": false,
    "week": {
     "cats_won": 11.0,
-    "days": 2
+    "days": 3
    },
    "season": {
     "weeks": 6,
@@ -103,11 +114,13 @@
     "smooth_edge": 0.633,
     "worst_week": -1.0
    },
-   "adds_per_day": 1.6,
+   "adds_per_day": 1.61,
    "status": "trails_active",
    "today": [
-    "Add Jaren Jackson Jr. for Meleek Thomas",
-    "Spot B: add Bones Hyland for Sam Merrill"
+    "Move Bones Hyland to IR",
+    "Add Rui Hachimura",
+    "Add Aaron Nesmith for Jaren Jackson Jr.",
+    "Spot B: add Jrue Holiday for Bones Hyland"
    ]
   },
   {
@@ -140,8 +153,8 @@
    "effort": "Under 1 add a week",
    "is_control": false,
    "week": {
-    "cats_won": 9.0,
-    "days": 2
+    "cats_won": 11.0,
+    "days": 3
    },
    "season": {
     "weeks": 6,
@@ -152,7 +165,7 @@
     "smooth_edge": -0.428,
     "worst_week": -3.0
    },
-   "adds_per_day": 0.36,
+   "adds_per_day": 0.35,
    "status": "reference",
    "today": []
   }
