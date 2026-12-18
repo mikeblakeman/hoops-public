@@ -1,16 +1,16 @@
 {
- "updated_ct": "2026-12-17T05:33-06:00",
+ "updated_ct": "2026-12-18T05:34-06:00",
  "control": "current",
  "active": "fill_all",
  "since": "2026-11-23",
  "rule": "A test is flagged when it has 4+ weeks of evidence (2+ live), wins 0.5+ more categories a week than the previous plan, is 90% likely to be better, not lucky, and also wins 0.5+ more a week than the plan in use.",
  "week": {
   "matchup_period": 9,
-  "days_scored": 3,
+  "days_scored": 4,
   "opponent_team_id": "6",
   "opponent": "Team 6"
  },
- "decided": "2026-12-17",
+ "decided": "2026-12-18",
  "decision_mode": "live",
  "strategies": [
   {
@@ -20,8 +20,8 @@
    "effort": "About 1 add a day",
    "is_control": true,
    "week": {
-    "cats_won": 11.0,
-    "days": 3
+    "cats_won": 10.0,
+    "days": 4
    },
    "season": {
     "weeks": 6,
@@ -32,10 +32,10 @@
     "smooth_edge": 0.0,
     "worst_week": 0.0
    },
-   "adds_per_day": 1.06,
+   "adds_per_day": 1.05,
    "status": "control",
    "today": [
-    "Add Aaron Nesmith for Jaren Jackson Jr."
+    "Add Jaren Jackson Jr. for Aaron Nesmith"
    ]
   },
   {
@@ -45,8 +45,8 @@
    "effort": "2 to 5 adds a day",
    "is_control": false,
    "week": {
-    "cats_won": 11.0,
-    "days": 3
+    "cats_won": 10.0,
+    "days": 4
    },
    "season": {
     "weeks": 6,
@@ -54,17 +54,13 @@
     "avg_cats_won": 9.58,
     "edge": 2.17,
     "confidence": 0.973,
-    "smooth_edge": 1.918,
+    "smooth_edge": 1.917,
     "worst_week": -1.0
    },
    "adds_per_day": 3.56,
    "status": "proven",
    "today": [
-    "Move Tobias Harris to IR",
-    "Add Aaron Nesmith",
-    "Add Kingston Flemings for Julian Champagnie",
-    "Add Rui Hachimura for Meleek Thomas",
-    "Add Derrick Jones Jr. for Sam Merrill"
+    "Drop Aaron Nesmith, then move Tobias Harris off IR"
    ]
   },
   {
@@ -74,8 +70,8 @@
    "effort": "1 to 3 adds a day",
    "is_control": false,
    "week": {
-    "cats_won": 11.0,
-    "days": 3
+    "cats_won": 10.0,
+    "days": 4
    },
    "season": {
     "weeks": 6,
@@ -86,13 +82,10 @@
     "smooth_edge": 1.286,
     "worst_week": -5.0
    },
-   "adds_per_day": 2.11,
+   "adds_per_day": 2.15,
    "status": "ahead",
    "today": [
-    "Add Rui Hachimura for Aaron Gordon",
-    "Add Aaron Wiggins for Grayson Allen",
-    "Add Kingston Flemings for Day'Ron Sharpe",
-    "Add Derrick Jones Jr. for Jakob Poeltl"
+    "Add Kevin Porter Jr. for Scoot Henderson"
    ]
   },
   {
@@ -102,8 +95,8 @@
    "effort": "About 2 adds a day",
    "is_control": false,
    "week": {
-    "cats_won": 11.0,
-    "days": 3
+    "cats_won": 10.0,
+    "days": 4
    },
    "season": {
     "weeks": 6,
@@ -114,13 +107,11 @@
     "smooth_edge": 0.633,
     "worst_week": -1.0
    },
-   "adds_per_day": 1.61,
+   "adds_per_day": 1.62,
    "status": "trails_active",
    "today": [
-    "Move Bones Hyland to IR",
-    "Add Rui Hachimura",
-    "Add Aaron Nesmith for Jaren Jackson Jr.",
-    "Spot B: add Jrue Holiday for Bones Hyland"
+    "Add Jaren Jackson Jr. for Aaron Nesmith",
+    "Spot B: add Kevin Porter Jr."
    ]
   },
   {
@@ -153,8 +144,8 @@
    "effort": "Under 1 add a week",
    "is_control": false,
    "week": {
-    "cats_won": 11.0,
-    "days": 3
+    "cats_won": 7.5,
+    "days": 4
    },
    "season": {
     "weeks": 6,
@@ -162,12 +153,15 @@
     "avg_cats_won": 6.83,
     "edge": -0.58,
     "confidence": 0.081,
-    "smooth_edge": -0.428,
+    "smooth_edge": -0.429,
     "worst_week": -3.0
    },
    "adds_per_day": 0.35,
    "status": "reference",
-   "today": []
+   "today": [
+    "Move Alex Caruso to IR",
+    "Add Quentin Grimes"
+   ]
   }
  ],
  "ready": null,
