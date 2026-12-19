@@ -1,8 +1,8 @@
 {
  "date": "2026-12-19",
  "kind": "morning",
- "generated_ct": "2026-12-19T15:43-06:00",
- "data_run_ct": "2026-12-19T15:42-06:00",
+ "generated_ct": "2026-12-19T16:23-06:00",
+ "data_run_ct": "2026-12-19T16:22-06:00",
  "headline": "",
  "summary": "",
  "matchup": {
@@ -275,12 +275,6 @@
   ]
  },
  "actions": [
-  {
-   "kind": "watch",
-   "text": "Plan ahead: Sun 12/20: Aaron Wiggins is expected back. Drop Sidy Cissoko, then move him off IR.",
-   "why": "ESPN blocks every add while a healthy player sits on IR. Check his status that morning; if he is still out, leave him on IR.",
-   "returns": "2026-12-20"
-  },
   {
    "kind": "watch",
    "text": "5 lineup spots empty today (only 5 of your players have games).",
@@ -692,59 +686,7 @@
   "via_ir": []
  },
  "ir_activations": [],
- "ir_returns_later": [
-  {
-   "player": {
-    "id": "4397183",
-    "name": "Aaron Wiggins",
-    "team": "ATL",
-    "pos": "SG/SF",
-    "inj": "OUT",
-    "rank": 181,
-    "line": {
-     "PTS": 12.35,
-     "REB": 3.05,
-     "AST": 1.92,
-     "STL": 0.96,
-     "BLK": 0.28,
-     "3PM": 2.35,
-     "DD": 0.0
-    },
-    "helps": [
-     "PTS",
-     "3PM",
-     "FGM"
-    ]
-   },
-   "date": "2026-12-20",
-   "drop": {
-    "id": "5081727",
-    "name": "Sidy Cissoko",
-    "team": "POR",
-    "pos": "SG",
-    "inj": "",
-    "rank": 275,
-    "line": {
-     "PTS": 6.84,
-     "REB": 3.63,
-     "AST": 1.82,
-     "STL": 0.77,
-     "BLK": 0.28,
-     "3PM": 1.27,
-     "DD": 0.0
-    },
-    "helps": [
-     "PTS",
-     "3PM",
-     "FGM"
-    ]
-   },
-   "gain": 0.361,
-   "blocked": false,
-   "options": [],
-   "short": false
-  }
- ],
+ "ir_returns_later": [],
  "week": {
   "coverage": [
    {
@@ -771,8 +713,9 @@
    {
     "date": "2026-12-20",
     "nba_games": 10,
-    "my_starters": 9,
+    "my_starters": 8,
     "my_open_slots": [
+     "UT",
      "UT"
     ],
     "my_no_slot": [],
@@ -1888,7 +1831,7 @@
    "days": 105
   },
   "n_checked": 7501,
-  "n_candidates": 1072,
+  "n_candidates": 1046,
   "protected_keepers": [
    "Anthony Davis",
    "Donovan Mitchell",
@@ -2406,19 +2349,19 @@
  ],
  "injury_notes": [
   {
-   "name": "Kawhi Leonard",
-   "status": "Out",
-   "comment": "Leonard (knee) will be sidelined until at least the All-Star break after undergoing arthroscopic surgery to address swelling, NBA reporter Marc Stein reports."
-  },
-  {
    "name": "Anthony Davis",
    "status": "Day-To-Day",
-   "comment": "Davis (back) has been ruled out for Friday's game against the Knicks."
+   "comment": "Davis (back) is questionable for Sunday's game in Brooklyn."
   },
   {
    "name": "Aaron Wiggins",
    "status": "Out",
-   "comment": "Wiggins (Achilles) won't play in Saturday's game against the Magic, Brad Rowland of the Locked On Podcast Network reports."
+   "comment": "Wiggins has been diagnosed with left Achilles tendinitis and will be re-evaluated in 10-14 days, Brad Rowland of the Locked On Podcast Network reports."
+  },
+  {
+   "name": "Kawhi Leonard",
+   "status": "Out",
+   "comment": "Leonard (knee) will be sidelined until at least the All-Star break after undergoing arthroscopic surgery to address swelling, NBA reporter Marc Stein reports."
   }
  ],
  "news": [],
@@ -2617,9 +2560,9 @@
  "prebuilt": {
   "for_date": "2026-12-19",
   "kind": "morning",
-  "built_ct": "2026-12-19T15:43-06:00",
-  "clock_ct": "2026-12-19T15:43-06:00",
-  "data_run_ct": "2026-12-19T15:42-06:00",
+  "built_ct": "2026-12-19T16:23-06:00",
+  "clock_ct": "2026-12-19T16:23-06:00",
+  "data_run_ct": "2026-12-19T16:22-06:00",
   "error": null
  }
 }
