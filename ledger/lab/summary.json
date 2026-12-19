@@ -1,16 +1,16 @@
 {
- "updated_ct": "2026-12-18T05:34-06:00",
+ "updated_ct": "2026-12-19T05:04-06:00",
  "control": "current",
  "active": "fill_all",
  "since": "2026-11-23",
  "rule": "A test is flagged when it has 4+ weeks of evidence (2+ live), wins 0.5+ more categories a week than the previous plan, is 90% likely to be better, not lucky, and also wins 0.5+ more a week than the plan in use.",
  "week": {
   "matchup_period": 9,
-  "days_scored": 4,
+  "days_scored": 5,
   "opponent_team_id": "6",
   "opponent": "Team 6"
  },
- "decided": "2026-12-18",
+ "decided": "2026-12-19",
  "decision_mode": "live",
  "strategies": [
   {
@@ -20,8 +20,8 @@
    "effort": "About 1 add a day",
    "is_control": true,
    "week": {
-    "cats_won": 10.0,
-    "days": 4
+    "cats_won": 9.0,
+    "days": 5
    },
    "season": {
     "weeks": 6,
@@ -35,7 +35,7 @@
    "adds_per_day": 1.05,
    "status": "control",
    "today": [
-    "Add Jaren Jackson Jr. for Aaron Nesmith"
+    "Add Jalen Smith for Jaren Jackson Jr."
    ]
   },
   {
@@ -45,8 +45,8 @@
    "effort": "2 to 5 adds a day",
    "is_control": false,
    "week": {
-    "cats_won": 10.0,
-    "days": 4
+    "cats_won": 9.0,
+    "days": 5
    },
    "season": {
     "weeks": 6,
@@ -57,10 +57,10 @@
     "smooth_edge": 1.917,
     "worst_week": -1.0
    },
-   "adds_per_day": 3.56,
+   "adds_per_day": 3.5,
    "status": "proven",
    "today": [
-    "Drop Aaron Nesmith, then move Tobias Harris off IR"
+    "Add Tristan da Silva for Tobias Harris"
    ]
   },
   {
@@ -70,8 +70,8 @@
    "effort": "1 to 3 adds a day",
    "is_control": false,
    "week": {
-    "cats_won": 10.0,
-    "days": 4
+    "cats_won": 7.0,
+    "days": 5
    },
    "season": {
     "weeks": 6,
@@ -82,10 +82,11 @@
     "smooth_edge": 1.286,
     "worst_week": -5.0
    },
-   "adds_per_day": 2.15,
+   "adds_per_day": 2.12,
    "status": "ahead",
    "today": [
-    "Add Kevin Porter Jr. for Scoot Henderson"
+    "Move Aaron Wiggins to IR",
+    "Add Jalen Smith"
    ]
   },
   {
@@ -95,8 +96,8 @@
    "effort": "About 2 adds a day",
    "is_control": false,
    "week": {
-    "cats_won": 10.0,
-    "days": 4
+    "cats_won": 9.0,
+    "days": 5
    },
    "season": {
     "weeks": 6,
@@ -107,11 +108,11 @@
     "smooth_edge": 0.633,
     "worst_week": -1.0
    },
-   "adds_per_day": 1.62,
+   "adds_per_day": 1.61,
    "status": "trails_active",
    "today": [
-    "Add Jaren Jackson Jr. for Aaron Nesmith",
-    "Spot B: add Kevin Porter Jr."
+    "Add Jalen Smith for Jaren Jackson Jr.",
+    "Spot B: add Tristan da Silva"
    ]
   },
   {
@@ -144,8 +145,8 @@
    "effort": "Under 1 add a week",
    "is_control": false,
    "week": {
-    "cats_won": 7.5,
-    "days": 4
+    "cats_won": 6.0,
+    "days": 5
    },
    "season": {
     "weeks": 6,
@@ -156,11 +157,10 @@
     "smooth_edge": -0.429,
     "worst_week": -3.0
    },
-   "adds_per_day": 0.35,
+   "adds_per_day": 0.36,
    "status": "reference",
    "today": [
-    "Move Alex Caruso to IR",
-    "Add Quentin Grimes"
+    "Drop Jamal Shead, then move Alex Caruso off IR"
    ]
   }
  ],
