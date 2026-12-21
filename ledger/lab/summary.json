@@ -1,16 +1,16 @@
 {
- "updated_ct": "2026-12-20T05:15-06:00",
+ "updated_ct": "2026-12-21T05:33-06:00",
  "control": "current",
  "active": "fill_all",
  "since": "2026-11-23",
  "rule": "A test is flagged when it has 4+ weeks of evidence (2+ live), wins 0.5+ more categories a week than the previous plan, is 90% likely to be better, not lucky, and also wins 0.5+ more a week than the plan in use.",
  "week": {
-  "matchup_period": 9,
-  "days_scored": 6,
-  "opponent_team_id": "6",
-  "opponent": "Team 6"
+  "matchup_period": 10,
+  "days_scored": 0,
+  "opponent_team_id": "2",
+  "opponent": "Team 2"
  },
- "decided": "2026-12-20",
+ "decided": "2026-12-21",
  "decision_mode": "live",
  "strategies": [
   {
@@ -20,13 +20,13 @@
    "effort": "About 1 add a day",
    "is_control": true,
    "week": {
-    "cats_won": 7.0,
-    "days": 6
+    "cats_won": null,
+    "days": 0
    },
    "season": {
-    "weeks": 6,
-    "live_weeks": 4,
-    "avg_cats_won": 7.42,
+    "weeks": 7,
+    "live_weeks": 5,
+    "avg_cats_won": 7.07,
     "edge": 0.0,
     "confidence": null,
     "smooth_edge": 0.0,
@@ -35,8 +35,9 @@
    "adds_per_day": 1.05,
    "status": "control",
    "today": [
-    "Move Jalen Smith to IR",
-    "Add Jaren Jackson Jr."
+    "Move Jalen Brunson to IR",
+    "Add Quentin Grimes",
+    "Add Day'Ron Sharpe for Aaron Nesmith"
    ]
   },
   {
@@ -46,22 +47,23 @@
    "effort": "2 to 5 adds a day",
    "is_control": false,
    "week": {
-    "cats_won": 9.0,
-    "days": 6
+    "cats_won": null,
+    "days": 0
    },
    "season": {
-    "weeks": 6,
-    "live_weeks": 4,
-    "avg_cats_won": 9.58,
-    "edge": 2.17,
-    "confidence": 0.973,
-    "smooth_edge": 1.917,
+    "weeks": 7,
+    "live_weeks": 5,
+    "avg_cats_won": 9.07,
+    "edge": 2.0,
+    "confidence": 0.986,
+    "smooth_edge": 1.842,
     "worst_week": -1.0
    },
-   "adds_per_day": 3.46,
+   "adds_per_day": 3.41,
    "status": "proven",
    "today": [
-    "Add De'Andre Hunter for Scoot Henderson"
+    "Move Jalen Brunson to IR",
+    "Add Grayson Allen"
    ]
   },
   {
@@ -71,23 +73,23 @@
    "effort": "1 to 3 adds a day",
    "is_control": false,
    "week": {
-    "cats_won": 7.5,
-    "days": 6
+    "cats_won": null,
+    "days": 0
    },
    "season": {
-    "weeks": 6,
-    "live_weeks": 4,
-    "avg_cats_won": 8.17,
-    "edge": 0.75,
-    "confidence": 0.876,
-    "smooth_edge": 1.286,
+    "weeks": 7,
+    "live_weeks": 5,
+    "avg_cats_won": 7.57,
+    "edge": 0.5,
+    "confidence": 0.877,
+    "smooth_edge": 1.085,
     "worst_week": -5.0
    },
-   "adds_per_day": 2.11,
+   "adds_per_day": 2.09,
    "status": "ahead",
    "today": [
-    "Move Jalen Smith to IR",
-    "Add De'Andre Hunter"
+    "Move Jalen Brunson to IR",
+    "Add Quentin Grimes"
    ]
   },
   {
@@ -97,24 +99,25 @@
    "effort": "About 2 adds a day",
    "is_control": false,
    "week": {
-    "cats_won": 9.0,
-    "days": 6
+    "cats_won": null,
+    "days": 0
    },
    "season": {
-    "weeks": 6,
-    "live_weeks": 4,
-    "avg_cats_won": 8.33,
-    "edge": 0.92,
-    "confidence": 0.923,
-    "smooth_edge": 0.633,
+    "weeks": 7,
+    "live_weeks": 5,
+    "avg_cats_won": 7.86,
+    "edge": 0.79,
+    "confidence": 0.948,
+    "smooth_edge": 0.603,
     "worst_week": -1.0
    },
-   "adds_per_day": 1.6,
+   "adds_per_day": 1.59,
    "status": "trails_active",
    "today": [
-    "Move Jalen Smith to IR",
-    "Add Jaren Jackson Jr.",
-    "Spot B: add De'Andre Hunter"
+    "Move Jalen Brunson to IR",
+    "Add Quentin Grimes",
+    "Add Day'Ron Sharpe for Aaron Nesmith",
+    "Spot B: add Ryan Rollins for Naji Marshall"
    ]
   },
   {
@@ -132,8 +135,8 @@
     "live_weeks": 2,
     "avg_cats_won": 6.25,
     "edge": -1.12,
-    "confidence": 0.097,
-    "smooth_edge": -0.845,
+    "confidence": 0.099,
+    "smooth_edge": -0.83,
     "worst_week": -3.0
    },
    "adds_per_day": 0.68,
@@ -147,23 +150,23 @@
    "effort": "Under 1 add a week",
    "is_control": false,
    "week": {
-    "cats_won": 5.0,
-    "days": 6
+    "cats_won": null,
+    "days": 0
    },
    "season": {
-    "weeks": 6,
-    "live_weeks": 4,
-    "avg_cats_won": 6.83,
-    "edge": -0.58,
-    "confidence": 0.081,
-    "smooth_edge": -0.429,
+    "weeks": 7,
+    "live_weeks": 5,
+    "avg_cats_won": 6.57,
+    "edge": -0.5,
+    "confidence": 0.068,
+    "smooth_edge": -0.383,
     "worst_week": -3.0
    },
-   "adds_per_day": 0.35,
+   "adds_per_day": 0.36,
    "status": "reference",
    "today": [
-    "Move Alex Caruso to IR",
-    "Add De'Andre Hunter"
+    "Move Jalen Brunson to IR",
+    "Add Quentin Grimes"
    ]
   }
  ],
