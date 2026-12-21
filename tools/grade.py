@@ -18,6 +18,7 @@ shrunk toward 50% until the sample is large.
 import argparse
 import csv
 import json
+import sys
 from datetime import date, timedelta
 from pathlib import Path
 
@@ -192,6 +193,35 @@ def calls_from_db(calls_dir, snap):
     tmp.unlink()
 
 
+def lineup_miss_summary(snap, through, since):
+    """Brief starters who sat on Mike's ESPN bench and played (relay/review.py lineup_misses), for the last finished
+    matchup (the Monday review's "lineup misses" line), the one in progress and the season. Never raises."""
+    try:
+        sys.path.insert(0, str(ROOT))
+        from relay import history as H
+        from relay import matchup as MU
+        from relay import review as RV
+        D = MU.Data(snap)
+        lines = H.daily_lines(snap)
+        cal = sorted(D.cal, key=lambda r: int(r["matchup_period"]))
+        out = {}
+        done = [r for r in cal if r["end"] <= through]
+        if done:
+            r = done[-1]
+            out["last_week"] = dict(RV.lineup_misses(snap, LEDGER, r["start"], r["end"], lines, D),
+                                    matchup_period=int(r["matchup_period"]))
+        cur = next((r for r in cal if r["start"] <= through < r["end"]), None)
+        if cur:
+            out["this_week"] = dict(RV.lineup_misses(snap, LEDGER, cur["start"], through, lines, D),
+                                    matchup_period=int(cur["matchup_period"]))
+        season = RV.lineup_misses(snap, LEDGER, since, through, lines, D)
+        out["season"] = {"days": season["count"], "cost": season["cost"],
+                         "dates": [d["date"] for d in season["days"]]}
+        return out
+    except Exception as e:  # noqa: BLE001
+        return {"error": f"{type(e).__name__}: {e}"}
+
+
 def main():
     ap = argparse.ArgumentParser()
     ap.add_argument("snap")
@@ -220,6 +250,7 @@ def main():
         "misses": sorted(misses, key=lambda m: -(m["value"] - m["best_add"]))[:5],
         "expert_calls_graded": len(calls),
         "sources": board,
+        "lineup_misses": lineup_miss_summary(a.snap, last_day, a.since) if last_day else None,
     }
     (LEDGER / "summary.json").write_text(json.dumps(summary, indent=1))
     for name, data in (("graded_decisions.csv", graded), ("graded_calls.csv", calls)):

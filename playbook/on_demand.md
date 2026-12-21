@@ -7,6 +7,13 @@ Follow `playbook/common.md` first.
   moves made in ESPN after the data run. `--activate NAME` = Mike moved him off IR (pair it with `--dropped` for the
   player he cut); never use `--added` for a player who was already on his roster. `python3 -I tools/ask.py -h` lists
   every option. ask.py applies the brief's IR activation on its own and says so in a note.
+  `today` also prints "Fix in ESPN": Mike's saved ESPN lineup (as of the data run) vs the brief's lineup, with the
+  players to start (and their tip times) and to bench. Lead the answer with it when it lists anyone. Morning data
+  comes before his moves, so say to check again after the adds; moves passed with --added/--dropped are applied
+  (an added player sits on the bench until he is started, as in ESPN).
+- Lineup check: before any "what should I do today" answer, check `lineup_check` in the brief doc (or ask.py
+  `today`). A brief starter on Mike's ESPN bench is the first thing to fix, ahead of adds. Never answer "no moves
+  today" while it lists anyone.
 - IR first: before any add/drop answer, check that every player in Mike's IR slots is still out. A healthy player on
   IR blocks every add in ESPN, so the answer starts with "drop X, then move him off IR" (`ir_activations` in
   brief_data.json names X). Never recommend an add ahead of an IR activation.

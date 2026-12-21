@@ -4,7 +4,8 @@ Usage (from any directory; `-I` keeps the mirror's files from shadowing Python m
   python3 -I ~/hoops/tools/ask.py ~/hoops/snapshots <command> [args] [--teams ~/teams.json]
 
 Commands
-  today            the brief's moves for today, the lineup, open slots and this week's category odds
+  today            the brief's moves for today, "Fix in ESPN" (saved ESPN lineup vs the brief's lineup), the
+                   lineup, open slots and this week's category odds
   games            NBA games on the day with tip times, plus my players and my opponent's in each
   fa               best free agents to add, ranked by expected categories gained this week
   alt NAME         NAME was taken, is out, or is the player to replace: the best replacements
@@ -422,8 +423,9 @@ def cmd_today(C, a):
             import brief as B   # tools/brief.py, the Daily Brief's own builder
             doc, _bd = B.build(C.orig_snap, "morning", C.teams or None, "daily", pending=a.pending)
             out.append("Brief's moves today (same engine as the Daily Brief page):")
-            out += [f"- {x['text']}" for x in doc.get("actions", [])] or ["- none"]
+            out += [f"- {x['text']}" for x in doc.get("actions", []) if x.get("kind") != "lineup"] or ["- none"]
             lu = doc["lineup"]
+            out += fix_in_espn(C, doc.get("lineup_check"))
             out.append(f"Lineup {day_label(iso)} after those moves:")
         except Exception as e:  # noqa: BLE001
             use_brief = False
@@ -434,6 +436,7 @@ def cmd_today(C, a):
             out.append(f"Brief's plan for {day_label(iso)}: add {step['occupant']}"
                        + (f" for {step['drop']}" if step.get("drop") else "") + " that morning (lineup below is before it).")
         lu = MU._lineup(C.D, S["mine"], S["sps"][0], lambda p: S["key_fn"](p, iso), S["O"])
+        out += fix_in_espn(C, lineup_check(C, lu, iso))
         out.append(f"Lineup {day_label(iso)}" + (" (with the changes you gave):" if C.changed else ":"))
     for p in lu["starters"]:
         g = {"opp": p.get("opp"), "tip_ct": p.get("tip"), "home_away": p.get("home_away")}
@@ -455,6 +458,55 @@ def cmd_today(C, a):
         out.append("  Out: " + ", ".join(outp))
     if lu.get("ir"):
         out.append("  IR: " + ", ".join(p["name"] for p in lu["ir"]))
+    return out
+
+
+def lineup_check(C, lu, iso):
+    """relay/lineupcheck.py on the roster ask.py is using (with --added/--dropped/--activate applied). A player
+    passed with --added sits on the bench until Mike starts him, the same as in ESPN."""
+    try:
+        from relay import lineupcheck as LC
+        saved = [r for r in C.D.roster if r["team_id"] == C.D.my_tid]
+        run = C.D.status.get("run_ct") or ""
+        data_day = run[:10] or None
+        return dict(LC.lineup_diff(C.snap, lu, iso, saved=saved, D=C.D, now=C.now, data_day=data_day),
+                    data_run_ct=run or None)
+    except Exception as e:  # noqa: BLE001  never block a quick answer
+        return {"error": f"{type(e).__name__}: {e}", "needed": False}
+
+
+def fix_in_espn(C, lc):
+    """The 'Fix in ESPN' lines: the saved ESPN lineup (as of the data run) vs the brief's lineup."""
+    if not lc:
+        return []
+    if lc.get("error"):
+        return [f"Fix in ESPN: lineup check skipped ({lc['error'].split(':')[0]})."]
+    when = ""
+    try:
+        when = " (saved lineup as of " + datetime.fromisoformat(lc["data_run_ct"]).astimezone(CT).strftime(
+            "%a %-I:%M %p") + " CT)"
+    except (KeyError, TypeError, ValueError):
+        pass
+    if not lc.get("needed"):
+        late = lc.get("too_late") or []
+        return [f"Fix in ESPN: nothing, your saved lineup matches the brief{when}."] + (
+            [f"  Already locked: {', '.join(p['name'] for p in late)}"] if late else [])
+    start = lc.get("bench_should_start") or []
+    sit = [p for p in lc.get("start_should_sit") or [] if p.get("game") and not p.get("out")]
+    idle = [p for p in lc.get("start_should_sit") or [] if not p.get("game") or p.get("out")]
+    out = [f"Fix in ESPN{when}:"]
+    if start:
+        out.append("  Start: " + ", ".join(f"{p['name']} ({tip_label(p['tip'])})" for p in start))
+    if sit or (idle and start):
+        out.append("  Bench: " + ", ".join(p["name"] + ("" if p in sit else " (no game)" if not p.get("game")
+                                                         else " (out)") for p in sit + (idle if start else [])))
+    empty = [e for e in lc.get("empty_active") or [] if e.get("why") == "empty"]
+    if empty:
+        out.append(f"  Empty active slots: {len(empty)} ({', '.join(e['slot'] for e in empty)})")
+    if lc.get("too_late"):
+        out.append("  Already locked: " + ", ".join(p["name"] for p in lc["too_late"]))
+    if C.day == C.now.date() and C.now.hour < 12:
+        out.append("  Morning data comes before your moves today: check again after your adds.")
     return out
 
 

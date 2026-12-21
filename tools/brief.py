@@ -70,7 +70,7 @@ def yesterday_doc(snap):
         import sys
         sys.path.insert(0, str(ROOT))
         from relay import review
-        return review.yesterday(snap)
+        return review.yesterday(snap, ledger=LEDGER)
     except Exception:  # noqa: BLE001
         return None
 
@@ -244,6 +244,30 @@ def returns_after(snap, day, dec):
                                      dec.get("ir", []), dec.get("activate_ids", []), dec.get("activate_drop_ids", []))
     except Exception:  # noqa: BLE001
         return []
+
+
+def lineup_check(snap, lu, day, kind, skip_ids, status, n_adds=0):
+    """Mike's saved ESPN lineup vs the lineup card (relay/lineupcheck.py, claude/engine/lineup-check-spec.md).
+    Returns (doc block, lineup action or None, next-day warning action or None). Never breaks the brief: on an error
+    the block carries `error` and no action is added."""
+    try:
+        from relay import lineupcheck as LC
+        from relay import matchup
+        D = matchup.Data(snap)
+        run = status.get("run_ct") or ""
+        try:
+            rt = datetime.fromisoformat(run).astimezone(CT)
+            data_day, when = rt.date().isoformat(), rt.strftime("%-I:%M %p")
+        except ValueError:
+            data_day, when = None, None
+        diff = LC.lineup_diff(snap, lu, day, D=D, now=datetime.now(CT), skip_ids=skip_ids, data_day=data_day)
+        act = LC.action(diff, "morning" if kind == "morning" else "prelock", when)
+        warn = LC.next_day_warning(D, day, n_adds, lu)
+        block = dict(diff, phase=kind, data_run_ct=run or None, source="rosters.csv",
+                     action=act["text"] if act else None, tomorrow=warn["text"] if warn else None)
+        return block, act, warn
+    except Exception as e:  # noqa: BLE001
+        return {"error": f"{type(e).__name__}: {e}", "needed": False}, None, None
 
 
 def _first_name(name):
@@ -876,6 +900,18 @@ def build(snap, kind="morning", teams=None, plan="daily", pending=None, _nested=
     of_first, of_last = offer_actions(doc["trades"], drop_ids)
     if of_first or of_last:
         doc["actions"] = of_first + doc["actions"] + of_last
+    # Lineup check (Dec 16 2026, Week 9): the saved ESPN lineup vs the lineup card. When they differ it is the first
+    # action (after an IR activation, which ESPN needs before anything else; a trade offer follows it), and the
+    # headline says so: the brief must never read "No moves today" while Mike's stars sit on his bench.
+    lc, lc_act, lc_warn = lineup_check(snap, lu, bd["date"], kind,
+                                       [*drop_ids, *ir_ids, *act_drop_ids], status, len(add_ids))
+    doc["lineup_check"] = lc
+    if lc_act:
+        acts = [a for a in doc["actions"] if a.get("activate")]
+        doc["actions"] = acts + [lc_act] + [a for a in doc["actions"] if not a.get("activate")]
+        doc["headline"] = lc_act["text"]
+    if lc_warn:
+        doc["actions"].append(lc_warn)
     doc["matchup"]["trend"] = trend_doc(bd)
     doc["lab"] = lab
     # ids behind the lineup card, so tools/prebuild.py can rebuild the card for an alternative add

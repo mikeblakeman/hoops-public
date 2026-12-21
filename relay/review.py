@@ -46,8 +46,9 @@ def _r(x, c):
     return None if x is None else (round(x, 3) if "%" in c else round(x, 1))
 
 
-def _best_lineup(D, rows, proj, sp, day):
-    """Expected component sums from the best lineup the roster could field that day."""
+def _best_lineup(D, rows, proj, sp, day, ids=None):
+    """Expected component sums from the best lineup the roster could field that day. ids: a list that receives
+    the starters' player ids."""
     players = []
     for r in rows:
         if r.get("slot") == "IR":
@@ -62,11 +63,182 @@ def _best_lineup(D, rows, proj, sp, day):
             p["line"] = {k: proj[r["player_id"]].get(k, 0.0) for k in H.PROJ_KEYS}
         players.append(p)
     st, _, _ = MU.assign(players, D.slots, lambda p: p["value"])
+    if ids is not None:
+        ids.extend(str(p["id"]) for p, _ in st)
     comp = [{k: p["line"][k] * p["avail"] for k in p["line"]} for p, _ in st]
     return _sum(comp), len(st)
 
 
-def yesterday(snap, day=None):
+COST = ["PTS", "REB", "AST", "3PM", "STL", "BLK"]
+COST_ALL = COST + ["FGM", "FTM", "DD"]
+
+
+def brief_starters(ledger, day):
+    """The brief's starters for `day` from the decision ledger (ledger/decisions.csv rec `start`): the pre-lock
+    build if it was logged, else the morning one. (None, None) when the ledger has neither."""
+    if not ledger:
+        return None, None
+    recs = [r for r in H.rows(Path(ledger) / "decisions.csv") if r.get("date") == day and r.get("rec") == "start"]
+    for kind in ("prelock", "morning"):
+        ids = [r["player_id"] for r in recs if r.get("kind") == kind]
+        if ids:
+            return ids, kind
+    return None, None
+
+
+def cost_text(cost):
+    """'Bench cost: about 50 PTS, 20 REB, 20 AST' from a category dict (only counts of 1 or more)."""
+    parts = [f"{round(cost[k])} {k}" for k in COST if round(cost.get(k, 0)) >= 1]
+    return ("Bench cost: about " + ", ".join(parts)) if parts else ""
+
+
+MATCH = ["PTS", "REB", "AST", "STL", "BLK", "3PM", "FGM", "FGA", "FTM", "FTA"]
+
+
+def _counted(played, official, saved_active):
+    """Which of Mike's players ESPN counted that day: the set of players who played whose lines add up to his
+    official daily totals, closest to the saved lineup. Mike can change his lineup after the last data run (Dec 16:
+    he moved Brunson, Zion and LaVine in after the 5:30 PM run), so the saved lineup alone overstates a miss.
+    None when no set matches (or there are too many players to search)."""
+    ids = sorted(played)
+    if len(ids) > 16:
+        return None
+    best = None
+    for mask in range(1 << len(ids)):
+        tot = dict.fromkeys(MATCH, 0.0)
+        pick = [ids[i] for i in range(len(ids)) if mask >> i & 1]
+        for pid in pick:
+            for k in MATCH:
+                tot[k] += played[pid].get(k, 0.0)
+        if all(abs(tot[k] - official.get(k, 0.0)) < 0.5 for k in MATCH):
+            moved = len(set(pick) ^ (saved_active & set(ids)))
+            if best is None or moved < best[0]:
+                best = (moved, set(pick))
+    return best[1] if best else None
+
+
+def bench_misses(day_lines, my_rows, starters, n_slots, official=None):
+    """Brief starters who sat on Mike's ESPN bench and played (claude/engine/lineup-check-spec.md item 6).
+
+    day_lines: {player_id: actual line} for the day. my_rows: Mike's last saved lineup that day
+    (history/lineups/<day>.csv). starters: the brief's starter ids. official: Mike's official ESPN totals for the
+    day (components); with them the cost is exact: what the brief's starters scored minus what ESPN counted, and
+    the missed players are found from the totals, not from the saved lineup (which can be older than the tips).
+    Without them: the missed players are the brief starters on the saved bench who played, minus the lowest-scoring
+    active players they would have replaced (empty slots and players with no stat line cost nothing to fill).
+    Returns None when no brief starter sat and played, else {players, displaced, cost, text, exact}."""
+    st = {str(i) for i in starters or ()}
+    rows = [r for r in my_rows if r.get("slot") != "IR"]
+    name = {str(r["player_id"]): r.get("name", "") for r in rows}
+    played = {str(r["player_id"]): day_lines[str(r["player_id"])] for r in rows if day_lines.get(str(r["player_id"]))}
+    saved_active = {str(r["player_id"]) for r in rows if r.get("slot") not in OFF}
+    if official and played and not any(official.get(k) for k in MATCH):
+        official = None   # a scoreboard saved before ESPN processed the day (Dec 15 2026 read 0): not usable
+    counted = _counted(played, official, saved_active) if official else None
+    if counted is not None:
+        misses = [pid for pid in played if pid in st and pid not in counted]
+        if not misses:
+            return None
+        brief = [pid for pid in played if pid in st]
+        cost = {k: sum(played[p].get(k, 0.0) for p in brief) - official.get(k, 0.0) for k in COST_ALL}
+        displaced = [pid for pid in counted if pid not in st]
+    else:
+        misses = [str(r["player_id"]) for r in rows if r.get("slot") == "BE" and str(r["player_id"]) in st
+                  and str(r["player_id"]) in played]
+        if not misses:
+            return None
+        active = [r for r in rows if r.get("slot") not in OFF]
+        free = max(0, n_slots - len(active)) + sum(1 for r in active if str(r["player_id"]) not in played)
+        sit = sorted([str(r["player_id"]) for r in active if str(r["player_id"]) in played
+                      and str(r["player_id"]) not in st], key=lambda p: played[p]["PTS"])
+        displaced = sit[:max(0, len(misses) - free)]
+        cost = {k: sum(played[p].get(k, 0.0) for p in misses) - sum(played[p].get(k, 0.0) for p in displaced)
+                for k in COST_ALL}
+    cost = {k: round(v, 1) for k, v in cost.items()}
+    return {"players": [{"name": name[p], "act": {k: round(played[p][k]) for k in SHOW}} for p in misses],
+            "displaced": [name[p] for p in displaced], "cost": cost, "text": cost_text(cost),
+            "exact": counted is not None}
+
+
+def official_day(D, snap, day, me=None):
+    """Mike's official ESPN component totals for `day` (scoreboard after minus before), or None."""
+    me = me or D.my_tid
+    d0 = date.fromisoformat(day)
+    mp, _, row = MU.current_period(D, d0)
+    if not row or row["end"] == day:
+        return None if not row else _official_last_day(D, snap, day, row, me)
+    after = H.load_scores(snap, (d0 + timedelta(days=1)).isoformat())
+    before = H.load_scores(snap, day)
+    first = row["start"] == day
+    if after is None or (before is None and not first):
+        return None
+    return {k: _from_board(after.get(me)).get(k, 0) - (0 if first else _from_board((before or {}).get(me))[k])
+            for k in SID}
+
+
+def _official_last_day(D, snap, day, row, me):
+    """The last day of a matchup: ESPN's final for the period minus the scoreboard entering the day."""
+    try:
+        fin = H.load_final(snap, row["matchup_period"])
+    except Exception:  # noqa: BLE001
+        return None
+    before = H.load_scores(snap, day)
+    if not fin or before is None:
+        return None
+    end = fin.get(str(me))
+    if not isinstance(end, dict):
+        return None
+    return {k: _from_board(end).get(k, 0) - _from_board(before.get(me))[k] for k in SID}
+
+
+def lineup_misses(snap, ledger, start, end, lines=None, D=None):
+    """Every day in [start, end] where a brief starter sat on Mike's bench and played (the Monday review's
+    "lineup misses" line). Uses the ledger's logged starters; days without them are skipped.
+    Returns {start, end, days: [{date, names, cost, text}], count, cost, text}."""
+    snap = Path(snap)
+    lines = H.daily_lines(snap) if lines is None else lines
+    D = D or MU.Data(snap)
+    days, total, maybe = [], {k: 0.0 for k in COST_ALL}, []
+    for day in sorted(d for d in lines if start <= d <= end):
+        ids, _kind = brief_starters(ledger, day)
+        if not ids:
+            continue
+        my_rows = [r for r in H.rows(snap / "history" / "lineups" / f"{day}.csv") if r["team_id"] == D.my_tid]
+        if not my_rows:
+            continue
+        try:
+            off = official_day(D, snap, day)
+        except Exception:  # noqa: BLE001
+            off = None
+        m = bench_misses(lines[day], my_rows, ids, len(D.slots), off)
+        if not m:
+            continue
+        row = {"date": day, "names": [p["name"] for p in m["players"]], "cost": m["cost"], "text": m["text"],
+               "exact": m["exact"]}
+        if not m["exact"]:
+            maybe.append(row)   # only the last saved lineup says so; Mike may have fixed it before the tips
+            continue
+        for k in COST_ALL:
+            total[k] += m["cost"][k]
+        days.append(row)
+    total = {k: round(v, 1) for k, v in total.items()}
+    dow = lambda d: date.fromisoformat(d).strftime("%a %-m/%-d")  # noqa: E731
+    if days:
+        text = (f"Lineup misses: {len(days)} day{'s' if len(days) != 1 else ''} "
+                f"({', '.join(dow(d['date']) for d in days)}) with brief starters on your bench who played. "
+                f"{cost_text(total).replace('Bench cost', 'Cost')}.")
+    else:
+        text = "Lineup misses: none found. Every brief starter who played counted in ESPN."
+    if maybe:
+        text += (f" Not checkable from ESPN's daily totals: {', '.join(dow(d['date']) for d in maybe)} (the last saved "
+                 "lineup had brief starters on the bench).")
+    return {"start": start, "end": end, "days": days, "unchecked": maybe, "count": len(days), "cost": total,
+            "text": text}
+
+
+def yesterday(snap, day=None, ledger=None):
+    """ledger: decision ledger directory. The bench-cost line compares the saved lineup with the brief's logged
+    starters for the day; without a ledger it uses the best lineup the model could field."""
     snap = Path(snap)
     lines = H.daily_lines(snap)
     if not lines:
@@ -104,7 +276,8 @@ def yesterday(snap, day=None):
     approx_opp = opp not in have
     my_rows = [r for r in lrows if r["team_id"] == D.my_tid] or [r for r in D.roster if r["team_id"] == D.my_tid]
     op_rows = [r for r in lrows if r["team_id"] == opp] or [r for r in D.roster if r["team_id"] == opp]
-    pe, n_me = _best_lineup(D, my_rows, proj, sp, day)
+    model_ids = []
+    pe, n_me = _best_lineup(D, my_rows, proj, sp, day, model_ids)
     oe, n_op = _best_lineup(D, op_rows, proj, sp, day)
     pe, oe, pa, oa = _totals(pe), _totals(oe), _totals(me_act), _totals(op_act)
     cats, pw, aw = [], 0, 0
@@ -144,6 +317,20 @@ def yesterday(snap, day=None):
     if bench:
         top = max(bench, key=lambda p: p["act"]["PTS"])
         notes.append(f"On your bench and played: {top['name']} ({top['act']['PTS']} PTS).")
+    # bench cost: brief starters who sat on the ESPN bench and played (lineup-check-spec.md item 6)
+    ids, src = brief_starters(ledger, day)
+    if not ids and lrows:
+        ids, src = model_ids, "model"
+    bc = bench_misses(lines[day], [r for r in lrows if r["team_id"] == D.my_tid], ids, len(D.slots),
+                      me_act) if ids else None
+    if bc:
+        who = "brief" if src != "model" else "best lineup"
+        notes.append(f"{bc['text']} ({', '.join(p['name'] for p in bc['players'])} sat on your bench and played; "
+                     f"the {who} started {'him' if len(bc['players']) == 1 else 'them'})"
+                     + ("." if bc["exact"] else ". Estimate from the last saved lineup: ESPN's daily totals could not "
+                        "confirm it, so a late lineup change may not show."))
+        bc["source"] = src
     return {"date": day, "opponent_team_id": opp, "projection_exact": exact, "approx_opp_lineup": approx_opp,
             "starters_projected": [n_me, n_op], "cats": cats, "proj_cats_won": pw, "act_cats_won": aw,
-            "matched": sum(1 for x in cats if x["matched"]), "players": players, "notes": notes}
+            "matched": sum(1 for x in cats if x["matched"]), "players": players, "notes": notes,
+            "bench_cost": bc}

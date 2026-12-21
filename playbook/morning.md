@@ -37,6 +37,14 @@ Follow `playbook/common.md` first.
    `next_week_gain` and `replaces` (the page reads them; on Oct 25 a bare `changed: true` printed "add () on
    Invalid Date" and "NaN"). Do not mention
    the card on other days; `next_opponent` is null then.
+1d. Lineup check (since 2026-12-21): `lineup_check` compares Mike's saved ESPN lineup (this morning's data, before
+   his moves) with the lineup card. ESPN keeps a lineup from day to day, so after a light night of streamer adds the
+   stars start the next day on the bench (Dec 16: AD, Trae Young and Darius Garland sat; about 58 points lost).
+   When `lineup_check.needed` is true, brief.py already put the action "After today's adds, make sure your ESPN lineup
+   is set: start ...; bench ..." first (right after any IR activation) and set `headline` to it. Keep both. Never
+   write "No moves today" (or "nothing to do") in the headline or summary while it is needed; the summary says to
+   set the lineup. An action with `lineup_warning` ("Tomorrow (N games): your stars will start on the bench after
+   today's adds") stays as written; mention it in the summary. Do not edit `lineup_check`.
 2. News check (about 5 searches): late injury, rest and lineup news for the user's players with games today, the
    top recommended pickups (today's planned add and the next day's), and the opponent's key players. If a planned
    player is hurt or his minutes are cut, use one of the step's `alternatives` (or hold the current streamer) and say
@@ -82,6 +90,8 @@ Follow `playbook/common.md` first.
      they are urgent.
    - `news`: `[{player, text, source, url}]`, only items that affect a decision.
    - `notes`: keep any line that starts with "Data warning" (the data run behind the brief is old); say so in the summary too.
+   - The `yesterday` card's notes can include "Bench cost: about N PTS, ..." (brief starters who sat on Mike's bench
+     and played). Keep it; mention it in the summary when it is there.
 4b. Strategy lab: `out/brief.json` already has `lab` from the data job, and `strategy` says which strategy the actions
    follow (`relay/strategy.json`, Mike approves every switch). If `lab.ready` is set, brief.py already put the "Ready
    to switch" action at the top; mention it in the summary. If `lab.switch_back` is set, the "Switch back?" action is
@@ -99,8 +109,11 @@ Follow `playbook/common.md` first.
      `start` = the call's date, `horizon_days` = its horizon) and applying the rule in
      `prebuilt/call_values_meta.json`; then build `sources` per source: `n`, `hits`, `shrunk_rate`, `trust`.
      A small script you write yourself for this is fine; do not run `tools/grade.py` in a scheduled run.
+   - Lineup misses: `ledger/summary.json` `lineup_misses.last_week.text` (brief starters who sat on Mike's ESPN
+     bench and played, and what it cost). Copy it as `weekly.lineup_misses`, word for word. If
+     `lineup_misses.season.days` is 2 or more, one lesson names it as a repeat.
    - Fill `weekly`: `result` (last matchup's category score), `add_win_rate`, `adds_graded`, `misses`, `sources`,
-     and 1 to 3 `lessons` (patterns only, never one-off outcomes). Append one line summarizing the week to the
+     `lineup_misses`, and 1 to 3 `lessons` (patterns only, never one-off outcomes). Append one line summarizing the week to the
      project doc `claude/log/decisions.md`.
 6. Publish: ArtifactData batch on the brief page: set `brief/latest` and set `briefs/<date>-morning` from
    `~/out/morning.json` (read `brief/latest` first to get its version for `if_version`). The extra keys
