@@ -203,8 +203,8 @@ def next_day_warning(D, day, n_adds, today_lineup=None, slate=None):
     first = tip_label(tips[0]) if tips else None
     idle = [p for p in (today_lineup or {}).get("no_game") or [] if p.get("why") != "out"]
     stars = [p for p in sorted(idle, key=lambda p: p.get("rank") or 999) if sp1 and (sp1, p.get("team")) in D.games]
-    # Dec 22 2026: 3 games, then 15. The streamers went in the day before, so today's adds were 0 and the warning
-    # stayed silent with seven stars on the bench. Count the benched players too, whenever the streamers were added.
+    # Dec 22 2026: 3 games, then 15. The 7:00 AM build warned (7 adds to make). Once Mike made them, later builds had
+    # 0 adds left and dropped the warning with seven stars off the active slots. So count the benched players too.
     slot = {str(r["player_id"]): r.get("slot") or "BE" for r in D.roster if str(r["team_id"]) == str(D.my_tid)}
     benched = [p for p in stars if slot.get(str(p.get("id"))) in OFF]
     if n_adds < NEXT_DAY_MIN_ADDS and len(benched) < NEXT_DAY_MIN_BENCHED:
