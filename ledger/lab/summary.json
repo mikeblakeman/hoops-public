@@ -1,16 +1,16 @@
 {
- "updated_ct": "2026-12-21T05:33-06:00",
+ "updated_ct": "2026-12-22T05:33-06:00",
  "control": "current",
  "active": "fill_all",
  "since": "2026-11-23",
  "rule": "A test is flagged when it has 4+ weeks of evidence (2+ live), wins 0.5+ more categories a week than the previous plan, is 90% likely to be better, not lucky, and also wins 0.5+ more a week than the plan in use.",
  "week": {
   "matchup_period": 10,
-  "days_scored": 0,
+  "days_scored": 1,
   "opponent_team_id": "2",
   "opponent": "Team 2"
  },
- "decided": "2026-12-21",
+ "decided": "2026-12-22",
  "decision_mode": "live",
  "strategies": [
   {
@@ -20,8 +20,8 @@
    "effort": "About 1 add a day",
    "is_control": true,
    "week": {
-    "cats_won": null,
-    "days": 0
+    "cats_won": 4.5,
+    "days": 1
    },
    "season": {
     "weeks": 7,
@@ -32,12 +32,14 @@
     "smooth_edge": 0.0,
     "worst_week": 0.0
    },
-   "adds_per_day": 1.05,
+   "adds_per_day": 1.07,
    "status": "control",
    "today": [
-    "Move Jalen Brunson to IR",
-    "Add Quentin Grimes",
-    "Add Day'Ron Sharpe for Aaron Nesmith"
+    "Move Victor Wembanyama to IR",
+    "Move Darius Garland to IR",
+    "Move Day'Ron Sharpe to IR",
+    "Add Jakob Poeltl",
+    "Add Paul Reed for Day'Ron Sharpe"
    ]
   },
   {
@@ -47,8 +49,8 @@
    "effort": "2 to 5 adds a day",
    "is_control": false,
    "week": {
-    "cats_won": null,
-    "days": 0
+    "cats_won": 7.5,
+    "days": 1
    },
    "season": {
     "weeks": 7,
@@ -59,11 +61,16 @@
     "smooth_edge": 1.842,
     "worst_week": -1.0
    },
-   "adds_per_day": 3.41,
+   "adds_per_day": 3.37,
    "status": "proven",
    "today": [
-    "Move Jalen Brunson to IR",
-    "Add Grayson Allen"
+    "Move Victor Wembanyama to IR",
+    "Add Paul Reed",
+    "Add Isaiah Joe for De'Andre Hunter",
+    "Add Charles Bassey for Cameron Johnson",
+    "Add Ja'Kobe Walter for Aaron Nesmith",
+    "Add Zaccharie Risacher for Kevin Porter Jr.",
+    "Add Brandon Williams for Grayson Allen"
    ]
   },
   {
@@ -73,8 +80,8 @@
    "effort": "1 to 3 adds a day",
    "is_control": false,
    "week": {
-    "cats_won": null,
-    "days": 0
+    "cats_won": 5.0,
+    "days": 1
    },
    "season": {
     "weeks": 7,
@@ -85,11 +92,13 @@
     "smooth_edge": 1.085,
     "worst_week": -5.0
    },
-   "adds_per_day": 2.09,
+   "adds_per_day": 2.07,
    "status": "ahead",
    "today": [
-    "Move Jalen Brunson to IR",
-    "Add Quentin Grimes"
+    "Move Victor Wembanyama to IR",
+    "Add Paul Reed",
+    "Add Jakob Poeltl for De'Andre Hunter",
+    "Add Brandon Williams for Cameron Johnson"
    ]
   },
   {
@@ -99,8 +108,8 @@
    "effort": "About 2 adds a day",
    "is_control": false,
    "week": {
-    "cats_won": null,
-    "days": 0
+    "cats_won": 5.5,
+    "days": 1
    },
    "season": {
     "weeks": 7,
@@ -111,13 +120,14 @@
     "smooth_edge": 0.603,
     "worst_week": -1.0
    },
-   "adds_per_day": 1.59,
+   "adds_per_day": 1.61,
    "status": "trails_active",
    "today": [
-    "Move Jalen Brunson to IR",
-    "Add Quentin Grimes",
-    "Add Day'Ron Sharpe for Aaron Nesmith",
-    "Spot B: add Ryan Rollins for Naji Marshall"
+    "Move Victor Wembanyama to IR",
+    "Move Darius Garland to IR",
+    "Move Day'Ron Sharpe to IR",
+    "Add Paul Reed",
+    "Spot B: add Jakob Poeltl for Ryan Rollins"
    ]
   },
   {
@@ -150,23 +160,24 @@
    "effort": "Under 1 add a week",
    "is_control": false,
    "week": {
-    "cats_won": null,
-    "days": 0
+    "cats_won": 5.0,
+    "days": 1
    },
    "season": {
     "weeks": 7,
     "live_weeks": 5,
     "avg_cats_won": 6.57,
     "edge": -0.5,
-    "confidence": 0.068,
+    "confidence": 0.067,
     "smooth_edge": -0.383,
     "worst_week": -3.0
    },
-   "adds_per_day": 0.36,
+   "adds_per_day": 0.37,
    "status": "reference",
    "today": [
-    "Move Jalen Brunson to IR",
-    "Add Quentin Grimes"
+    "Move Victor Wembanyama to IR",
+    "Move Darius Garland to IR",
+    "Add Paul Reed"
    ]
   }
  ],
