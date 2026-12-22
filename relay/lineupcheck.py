@@ -21,6 +21,7 @@ OFF = {"BE", "IR"}
 LIGHT_MAX_GAMES = 6      # a day with this many NBA games or fewer is a light day (fill_all adds streamers)
 HEAVY_MIN_GAMES = 9      # a day with this many games or more is a heavy day (the stars play)
 NEXT_DAY_MIN_ADDS = 3    # adds on a light day that put streamers into the active slots
+NEXT_DAY_MIN_BENCHED = 3 # or: this many players idle today, off the active slots in ESPN, who play tomorrow
 
 
 def _rows(p):
@@ -191,8 +192,6 @@ def next_day_warning(D, day, n_adds, today_lineup=None, slate=None):
     streamers sit in the active slots, ESPN keeps that lineup, and the stars start tomorrow on the bench.
     slate: {ISO date: NBA games} (default: daily_slate.csv). Returns None when it does not apply."""
     from datetime import date as _date, timedelta
-    if n_adds < NEXT_DAY_MIN_ADDS:
-        return None
     if slate is None:
         slate = {r["date_ct"]: int(r.get("games") or 0) for r in _rows(Path(D.snap) / "daily_slate.csv")}
     tom = (_date.fromisoformat(day) + timedelta(days=1)).isoformat()
@@ -203,13 +202,18 @@ def next_day_warning(D, day, n_adds, today_lineup=None, slate=None):
     tips = sorted(g["tip_ct"] for (s, _t), g in D.games.items() if s == sp1 and g.get("tip_ct"))
     first = tip_label(tips[0]) if tips else None
     idle = [p for p in (today_lineup or {}).get("no_game") or [] if p.get("why") != "out"]
-    stars = [p for p in sorted(idle, key=lambda p: p.get("rank") or 999)
-             if sp1 and (sp1, p.get("team")) in D.games][:6]
-    text = (f"Tomorrow ({g1} games): your stars will start on the bench after today's adds. Reset the lineup before "
-            f"the {first} tip." if first else
-            f"Tomorrow ({g1} games): your stars will start on the bench after today's adds. Reset the lineup before "
-            "the first tip.")
-    why = (f"Today has {g0} games, so today's {n_adds} adds go into your active slots, and ESPN keeps that lineup "
-           "tomorrow. " + (f"Move {_names(stars)} back into the lineup (no game today, a game tomorrow). " if stars
-                           else "") + "Tomorrow's brief leads with the lineup check if they are still benched.")
+    stars = [p for p in sorted(idle, key=lambda p: p.get("rank") or 999) if sp1 and (sp1, p.get("team")) in D.games]
+    # Dec 22 2026: 3 games, then 15. The streamers went in the day before, so today's adds were 0 and the warning
+    # stayed silent with seven stars on the bench. Count the benched players too, whenever the streamers were added.
+    slot = {str(r["player_id"]): r.get("slot") or "BE" for r in D.roster if str(r["team_id"]) == str(D.my_tid)}
+    benched = [p for p in stars if slot.get(str(p.get("id"))) in OFF]
+    if n_adds < NEXT_DAY_MIN_ADDS and len(benched) < NEXT_DAY_MIN_BENCHED:
+        return None
+    named = (stars if n_adds >= NEXT_DAY_MIN_ADDS else benched)[:7]
+    cause = "after today's adds" if n_adds >= NEXT_DAY_MIN_ADDS else "unless you move them"
+    text = (f"Tomorrow ({g1} games): your stars will start on the bench {cause}. Reset the lineup before "
+            f"the {first or 'first'} tip.")
+    why = (f"Today has {g0} games, so free-agent adds fill your active slots, and ESPN keeps that lineup tomorrow. "
+           + (f"Move {_names(named)} back into the lineup (no game today, a game tomorrow). " if named else "")
+           + "Tomorrow's brief leads with the lineup check if they are still benched.")
     return {"kind": "watch", "text": text, "why": why, "lineup_warning": True, "for_date": tom}
