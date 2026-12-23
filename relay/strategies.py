@@ -375,13 +375,85 @@ def decide(sid, ctx, roster, protected, day):
 
 
 # ------------------------------------------------------------------ the real team (Phase 3)
-def protected_set(snap, D, rows):
-    """Keepers (draft_picks.csv keeper flags, my team) plus the 10 highest vorp_season players on the roster."""
+def protected_set(snap, D, rows, day=None):
+    """Keepers (draft_picks.csv keeper flags, my team) plus the 10 highest vorp_season players on the roster.
+    day: passed for Mike's real team only. In the championship week, once he approved the rule
+    (relay/final_week.json), it is that file's `protect` list, or keepers plus the top 4 when the list is empty.
+    Paper teams never pass it, so the lab is unchanged."""
     keepers = {r["player_id"] for r in MU._rows(Path(snap) / "draft_picks.csv")
                if r.get("keeper") == "True" and str(r.get("team_id")) == D.my_tid}
     ids = [str(r["player_id"]) for r in rows]
-    top = sorted(ids, key=lambda i: -MU._num((D.vals.get(i) or {}).get("vorp_season"), -999))[:MV.FILL_PROTECT_TOP]
+    n = MV.FILL_PROTECT_TOP
+    if day is not None and MV.final_week_on(day):
+        listed = set(MV.load_final_week()["protect"]) & set(ids)
+        if listed:
+            return sorted(listed)
+        n = MV.FINAL_PROTECT_TOP
+    top = sorted(ids, key=lambda i: -MU._num((D.vals.get(i) or {}).get("vorp_season"), -999))[:n]
     return sorted((keepers & set(ids)) | set(top))
+
+
+def final_week_upgrades(ctx, protected, out, most=6):
+    """Championship week, after the fills: swap an unprotected player for a free agent whenever tonight's lineup gets
+    clearly better (5% of an average starter's matchup value). Never touches a player or a free agent whose game has
+    tipped, and never breaks ESPN's position cap. Returns `out` with the extra pairs and `upgrades` (add ids)."""
+    from .lineupcheck import CT, tipped
+    D, c = ctx.data(), ctx.context()
+    if not c or not c["sps"]:
+        return out
+    sp0, key, now, iso = c["sps"][0], c["key"], MU.datetime.now(CT), D.sp_dates.get(c["sps"][0], "")
+    locked = {str(r["player_id"]) for r in MU._rows(Path(ctx.snap) / "rosters.csv")
+              if str(r.get("team_id")) == str(D.my_tid) and str(r.get("lineup_locked")).lower() == "true"}
+
+    def started(p):
+        return tipped(iso, (D.games.get((sp0, p["team"])) or {}).get("tip_ct") or "", now)
+
+    def playing(ps):
+        return [p for p in ps if p["slot"] != "IR" and p["avail"] > 0 and MU.plays(D, p, sp0)]
+
+    def worth(ps):
+        return sum(key(p) for p, _ in MU.assign(playing(ps), D.slots, key, True)[0])
+
+    ir, gone = set(out["ir"]), set(out["drops"])
+    roster = [dict(p, slot="IR") if _id(p) in ir else p for p in c["mine"] if _id(p) not in gone]
+    roster += [MU.make_player(D, i) for i in out["adds"]]
+    start = {_id(p) for p in c["mine"]}       # never re-add a player dropped this morning
+    pool = sorted([p for p in free_agents(D) if p["avail"] > 0 and MU.plays(D, p, sp0) and not started(p)
+                   and _id(p) not in start], key=key, reverse=True)[:30]
+    pairs, backups = [list(x) for x in out["pairs"]], dict(out.get("backups") or {})
+    ups, notes, base = [], list(out["notes"]), worth(roster)
+    for _ in range(most):
+        ids = [_id(p) for p in roster]
+        scored = []
+        for d in churnable(roster, protected):
+            if _id(d) in locked or (MU.plays(D, d, sp0) and started(d)):
+                continue
+            rest, after = [p for p in roster if p is not d], [i for i in ids if i != _id(d)]
+            for x in pool:
+                if _id(x) not in ids and not MU.cap_problems(D, ids, after + [_id(x)]):
+                    scored.append((worth(rest + [x]) - base, x, d))
+        scored.sort(key=lambda t: -t[0])
+        if not scored or scored[0][0] <= max(0.05 * base / 10, 1e-6):
+            break
+        gain, x, d = scored[0]
+        base += gain
+        roster = [p for p in roster if p is not d] + [x]
+        mine = next((p for p in pairs if p[0] == _id(d)), None)
+        if mine:                              # better than an add made above: replace that add
+            backups.pop(mine[0], None)
+            ups = [u for u in ups if u != mine[0]]
+            mine[0] = _id(x)
+        else:
+            pairs.append([_id(x), _id(d)])
+        ups.append(_id(x))
+        backups[_id(x)] = [_id(y) for g, y, e in scored[1:] if e is d and g > 0]
+        notes.append(f"upgrade {d['name']} to {x['name']}")
+    used = {a for a, _ in pairs}
+    for a, _d in pairs:
+        backups[a] = [b for b in backups.get(a, []) if b not in used][:BACKUPS]
+        used |= set(backups[a])
+    return dict(out, pairs=pairs, adds=[a for a, _ in pairs], drops=[d for _, d in pairs if d], backups=backups,
+                upgrades=ups, notes=notes)
 
 
 def real_rows(D):
@@ -404,7 +476,7 @@ def real_decision(snap, day, sid):
     Returns the decision plus readable `moves` ({add, drop}), `ir_players` and `bench_players`."""
     D = MU.Data(snap)
     rows = real_rows(D)
-    protected = set(protected_set(snap, D, rows))
+    protected = set(protected_set(snap, D, rows, day))
     # healthy players on IR come off it first, by the brief's rule (relay.matchup.plan_activations)
     acts, D_act, _c = MU.plan_activations(D, snap, day, None, protected)
     am = MV.activation_moves({"ir_activations": acts})
@@ -418,6 +490,9 @@ def real_decision(snap, day, sid):
         state["stacked"] = mp
     ctx = Ctx(snap, day, rows, state=state)
     out = decide(sid, ctx, rows, protected, day)
+    final = MV.final_week_on(day, sid)
+    if final:
+        out = final_week_upgrades(ctx, protected, out)
     if am["blocked"]:     # ESPN refuses every add while a healthy player sits on IR
         out = dict(out, adds=[], drops=[], pairs=[], notes=out["notes"] + ["adds blocked until the IR activation"])
     out.update(activations=am["activations"], activate_ids=am["activate_ids"], activate_drop_ids=am["drop_ids"])
@@ -431,8 +506,10 @@ def real_decision(snap, day, sid):
             {"id": str(pid), "name": str(pid), "team": "", "pos": ""}
 
     bk = out.get("backups") or {}
-    out["moves"] = [{"add": info(a), "drop": info(d), "backups": [info(b) for b in bk.get(str(a), [])]}
-                    for a, d in out.get("pairs", [])]
+    ups = set(out.get("upgrades") or [])
+    out["moves"] = [{"add": info(a), "drop": info(d), "backups": [info(b) for b in bk.get(str(a), [])],
+                     "upgrade": str(a) in ups} for a, d in out.get("pairs", [])]
+    out["final_week"] = {"protected": [info(i) for i in sorted(protected)]} if final else None
     out["ir_players"] = [info(i) for i in out["ir"]]
     out["bench_players"] = [info(i) for i in out["bench"]]
     out["strategy"] = sid

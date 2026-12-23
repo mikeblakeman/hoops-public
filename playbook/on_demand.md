@@ -45,3 +45,8 @@ Follow `playbook/common.md` first.
   "previous": "<old active>"}`, run `python -m unittest discover -s tests -t .`, push, confirm the next data run is
   green and that `python tools/brief.py snapshots out/brief.json --no-log` shows `strategy.followed == "<id>"`, then
   log the switch in `claude/log/decisions.md` with the evidence. "Switch back" is the same edit with the ids swapped.
+- "Turn on championship week" from Mike: only he approves it. Ask for his 2028 keepers if he did not name them, and
+  check he is in the final. In hoops-relay set `relay/final_week.json` `enabled` true, `approved_by` "Mike" and
+  `protect` to those players' ESPN ids (valuations.csv), plus anyone on his roster ESPN lists as undroppable. Run the
+  tests, push, confirm the brief's note "Championship week rule is on", and log it. `enabled` false turns it off.
+  Warn him that a dropped player can be added by his opponent.

@@ -16,6 +16,10 @@ FILL_STRATEGIES = {"fill_all"}
 FILL_PROTECT_TOP = 10
 STRATEGY_FILE = Path(__file__).with_name("strategy.json")
 DEFAULT_STRATEGY = "current"
+# Championship week rule (claude/engine/strategy-replay-2026-12-22.md): in the season's last week a dropped player has
+# no future cost, so protect only a few and upgrade weak starters. Off until Mike approves it (final_week.json).
+FINAL_WEEK_FILE = Path(__file__).with_name("final_week.json")
+FINAL_PROTECT_TOP = 4     # with an empty `protect` list: draft keepers plus this many by season value (as replayed)
 
 
 def load_strategy(path=None):
@@ -31,6 +35,28 @@ def load_strategy(path=None):
     prev = d.get("previous") or None
     return {"active": active, "since": d.get("since"), "approved_by": d.get("approved_by"), "previous": prev,
             "control": prev if prev and prev != active else active}
+
+
+def load_final_week(path=None):
+    """relay/final_week.json: {enabled, approved_by, start, end, remind_from, protect}. `protect`: player ids never
+    dropped that week (Mike's 2028 keepers, plus anyone ESPN lists as undroppable). It counts as on only with
+    enabled true, approved_by set and valid dates; a missing or broken file means off."""
+    try:
+        d = json.loads(Path(path or FINAL_WEEK_FILE).read_text())
+        out = {"start": str(d["start"]), "end": str(d["end"]), "remind_from": d.get("remind_from"),
+               "approved_by": d.get("approved_by"), "protect": [str(i) for i in d.get("protect") or []]}
+        out["enabled"] = d.get("enabled") is True and bool(out["approved_by"])
+        return out
+    except (OSError, ValueError, KeyError, TypeError, AttributeError):
+        return {"enabled": False, "approved_by": None, "start": "", "end": "", "remind_from": None, "protect": []}
+
+
+def final_week_on(day, active=None):
+    """Is the championship week rule in force on `day` (date or ISO)? Only under a fill strategy."""
+    f = load_final_week()
+    iso = day if isinstance(day, str) else day.isoformat()
+    return bool(f["enabled"] and f["start"] <= iso <= f["end"]
+                and (active or load_strategy()["active"]) in FILL_STRATEGIES)
 
 
 def defer_idle_swap(days):

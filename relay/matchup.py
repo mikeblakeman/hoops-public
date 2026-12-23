@@ -549,19 +549,16 @@ def self_fill(D, sps, include_first=False):
     if not getattr(D, "self_fill", False) or not sps or (len(sps) < 2 and not include_first):
         return None
     add = stream_add(D)
-    n = fill_spots(D)
+    n = fill_spots(D, D.sp_dates.get(sps[0]))
     return ((add, STREAM_FILL_CAP), sps[0] if include_first else sps[1], n) if add and n > 0 else None
 
 
-def fill_spots(D):
-    """Mike's active roster spots outside keepers plus his FILL_PROTECT_TOP by season value."""
-    from . import moves as MV
-    keepers = {r["player_id"] for r in _rows(Path(getattr(D, "snap", "")) / "draft_picks.csv")
-               if r.get("keeper") == "True" and str(r.get("team_id")) == D.my_tid}
+def fill_spots(D, day=None):
+    """Mike's active roster spots outside his protected players (relay.strategies.protected_set: keepers plus the
+    FILL_PROTECT_TOP by season value, fewer in an approved championship week)."""
+    from . import strategies as S   # lazy: strategies imports this module
     rows = [r for r in D.roster if r["team_id"] == D.my_tid]
-    ids = [r["player_id"] for r in rows]
-    top = sorted(ids, key=lambda i: -_num((D.vals.get(i) or {}).get("vorp_season"), -999))[:MV.FILL_PROTECT_TOP]
-    keep = (keepers & set(ids)) | set(top)
+    keep = set(S.protected_set(getattr(D, "snap", ""), D, rows, day))
     cap = sum(int(v) for k, v in (D.settings.get("lineup_slots") or {}).items() if k != "IR")
     return max(0, cap - sum(1 for r in rows if r["player_id"] in keep and r.get("slot") != "IR"))
 
@@ -736,10 +733,10 @@ def ir_returns(D, day, sps=None):
     return {"now": now, "returning": returning}
 
 
-def protected_ids(snap, D):
+def protected_ids(snap, D, day=None):
     """Keepers plus my top 10 by season value: never dropped (the strategy lab's helper, relay.strategies)."""
     from . import strategies as S   # lazy: strategies imports this module
-    return set(S.protected_set(snap, D, S.real_rows(D)))
+    return set(S.protected_set(snap, D, S.real_rows(D), day))
 
 
 def _act_rows(D, activate_ids=(), drop_ids=()):
@@ -1035,7 +1032,7 @@ def build(snap, today=None, n_fa=60, n_moves=5, max_fills=4, D=None, with_trades
     if ctx is None:
         return {"error": "no matchup period found", "date": today.isoformat()}
     if protected is None and ir_returns(D, today, ctx["sps"])["now"]:
-        protected = protected_ids(snap, D)
+        protected = protected_ids(snap, D, today)
     acts, D, ctx = plan_activations(D, snap, today, ctx, protected)
     adds_blocked = any(a["blocked"] for a in acts)
     mp, sps, prow, opp = ctx["mp"], ctx["sps"], ctx["prow"], ctx["opp"]

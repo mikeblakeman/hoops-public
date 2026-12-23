@@ -20,7 +20,7 @@ CT = ZoneInfo("America/Chicago")
 ROOT = Path(__file__).resolve().parents[1]
 if str(ROOT) not in sys.path:
     sys.path.insert(0, str(ROOT))
-from relay.moves import IDLE_GAIN, activation_moves, defer_idle_swap, load_strategy, select_moves  # noqa: E402,F401  (shared with the lab)
+from relay.moves import IDLE_GAIN, activation_moves, defer_idle_swap, load_final_week, load_strategy, select_moves  # noqa: E402,F401  (shared with the lab)
 
 LEDGER = ROOT / "ledger"
 DEC_FIELDS = ["date", "kind", "matchup_period", "rec", "player_id", "name", "team",
@@ -508,7 +508,9 @@ def strategy_actions(dec, inj, cfg):
         text = (f"Add {a['name']} ({a['team']}), drop {d['name']}" if d
                 else f"Add {a['name']} ({a['team']}) to your open roster spot; no drop needed")
         bk = backups_of(m.get("backups"), planned)
-        acts.append({"kind": "add", "text": sentence(text), "why": f"{who}: fills an empty lineup slot today."
+        acts.append({"kind": "add", "text": sentence(text), "why": (f"Championship week rule: a better game tonight than {d['name']}'s spot."
+                                                     if m.get("upgrade") and d else
+                                                     f"{who}: fills an empty lineup slot today.")
                      + backup_text(bk), "player_id": str(a["id"]), "backups": bk})
     return acts
 
@@ -531,6 +533,24 @@ def strategy_move_cards(dec):
         for b in backups_of(m.get("backups"), planned):
             alts.append(card(b, m.get("drop"), m["add"]["id"]))
     return moves, alts
+
+
+def final_week_doc(day, strat):
+    """(note lines, reminder action or None) for the championship week rule (relay/final_week.json). On: one note
+    naming who is never dropped. Off: a reminder on Mondays from `remind_from`, so Mike decides in time."""
+    fw = (strat or {}).get("final_week")
+    if fw:
+        return [f"Championship week rule is on: only {', '.join(p['name'] for p in fw['protected'])} are never "
+                "dropped, and weak starters are swapped for better free agents."], None
+    f = load_final_week()
+    if f["enabled"] or not strat or not f["remind_from"] or not f["remind_from"] <= day <= f["start"] \
+            or datetime.fromisoformat(day).weekday() != 0:
+        return [], None
+    return [], {"kind": "watch", "text": "Decide on the championship week rule.",
+                "why": f"It is built but off. From {f['start']} to {f['end']} it would protect only the players you name "
+                       "(your 2028 keepers), fill every slot and upgrade weak starters: about +0.6 to +0.85 expected "
+                       "categories in replays, about 6 adds a day. Use it only if you are in the final. Reply "
+                       "'turn on championship week' with your 2028 keepers. Nothing changes until you do."}
 
 
 def strategy_text(dec):
@@ -897,6 +917,10 @@ def build(snap, kind="morning", teams=None, plan="daily", pending=None, _nested=
                    (f", approved {cfg['since']}." if cfg.get("since") else ".")] if strat else []),
         "data_status": {"ok": status.get("ok"), "warnings": status.get("warnings", [])[:5]},
     }
+    fw_notes, fw_act = final_week_doc(bd["date"], strat)
+    doc["notes"] += fw_notes
+    if fw_act:
+        doc["actions"].append(fw_act)
     of_first, of_last = offer_actions(doc["trades"], drop_ids)
     if of_first or of_last:
         doc["actions"] = of_first + doc["actions"] + of_last
