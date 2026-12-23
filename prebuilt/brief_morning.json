@@ -1,9 +1,9 @@
 {
  "date": "2026-12-23",
  "kind": "morning",
- "generated_ct": "2026-12-23T06:45-06:00",
- "data_run_ct": "2026-12-23T06:43-06:00",
- "headline": "After today's adds, make sure your ESPN lineup is set: start Donovan Mitchell (6:00 PM), Jaren Jackson Jr. (6:30 PM), Zion Williamson (7:00 PM), Zach LaVine (9:00 PM), Darius Garland (9:30 PM); bench Ja'Kobe Walter, Jamison Battle, Zaccharie Risacher, Brandon Williams. Your saved lineup has them reversed.",
+ "generated_ct": "2026-12-23T08:56-06:00",
+ "data_run_ct": "2026-12-23T08:54-06:00",
+ "headline": "",
  "summary": "",
  "matchup": {
   "matchup_period": 10,
@@ -221,24 +221,6 @@
   ]
  },
  "actions": [
-  {
-   "kind": "ir",
-   "text": "Drop Paul Reed, then move Victor Wembanyama (SAS) off IR.",
-   "why": "ESPN blocks every add until a healthy player leaves IR. Victor plays tonight at BKN at 6:30 PM. About +1.37 expected categories this week.",
-   "activate": true
-  },
-  {
-   "kind": "ir",
-   "text": "Drop Charles Bassey, then move Jalen Brunson (NYK) off IR.",
-   "why": "ESPN blocks every add until a healthy player leaves IR. Jalen plays tonight vs UTA at 6:30 PM. About +0.37 expected categories this week.",
-   "activate": true
-  },
-  {
-   "kind": "lineup",
-   "text": "After today's adds, make sure your ESPN lineup is set: start Donovan Mitchell (6:00 PM), Jaren Jackson Jr. (6:30 PM), Zion Williamson (7:00 PM), Zach LaVine (9:00 PM), Darius Garland (9:30 PM); bench Ja'Kobe Walter, Jamison Battle, Zaccharie Risacher, Brandon Williams. Your saved lineup has them reversed.",
-   "why": "ESPN keeps your lineup from day to day, so it does not move anyone back in for you. In the 6:43 AM CT data, Donovan Mitchell, Jaren Jackson Jr., Zion Williamson, Zach LaVine, Darius Garland are on your bench with a game tonight. 3 active slots are empty. This data is from before your moves today. Check the lineup again after your adds. Each player locks at his own tip.",
-   "lineup_check": true
-  },
   {
    "kind": "watch",
    "text": "Check Jalen Brunson before tip (day to day).",
@@ -703,11 +685,7 @@
     ]
    }
   ],
-  "open_slots": 0,
-  "after_moves": [
-   "Victor Wembanyama off IR for Paul Reed",
-   "Jalen Brunson off IR for Charles Bassey"
-  ]
+  "open_slots": 0
  },
  "moves": [],
  "alternatives": [],
@@ -715,124 +693,7 @@
   "empty": 0,
   "via_ir": []
  },
- "ir_activations": [
-  {
-   "player": {
-    "id": "5104157",
-    "name": "Victor Wembanyama",
-    "team": "SAS",
-    "pos": "C",
-    "inj": "",
-    "rank": 1,
-    "opp": "BKN",
-    "tip": "18:30",
-    "home_away": "away",
-    "line": {
-     "PTS": 30.23,
-     "REB": 12.47,
-     "AST": 2.99,
-     "STL": 1.06,
-     "BLK": 3.47,
-     "3PM": 2.16,
-     "DD": 0.81
-    },
-    "helps": [
-     "PTS",
-     "FGM",
-     "FTM"
-    ]
-   },
-   "drop": {
-    "id": "4278562",
-    "name": "Paul Reed",
-    "team": "DET",
-    "pos": "PF/C",
-    "inj": "",
-    "rank": 133,
-    "line": {
-     "PTS": 10.01,
-     "REB": 6.24,
-     "AST": 1.83,
-     "STL": 1.25,
-     "BLK": 0.84,
-     "3PM": 0.29,
-     "DD": 0.07
-    },
-    "helps": [
-     "FGM",
-     "PTS",
-     "REB"
-    ]
-   },
-   "gain": 1.373,
-   "plays_today": true,
-   "tip": "18:30",
-   "game": "at BKN at 6:30 PM",
-   "blocked": false,
-   "options": [],
-   "status": "ACTIVE",
-   "return_date": "",
-   "reason": "ESPN shows him active, so he cannot stay on IR, and ESPN blocks every add until he leaves it."
-  },
-  {
-   "player": {
-    "id": "3934672",
-    "name": "Jalen Brunson",
-    "team": "NYK",
-    "pos": "PG",
-    "inj": "DAY_TO_DAY",
-    "rank": 67,
-    "opp": "UTA",
-    "tip": "18:30",
-    "home_away": "home",
-    "line": {
-     "PTS": 23.74,
-     "REB": 2.49,
-     "AST": 5.97,
-     "STL": 0.77,
-     "BLK": 0.28,
-     "3PM": 2.06,
-     "DD": 0.12
-    },
-    "helps": [
-     "PTS",
-     "FGM",
-     "AST"
-    ]
-   },
-   "drop": {
-    "id": "4397886",
-    "name": "Charles Bassey",
-    "team": "GSW",
-    "pos": "C",
-    "inj": "",
-    "rank": 185,
-    "line": {
-     "PTS": 8.58,
-     "REB": 6.62,
-     "AST": 1.35,
-     "STL": 0.39,
-     "BLK": 0.66,
-     "3PM": 0.0,
-     "DD": 0.2
-    },
-    "helps": [
-     "FGM",
-     "PTS",
-     "REB"
-    ]
-   },
-   "gain": 0.368,
-   "plays_today": true,
-   "tip": "18:30",
-   "game": "vs UTA at 6:30 PM",
-   "blocked": false,
-   "options": [],
-   "status": "DAY_TO_DAY",
-   "return_date": "2026-12-23",
-   "reason": "ESPN shows him day to day (return date 2026-12-23), so he cannot stay on IR, and ESPN blocks every add until he leaves it."
-  }
- ],
+ "ir_activations": [],
  "ir_returns_later": [],
  "week": {
   "coverage": [
@@ -1952,9 +1813,9 @@
  ],
  "injury_notes": [
   {
-   "name": "Aaron Wiggins",
+   "name": "Kawhi Leonard",
    "status": "Out",
-   "comment": "Wiggins has been diagnosed with left Achilles tendinitis and will be re-evaluated in 10-14 days, Brad Rowland of the Locked On Podcast Network reports."
+   "comment": "Leonard (knee) will be sidelined until at least the All-Star break after undergoing arthroscopic surgery to address swelling, NBA reporter Marc Stein reports."
   },
   {
    "name": "Jalen Brunson",
@@ -1962,9 +1823,9 @@
    "comment": "Brunson (wrist) is Ian Begley of SportsNet New York for Wednesday's game against the Jazz."
   },
   {
-   "name": "Kawhi Leonard",
+   "name": "Aaron Wiggins",
    "status": "Out",
-   "comment": "Leonard (knee) will be sidelined until at least the All-Star break after undergoing arthroscopic surgery to address swelling, NBA reporter Marc Stein reports."
+   "comment": "Wiggins has been diagnosed with left Achilles tendinitis and will be re-evaluated in 10-14 days, Brad Rowland of the Locked On Podcast Network reports."
   }
  ],
  "news": [],
@@ -1980,142 +1841,16 @@
  },
  "lineup_check": {
   "day": "2026-12-23",
-  "bench_should_start": [
-   {
-    "id": "3908809",
-    "name": "Donovan Mitchell",
-    "team": "CLE",
-    "slot": "BE",
-    "tip": "18:00",
-    "opp": "WAS",
-    "locked": false,
-    "game": true,
-    "out": false,
-    "brief_slot": "PG"
-   },
-   {
-    "id": "4277961",
-    "name": "Jaren Jackson Jr.",
-    "team": "UTA",
-    "slot": "BE",
-    "tip": "18:30",
-    "opp": "NYK",
-    "locked": false,
-    "game": true,
-    "out": false,
-    "brief_slot": "F"
-   },
-   {
-    "id": "4395628",
-    "name": "Zion Williamson",
-    "team": "NOP",
-    "slot": "BE",
-    "tip": "19:00",
-    "opp": "OKC",
-    "locked": false,
-    "game": true,
-    "out": false,
-    "brief_slot": "C"
-   },
-   {
-    "id": "3064440",
-    "name": "Zach LaVine",
-    "team": "SAC",
-    "slot": "BE",
-    "tip": "21:00",
-    "opp": "DAL",
-    "locked": false,
-    "game": true,
-    "out": false,
-    "brief_slot": "SF"
-   },
-   {
-    "id": "4396907",
-    "name": "Darius Garland",
-    "team": "LAC",
-    "slot": "BE",
-    "tip": "21:30",
-    "opp": "GSW",
-    "locked": false,
-    "game": true,
-    "out": false,
-    "brief_slot": "UT"
-   }
-  ],
-  "start_should_sit": [
-   {
-    "id": "4684272",
-    "name": "Ja'Kobe Walter",
-    "team": "TOR",
-    "slot": "SG",
-    "tip": "19:00",
-    "opp": "MEM",
-    "locked": false,
-    "game": true,
-    "out": false,
-    "brief_slot": null
-   },
-   {
-    "id": "4431893",
-    "name": "Jamison Battle",
-    "team": "TOR",
-    "slot": "SF",
-    "tip": "19:00",
-    "opp": "MEM",
-    "locked": false,
-    "game": true,
-    "out": false,
-    "brief_slot": null
-   },
-   {
-    "id": "5211175",
-    "name": "Zaccharie Risacher",
-    "team": "DAL",
-    "slot": "F",
-    "tip": "21:00",
-    "opp": "SAC",
-    "locked": false,
-    "game": true,
-    "out": false,
-    "brief_slot": null
-   },
-   {
-    "id": "4397040",
-    "name": "Brandon Williams",
-    "team": "GSW",
-    "slot": "UT",
-    "tip": "21:30",
-    "opp": "LAC",
-    "locked": false,
-    "game": true,
-    "out": false,
-    "brief_slot": null
-   }
-  ],
-  "empty_active": [
-   {
-    "slot": "PF",
-    "holder": null,
-    "why": "empty"
-   },
-   {
-    "slot": "UT",
-    "holder": null,
-    "why": "empty"
-   },
-   {
-    "slot": "UT",
-    "holder": null,
-    "why": "empty"
-   }
-  ],
+  "bench_should_start": [],
+  "start_should_sit": [],
+  "empty_active": [],
   "too_late": [],
   "adds_to_start": [],
-  "needed": true,
+  "needed": false,
   "phase": "morning",
-  "data_run_ct": "2026-12-23T06:43-06:00",
+  "data_run_ct": "2026-12-23T08:54-06:00",
   "source": "rosters.csv",
-  "action": "After today's adds, make sure your ESPN lineup is set: start Donovan Mitchell (6:00 PM), Jaren Jackson Jr. (6:30 PM), Zion Williamson (7:00 PM), Zach LaVine (9:00 PM), Darius Garland (9:30 PM); bench Ja'Kobe Walter, Jamison Battle, Zaccharie Risacher, Brandon Williams. Your saved lineup has them reversed.",
+  "action": null,
   "tomorrow": null
  },
  "lab": {
@@ -2303,22 +2038,16 @@
   "drop": [],
   "ir": [],
   "bench": [],
-  "activate": [
-   "5104157",
-   "3934672"
-  ],
-  "activate_drop": [
-   "4278562",
-   "4397886"
-  ]
+  "activate": [],
+  "activate_drop": []
  },
  "lineup_options": {},
  "prebuilt": {
   "for_date": "2026-12-23",
   "kind": "morning",
-  "built_ct": "2026-12-23T06:45-06:00",
-  "clock_ct": "2026-12-23T06:45-06:00",
-  "data_run_ct": "2026-12-23T06:43-06:00",
+  "built_ct": "2026-12-23T08:56-06:00",
+  "clock_ct": "2026-12-23T08:56-06:00",
+  "data_run_ct": "2026-12-23T08:54-06:00",
   "error": null
  }
 }
