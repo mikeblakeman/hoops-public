@@ -1,12 +1,12 @@
 {
- "updated_ct": "2026-12-23T05:32-06:00",
+ "updated_ct": "2026-12-24T05:33-06:00",
  "control": "current",
  "active": "fill_all",
  "since": "2026-11-23",
  "rule": "A test is flagged when it has 4+ weeks of evidence (2+ live), wins 0.5+ more categories a week than the previous plan, is 90% likely to be better, not lucky, and also wins 0.5+ more a week than the plan in use.",
  "week": {
   "matchup_period": 10,
-  "days_scored": 2,
+  "days_scored": 3,
   "opponent_team_id": "2",
   "opponent": "Team 2"
  },
@@ -20,8 +20,8 @@
    "effort": "About 1 add a day",
    "is_control": true,
    "week": {
-    "cats_won": 5.0,
-    "days": 2
+    "cats_won": 3.5,
+    "days": 3
    },
    "season": {
     "weeks": 7,
@@ -34,12 +34,7 @@
    },
    "adds_per_day": 1.08,
    "status": "control",
-   "today": [
-    "Drop De'Andre Hunter, then move Victor Wembanyama off IR",
-    "Drop Paul Reed, then move Jalen Brunson off IR",
-    "Move Jakob Poeltl to IR",
-    "Add Daniss Jenkins"
-   ]
+   "today": []
   },
   {
    "id": "fill_all",
@@ -48,8 +43,8 @@
    "effort": "2 to 5 adds a day",
    "is_control": false,
    "week": {
-    "cats_won": 12.0,
-    "days": 2
+    "cats_won": 6.0,
+    "days": 3
    },
    "season": {
     "weeks": 7,
@@ -60,12 +55,9 @@
     "smooth_edge": 1.842,
     "worst_week": -1.0
    },
-   "adds_per_day": 3.42,
+   "adds_per_day": 3.36,
    "status": "proven",
-   "today": [
-    "Drop Charles Bassey, then move Victor Wembanyama off IR",
-    "Drop Paul Reed, then move Jalen Brunson off IR"
-   ]
+   "today": []
   },
   {
    "id": "smart_fill",
@@ -74,8 +66,8 @@
    "effort": "1 to 3 adds a day",
    "is_control": false,
    "week": {
-    "cats_won": 5.0,
-    "days": 2
+    "cats_won": 3.5,
+    "days": 3
    },
    "season": {
     "weeks": 7,
@@ -86,12 +78,9 @@
     "smooth_edge": 1.085,
     "worst_week": -5.0
    },
-   "adds_per_day": 2.08,
+   "adds_per_day": 2.05,
    "status": "ahead",
-   "today": [
-    "Drop Jakob Poeltl, then move Victor Wembanyama off IR",
-    "Drop Brandon Williams, then move Jalen Brunson off IR"
-   ]
+   "today": []
   },
   {
    "id": "two_spots",
@@ -100,8 +89,8 @@
    "effort": "About 2 adds a day",
    "is_control": false,
    "week": {
-    "cats_won": 5.0,
-    "days": 2
+    "cats_won": 3.5,
+    "days": 3
    },
    "season": {
     "weeks": 7,
@@ -112,14 +101,9 @@
     "smooth_edge": 0.603,
     "worst_week": -1.0
    },
-   "adds_per_day": 1.62,
+   "adds_per_day": 1.61,
    "status": "trails_active",
-   "today": [
-    "Drop De'Andre Hunter, then move Victor Wembanyama off IR",
-    "Drop Jakob Poeltl, then move Jalen Brunson off IR",
-    "Add Daniss Jenkins for Paul Reed",
-    "Spot B: add Mikel Brown Jr."
-   ]
+   "today": []
   },
   {
    "id": "schedule_stack",
@@ -151,8 +135,8 @@
    "effort": "Under 1 add a week",
    "is_control": false,
    "week": {
-    "cats_won": 5.0,
-    "days": 2
+    "cats_won": 3.5,
+    "days": 3
    },
    "season": {
     "weeks": 7,
@@ -165,10 +149,7 @@
    },
    "adds_per_day": 0.38,
    "status": "reference",
-   "today": [
-    "Drop De'Andre Hunter, then move Victor Wembanyama off IR",
-    "Drop Naji Marshall, then move Jalen Brunson off IR"
-   ]
+   "today": []
   }
  ],
  "ready": null,
