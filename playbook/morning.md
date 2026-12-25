@@ -103,7 +103,10 @@ Follow `playbook/common.md` first.
    together as in step 2.
 5. Mondays (or the first day of a new matchup): weekly review. Skip it, and leave `weekly` null, until a matchup
    has finished (the brief's `matchup_period` is 2 or later and `ledger/summary.json` exists).
-   - Decisions: read `ledger/summary.json` (graded by the data job): `add_win_rate`, `adds_graded`, `misses`.
+   - Decisions: read `ledger/summary.json` (graded by the data job): `add_win_rate`, `adds_graded`, `add_edge`,
+     `misses`. They cover the strategy in use (from `adds_since`). Since 2026-12-25 each add is graded against the
+     average of its own backups that night, so the rate is lower than in older reviews (75 to 78%, graded against zero).
+     Never compare the two, and never call the drop a decline. 50% means no better than the backups.
    - Expert calls: export the page database collection `calls` (ArtifactData list with `out_dir` ~/calls). Grade
      each call whose horizon has finished by looking it up in `prebuilt/call_values.csv` (player by name or id,
      `start` = the call's date, `horizon_days` = its horizon) and applying the rule in

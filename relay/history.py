@@ -103,15 +103,23 @@ def proj_for(snap, day):
 
 
 def save_scores(snap, day):
-    """Matchup scoreboard as it stood before the day's games (first run before 5 PM CT).
-    Day D's official results are the difference between scoreboards D+1 and D."""
+    """Matchup scoreboard as it stood before the day's games. Day D's official results are the difference between
+    scoreboards D+1 and D.
+
+    Call it only before the day's first tip (relay/fetch.py checks). Every such run replaces the file, so the last
+    one wins: ESPN finishes a night's scoring late, and until 2026-12-25 the first run after midnight was kept
+    forever. Nine nights were saved unfinished that way (seen as late as 1:47 AM CT; every run from 2:05 AM CT on
+    was final), which showed the night as 0 to 0 and put its stats on the next day."""
     snap = Path(snap)
     src = snap / "current_scores.json"
     dest = snap / "history" / "scores" / f"{day}.json"
-    if dest.exists() or not src.exists() or src.stat().st_size < 3:
+    if not src.exists() or src.stat().st_size < 3:
+        return False
+    text = src.read_text()
+    if dest.exists() and dest.read_text() == text:
         return False
     dest.parent.mkdir(parents=True, exist_ok=True)
-    dest.write_text(src.read_text())
+    dest.write_text(text)
     return True
 
 

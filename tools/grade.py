@@ -6,8 +6,8 @@ Daily stat lines come from consecutive season-total files in
 snapshots/history/totals/ (file D = totals entering day D, so games on day D =
 file(D+1) - file(D)).
 
-Decisions: each "add" is compared with that day's "pass" alternatives, priced
-with that day's matchup weights. Misses are alternatives that clearly beat
+Decisions: each "add" is compared with its own backups from the same brief (or
+that day's "pass" alternatives), priced with that brief's matchup weights. Misses are alternatives that clearly beat
 what was recommended; each is tagged with how highly the engine rated him, so
 noise (rated low, one big game) is separated from model blind spots.
 
@@ -92,8 +92,35 @@ def generic_value(line, gp, params):
     return v
 
 
-def grade_decisions(lines, since):
+def teams_playing(snap):
+    """{day: teams with a game} from the schedule, or {} when there is none."""
+    out = {}
+    for r in rows(Path(snap) / "schedule.csv"):
+        out.setdefault(r.get("date_ct"), set()).add(r.get("team"))
+    return out
+
+
+def rostered(snap, day):
+    """Mike's roster at that day's last saved lineup and the next morning (an add made after the afternoon run shows
+    only in the second), or None when neither was saved."""
+    status = Path(snap) / "status.json"
+    tid = str(json.loads(status.read_text()).get("my_team_id")) if status.exists() else ""
+    nxt = (date.fromisoformat(day) + timedelta(days=1)).isoformat()
+    ids, seen = set(), False
+    for d in (day, nxt):
+        rs = rows(Path(snap) / "history" / "lineups" / f"{d}.csv")
+        seen = seen or bool(rs)
+        ids |= {r["player_id"] for r in rs if r.get("team_id") == tid}
+    return ids if seen else None
+
+
+def grade_decisions(lines, since, snap=None):
+    """(graded rows, misses). Each recommended add is compared with the free agents the same brief listed instead:
+    his own backups, or (one-streaming-spot plan, before Nov 24 2026) that day's passed-over options. Only options
+    whose team played count. An add with nothing to compare is kept with an empty `baseline` and left out of the win
+    rate; until Dec 25 2026 it was compared with zero, so nearly every add "won"."""
     dec = [r for r in rows(LEDGER / "decisions.csv") if r["date"] >= since and r["date"] in lines]
+    games = teams_playing(snap) if snap else {}
     out, misses = [], []
     by_day = {}
     for r in dec:
@@ -104,31 +131,87 @@ def grade_decisions(lines, since):
             continue
         ctx = json.loads(cpath.read_text())
         L = lines[day]
+        mine = rostered(snap, day) if snap else None
+        done = set()   # the pre-lock log repeats morning calls not made yet: grade each call once
+        for kind in ("morning", "prelock"):
+            ks = [r for r in rs if r["kind"] == kind]
+            kctx = (ctx.get("by_kind") or {}).get(kind) or ctx
 
-        def val(pid):
-            return matchup_value(L[pid], ctx) if pid in L else 0.0
-        adds = [r for r in rs if r["rec"] == "add"]
-        passes = [r for r in rs if r["rec"] == "pass"]
-        alt_vals = sorted(val(r["player_id"]) for r in passes)
-        median = alt_vals[len(alt_vals) // 2] if alt_vals else 0.0
-        for r in adds:
-            v = val(r["player_id"])
-            out.append({"date": day, "rec": "add", "name": r["name"], "value": round(v, 4),
-                        "alt_median": round(median, 4), "win": v >= median})
-        # IR activations (claude/engine/ir-activation-spec.md): the player moved off IR vs the player dropped for him
-        for r in rs:
-            if r["rec"] == "ir_activate" and r.get("related_id"):
-                v, vd = val(r["player_id"]), val(r["related_id"])
-                out.append({"date": day, "rec": "ir_activate", "name": r["name"], "value": round(v, 4),
-                            "alt_median": round(vd, 4), "win": v >= vd})
-        best_add = max((val(r["player_id"]) for r in adds), default=0.0)
-        for rank, r in enumerate(passes, 1):
-            v = val(r["player_id"])
-            if v > best_add + 0.05:
-                misses.append({"date": day, "name": r["name"], "value": round(v, 4), "best_add": round(best_add, 4),
-                               "engine_rank_among_alternatives": rank,
-                               "kind": "near miss" if rank <= 2 else "likely noise or blind spot"})
+            def val(pid):
+                return matchup_value(L[pid], kctx) if pid in L else 0.0
+
+            def played(r):
+                return r["player_id"] in L or day not in games or r.get("team") in games[day]
+            adds = [r for r in ks if r["rec"] == "add" and ("add", r["player_id"]) not in done]
+            passes = [r for r in ks if r["rec"] == "pass"]
+            for r in adds:
+                done.add(("add", r["player_id"]))
+                v = val(r["player_id"])
+                own = [x for x in ks if x["rec"] == "backup" and x["related_id"] == r["player_id"]]
+                alts = [x for x in (own or passes) if played(x)]
+                base = sum(val(x["player_id"]) for x in alts) / len(alts) if alts else None
+                out.append({"date": day, "kind": kind, "rec": "add", "name": r["name"], "value": round(v, 4),
+                            "baseline": "" if base is None else round(base, 4), "compared_with": len(alts),
+                            "edge": "" if base is None else round(v - base, 4),
+                            "win": "" if base is None else v > base,
+                            "made": "" if mine is None else r["player_id"] in mine})
+                for rank, x in enumerate(own, 1):
+                    miss(misses, day, x, val(x["player_id"]), v, rank)
+            # IR activations (claude/engine/ir-activation-spec.md): the player moved off IR vs the player dropped
+            for r in ks:
+                if r["rec"] == "ir_activate" and r.get("related_id") and ("ir", r["player_id"]) not in done:
+                    done.add(("ir", r["player_id"]))
+                    v, vd = val(r["player_id"]), val(r["related_id"])
+                    out.append({"date": day, "kind": kind, "rec": "ir_activate", "name": r["name"],
+                                "value": round(v, 4), "baseline": round(vd, 4), "compared_with": 1,
+                                "edge": round(v - vd, 4), "win": v >= vd, "made": ""})
+            best_add = max((val(r["player_id"]) for r in ks if r["rec"] == "add"), default=0.0)
+            for rank, r in enumerate(passes, 1):
+                if ("miss", r["player_id"]) in done:
+                    continue
+                done.add(("miss", r["player_id"]))
+                miss(misses, day, r, val(r["player_id"]), best_add, rank)
     return out, misses
+
+
+def miss(misses, day, r, v, ours, rank):
+    """Record an option that clearly beat what was recommended."""
+    if v > ours + 0.05:
+        misses.append({"date": day, "name": r["name"], "value": round(v, 4), "best_add": round(ours, 4),
+                       "engine_rank_among_alternatives": rank,
+                       "kind": "near miss" if rank <= 2 else "likely noise or blind spot"})
+
+
+def plan_since(default):
+    """The date the strategy in use started, or `default`."""
+    try:
+        sys.path.insert(0, str(ROOT))
+        from relay.moves import load_strategy
+        return max(load_strategy().get("since") or default, default)
+    except Exception:  # noqa: BLE001
+        return default
+
+
+def add_summary(adds):
+    """The add record for ledger/summary.json. The standard error treats each night as one sample: adds on the same
+    night share its luck."""
+    cmp_ = [d for d in adds if d["baseline"] != ""]
+    known = [d for d in adds if d["made"] != ""]
+    nights = {}
+    for d in cmp_:
+        nights.setdefault(d["date"], []).append(d["edge"])
+    means = [sum(x) / len(x) for x in nights.values()]
+    se = None
+    if len(means) >= 2:
+        m = sum(means) / len(means)
+        se = round((sum((x - m) ** 2 for x in means) / (len(means) - 1) / len(means)) ** 0.5, 3)
+    wins = sum(1 for d in cmp_ if d["win"])
+    return {"adds_recommended": len(adds), "adds_made": sum(1 for d in known if d["made"]),
+            "adds_graded": len(cmp_), "adds_beat_alternatives": wins,
+            "add_win_rate": round(wins / len(cmp_), 3) if cmp_ else None,
+            "add_edge": round(sum(d["edge"] for d in cmp_) / len(cmp_), 3) if cmp_ else None,
+            "add_edge_se": se, "add_nights": len(nights),
+            "add_baseline": "the average of the add's own backups that night (expected categories)"}
 
 
 def grade_calls(lines, last_day, params, repl):
@@ -236,15 +319,17 @@ def main():
         calls_from_db(a.calls_dir, a.snap)
     lines, last_day = daily_lines(a.snap)
     meta = json.loads((Path(a.snap) / "valuation_meta.json").read_text())
-    graded, misses = grade_decisions(lines, a.since)
+    graded, misses = grade_decisions(lines, a.since, a.snap)
     dec = [d for d in graded if d["rec"] == "add"]
     acts = [d for d in graded if d["rec"] == "ir_activate"]
     calls, board = grade_calls(lines, last_day, meta.get("params", {}), meta.get("replacement_value", 0))
     LEDGER.mkdir(exist_ok=True)
+    since_plan = plan_since(a.since)
     summary = {
         "through": last_day, "since": a.since,
-        "adds_graded": len(dec), "adds_beat_alternatives": sum(1 for d in dec if d["win"]),
-        "add_win_rate": round(sum(1 for d in dec if d["win"]) / len(dec), 3) if dec else None,
+        # the strategy in use (relay/strategy.json); the whole season, older plans included, is in `adds_season`
+        "adds_since": since_plan, **add_summary([d for d in dec if d["date"] >= since_plan]),
+        "adds_season": add_summary(dec),
         "ir_activations_graded": len(acts),
         "ir_activation_win_rate": round(sum(1 for d in acts if d["win"]) / len(acts), 3) if acts else None,
         "misses": sorted(misses, key=lambda m: -(m["value"] - m["best_add"]))[:5],

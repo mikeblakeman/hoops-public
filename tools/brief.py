@@ -25,6 +25,9 @@ from relay.moves import IDLE_GAIN, activation_moves, defer_idle_swap, load_final
 LEDGER = ROOT / "ledger"
 DEC_FIELDS = ["date", "kind", "matchup_period", "rec", "player_id", "name", "team",
               "related_id", "related_name", "gain", "note"]
+# When a day's log stops changing: the 7:23 AM brief and the 5:03 PM pre-lock check are what Mike acts on. A later run
+# sees his adds already made, so it would log a day with no adds (55 of 98 adds were lost that way, Nov 24 to Dec 24).
+LOG_FREEZE = {"morning": (7, 23), "prelock": (17, 3)}
 # the brief page renders every pickup as "Add X ... Drop Y"; a fill drops no one
 OPEN_SPOT = {"id": "", "name": "no one (open spot)", "team": "", "pos": "", "inj": "", "line": {}, "helps": []}
 
@@ -971,11 +974,29 @@ def trend_doc(bd, ledger=None):
     return pts if len(pts) >= 2 else []
 
 
+def context_of(categories):
+    return {"weights": {c["cat"]: c["weight"] for c in categories},
+            "projected": {c["cat"]: {"mine": c["mine"], "theirs": c["theirs"], "p": c["p"]} for c in categories},
+            "attempts": {c["cat"]: c.get("att_mine") for c in categories if c.get("att_mine")}}
+
+
+def log_frozen(day, kind, now=None):
+    """True once the brief Mike acts on for `day` has been published (LOG_FREEZE, Central time)."""
+    now = now or datetime.now(CT)
+    h, m = LOG_FREEZE.get(kind, (24, 0))
+    return (now.date().isoformat(), now.hour * 60 + now.minute) >= (day, h * 60 + m)
+
+
 def log_decisions(bd, kind, plan="daily"):
+    """Log the day's plan and the options it passed over. Runs before LOG_FREEZE replace the day's earlier log of the
+    same kind; after it, a logged day never changes (a day with no log yet is still written). Returns the row count."""
     LEDGER.mkdir(exist_ok=True)
     path = LEDGER / "decisions.csv"
     existing = rows(path)
     day = bd["date"]
+    logged = sum(1 for r in existing if r["date"] == day and r["kind"] == kind)
+    if logged and log_frozen(day, kind):
+        return logged
     # one log per day and kind: replace earlier rows for the same day/kind
     keep = [r for r in existing if not (r["date"] == day and r["kind"] == kind)]
     mp = bd["matchup_period"]
@@ -1004,6 +1025,11 @@ def log_decisions(bd, kind, plan="daily"):
         new.append({"rec": "add", "player_id": m["add"]["id"], "name": m["add"]["name"], "team": m["add"]["team"],
                     "related_id": d.get("id", ""), "related_name": d.get("name") or "open spot",
                     "note": f"strategy:{strat['strategy']}"})
+        # his backups (best first): what the add is graded against. related_id = the add they would replace.
+        for b in backups_of(m.get("backups"), [x["add"]["id"] for x in strat["moves"]]):
+            new.append({"rec": "backup", "player_id": b["id"], "name": b["name"], "team": b.get("team", ""),
+                        "related_id": m["add"]["id"], "related_name": m["add"]["name"],
+                        "note": f"strategy:{strat['strategy']}"})
     if not strat and wp.get("stream_plan") and not wp.get("error") and wp["stream_plan"]["plans"][plan].get("days"):
         d0 = wp["stream_plan"]["plans"][plan]["days"][0]
         am = activation_moves(bd)
@@ -1032,12 +1058,15 @@ def log_decisions(bd, kind, plan="daily"):
         w.writerows(keep + new)
     ctx = LEDGER / "context"
     ctx.mkdir(exist_ok=True)
-    (ctx / f"{day}.json").write_text(json.dumps({
-        "date": day, "matchup_period": mp, "expected_cats": bd["expected_cats"],
-        "weights": {c["cat"]: c["weight"] for c in bd["categories"]},
-        "projected": {c["cat"]: {"mine": c["mine"], "theirs": c["theirs"], "p": c["p"]} for c in bd["categories"]},
-        "attempts": {c["cat"]: c.get("att_mine") for c in bd["categories"] if c.get("att_mine")},
-    }, indent=1))
+    cpath = ctx / f"{day}.json"
+    try:
+        by_kind = json.loads(cpath.read_text()).get("by_kind") or {}
+    except (OSError, ValueError):
+        by_kind = {}
+    c = context_of(bd["categories"])
+    by_kind[kind] = c   # grading prices each add with the weights of the brief that made it
+    cpath.write_text(json.dumps({"date": day, "matchup_period": mp, "expected_cats": bd["expected_cats"], **c,
+                                 "by_kind": by_kind}, indent=1))
     return len(new)
 
 

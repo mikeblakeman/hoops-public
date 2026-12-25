@@ -248,7 +248,9 @@ def run(out_dir, client, my_swid):
     if now_ct.hour < 17:
         step("proj_history", lambda: H.save_proj(out, now_ct.date().isoformat()))
         step("injury_history", lambda: H.save_injury(out, now_ct.date().isoformat()))
-        step("scores_history", lambda: H.save_scores(out, now_ct.date().isoformat()))
+        # the scoreboard entering the day: the last run before the first tip wins (ESPN can finish a night after 1 AM)
+        if before_first_tip(sched_rows, now_ct):
+            step("scores_history", lambda: H.save_scores(out, now_ct.date().isoformat()))
     step("calibrate", lambda: CAL.update(out))
     bd = step("matchup", lambda: MU.build(out))
     if bd:

@@ -236,6 +236,22 @@ def lineup_misses(snap, ledger, start, end, lines=None, D=None):
             "text": text}
 
 
+def board_unfinished(official, day_lines, saved, later):
+    """True when a team's official totals for a day cannot be right: the scoreboard was saved before ESPN finished
+    the night (all zeros while saved starters played), or it carries an earlier night too (more points than everyone
+    on the roster scored). saved / later: the team's lineup rows that day and the next morning (late adds)."""
+    pts = lambda ids: sum(day_lines[i].get("PTS", 0.0) for i in ids if i in day_lines)  # noqa: E731
+    active = {str(r["player_id"]) for r in saved if r.get("slot") not in OFF}
+    if not active:
+        return False   # no saved lineup to check against
+    everyone = {str(r["player_id"]) for r in list(saved) + list(later)}
+    if not any(official.get(k) for k in MATCH):
+        return pts(active) > 0
+    # 50: a player added after the afternoon run and dropped by morning is in neither lineup (12 to 19 PTS on four
+    # nights this season); a night counted twice was off by 130 or more
+    return official.get("PTS", 0.0) > pts(everyone) + 50
+
+
 def yesterday(snap, day=None, ledger=None):
     """ledger: decision ledger directory. The bench-cost line compares the saved lineup with the brief's logged
     starters for the day; without a ledger it uses the best lineup the model could field."""
@@ -269,9 +285,14 @@ def yesterday(snap, day=None, ledger=None):
               for k in SID}
     op_act = {k: _from_board(after.get(opp)).get(k, 0) - (0 if first_day else _from_board((before or {}).get(opp))[k])
               for k in SID}
+    lrows = H.rows(snap / "history" / "lineups" / f"{day}.csv")
+    nrows = H.rows(snap / "history" / "lineups" / f"{(d0 + timedelta(days=1)).isoformat()}.csv")
+    for tid, act in ((D.my_tid, me_act), (opp, op_act)):
+        if board_unfinished(act, lines[day], [r for r in lrows if r["team_id"] == tid],
+                            [r for r in nrows if r["team_id"] == tid]):
+            return None   # no recap is better than a wrong one (Dec 23 2026 showed 0 to 0 for Dec 22)
     # projection
     proj, exact = H.proj_for(snap, day)
-    lrows = H.rows(snap / "history" / "lineups" / f"{day}.csv")
     have = {r["team_id"] for r in lrows}
     approx_opp = opp not in have
     my_rows = [r for r in lrows if r["team_id"] == D.my_tid] or [r for r in D.roster if r["team_id"] == D.my_tid]

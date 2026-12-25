@@ -1,51 +1,69 @@
 {
  "through": "2026-12-25",
  "since": "2026-10-20",
- "adds_graded": 83,
- "adds_beat_alternatives": 65,
- "add_win_rate": 0.783,
- "ir_activations_graded": 19,
- "ir_activation_win_rate": 0.526,
+ "adds_since": "2026-11-23",
+ "adds_recommended": 108,
+ "adds_made": 87,
+ "adds_graded": 108,
+ "adds_beat_alternatives": 66,
+ "add_win_rate": 0.611,
+ "add_edge": 0.064,
+ "add_edge_se": 0.017,
+ "add_nights": 24,
+ "add_baseline": "the average of the add's own backups that night (expected categories)",
+ "adds_season": {
+  "adds_recommended": 143,
+  "adds_made": 89,
+  "adds_graded": 142,
+  "adds_beat_alternatives": 79,
+  "add_win_rate": 0.556,
+  "add_edge": 0.04,
+  "add_edge_se": 0.018,
+  "add_nights": 46,
+  "add_baseline": "the average of the add's own backups that night (expected categories)"
+ },
+ "ir_activations_graded": 15,
+ "ir_activation_win_rate": 0.733,
  "misses": [
   {
    "date": "2026-10-25",
    "name": "Kris Dunn",
    "value": 0.7614,
    "best_add": 0.0483,
-   "engine_rank_among_alternatives": 8,
+   "engine_rank_among_alternatives": 5,
    "kind": "likely noise or blind spot"
+  },
+  {
+   "date": "2026-11-15",
+   "name": "Malik Monk",
+   "value": 0.6424,
+   "best_add": 0.0,
+   "engine_rank_among_alternatives": 3,
+   "kind": "likely noise or blind spot"
+  },
+  {
+   "date": "2026-12-17",
+   "name": "Kingston Flemings",
+   "value": 0.6122,
+   "best_add": 0.0,
+   "engine_rank_among_alternatives": 2,
+   "kind": "near miss"
+  },
+  {
+   "date": "2026-11-15",
+   "name": "Jamal Shead",
+   "value": 0.5841,
+   "best_add": 0.0,
+   "engine_rank_among_alternatives": 2,
+   "kind": "near miss"
   },
   {
    "date": "2026-11-15",
    "name": "Mo Bamba",
    "value": 1.1439,
    "best_add": 0.6424,
-   "engine_rank_among_alternatives": 6,
+   "engine_rank_among_alternatives": 3,
    "kind": "likely noise or blind spot"
-  },
-  {
-   "date": "2026-10-24",
-   "name": "Davion Mitchell",
-   "value": 0.5802,
-   "best_add": 0.283,
-   "engine_rank_among_alternatives": 2,
-   "kind": "near miss"
-  },
-  {
-   "date": "2026-11-10",
-   "name": "Ryan Rollins",
-   "value": 0.2957,
-   "best_add": 0.0,
-   "engine_rank_among_alternatives": 1,
-   "kind": "near miss"
-  },
-  {
-   "date": "2026-11-17",
-   "name": "Paul Reed",
-   "value": 0.3083,
-   "best_add": 0.0752,
-   "engine_rank_among_alternatives": 1,
-   "kind": "near miss"
   }
  ],
  "expert_calls_graded": 0,
@@ -63,17 +81,17 @@
       "Anthony Davis"
      ],
      "cost": {
-      "PTS": 58.0,
-      "REB": 22.0,
+      "PTS": 50.0,
+      "REB": 20.0,
       "AST": 21.0,
-      "3PM": 3.0,
+      "3PM": 1.0,
       "STL": 5.0,
       "BLK": 1.0,
-      "FGM": 20.0,
+      "FGM": 17.0,
       "FTM": 15.0,
       "DD": 2.0
      },
-     "text": "Bench cost: about 58 PTS, 22 REB, 21 AST, 3 3PM, 5 STL, 1 BLK",
+     "text": "Bench cost: about 50 PTS, 20 REB, 21 AST, 1 3PM, 5 STL, 1 BLK",
      "exact": true
     }
    ],
@@ -101,71 +119,70 @@
    ],
    "count": 1,
    "cost": {
-    "PTS": 58.0,
-    "REB": 22.0,
+    "PTS": 50.0,
+    "REB": 20.0,
     "AST": 21.0,
-    "3PM": 3.0,
+    "3PM": 1.0,
     "STL": 5.0,
     "BLK": 1.0,
-    "FGM": 20.0,
+    "FGM": 17.0,
     "FTM": 15.0,
     "DD": 2.0
    },
-   "text": "Lineup misses: 1 day (Wed 12/16) with brief starters on your bench who played. Cost: about 58 PTS, 22 REB, 21 AST, 3 3PM, 5 STL, 1 BLK. Not checkable from ESPN's daily totals: Tue 12/15 (the last saved lineup had brief starters on the bench).",
+   "text": "Lineup misses: 1 day (Wed 12/16) with brief starters on your bench who played. Cost: about 50 PTS, 20 REB, 21 AST, 1 3PM, 5 STL, 1 BLK. Not checkable from ESPN's daily totals: Tue 12/15 (the last saved lineup had brief starters on the bench).",
    "matchup_period": 9
   },
   "this_week": {
    "start": "2026-12-21",
    "end": "2026-12-25",
-   "days": [],
-   "unchecked": [
+   "days": [
     {
      "date": "2026-12-23",
      "names": [
-      "Ja'Kobe Walter",
-      "Zaccharie Risacher"
+      "Ja'Kobe Walter"
      ],
      "cost": {
-      "PTS": 19.0,
-      "REB": 7.0,
+      "PTS": 5.0,
+      "REB": 0.0,
       "AST": 0.0,
       "3PM": 1.0,
       "STL": 0.0,
-      "BLK": 2.0,
-      "FGM": 8.0,
+      "BLK": 0.0,
+      "FGM": 1.0,
       "FTM": 2.0,
       "DD": 0.0
      },
-     "text": "Bench cost: about 19 PTS, 7 REB, 1 3PM, 2 BLK",
-     "exact": false
+     "text": "Bench cost: about 5 PTS, 1 3PM",
+     "exact": true
     }
    ],
-   "count": 0,
+   "unchecked": [],
+   "count": 1,
    "cost": {
-    "PTS": 0.0,
+    "PTS": 5.0,
     "REB": 0.0,
     "AST": 0.0,
-    "3PM": 0.0,
+    "3PM": 1.0,
     "STL": 0.0,
     "BLK": 0.0,
-    "FGM": 0.0,
-    "FTM": 0.0,
+    "FGM": 1.0,
+    "FTM": 2.0,
     "DD": 0.0
    },
-   "text": "Lineup misses: none found. Every brief starter who played counted in ESPN. Not checkable from ESPN's daily totals: Wed 12/23 (the last saved lineup had brief starters on the bench).",
+   "text": "Lineup misses: 1 day (Wed 12/23) with brief starters on your bench who played. Cost: about 5 PTS, 1 3PM.",
    "matchup_period": 10
   },
   "season": {
-   "days": 5,
+   "days": 6,
    "cost": {
-    "PTS": 92.0,
-    "REB": 40.0,
+    "PTS": 89.0,
+    "REB": 38.0,
     "AST": 29.0,
-    "3PM": 6.0,
+    "3PM": 5.0,
     "STL": 10.0,
     "BLK": 1.0,
-    "FGM": 31.0,
-    "FTM": 24.0,
+    "FGM": 29.0,
+    "FTM": 26.0,
     "DD": 2.0
    },
    "dates": [
@@ -173,7 +190,8 @@
     "2026-10-23",
     "2026-11-02",
     "2026-11-13",
-    "2026-12-16"
+    "2026-12-16",
+    "2026-12-23"
    ]
   }
  }
