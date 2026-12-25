@@ -75,19 +75,24 @@ def defer_idle_swap(days):
 def activation_moves(bd):
     """Today's IR activations from the engine output (brief_data `ir_activations`): a healthy player in an IR slot
     makes ESPN refuse every add, so he comes off IR before anything else (claude/engine/ir-activation-spec.md).
-    Returns {activations, activate_ids, drop_ids, blocked, text}. `blocked`: an activation needs Mike to choose
-    the drop (every option is protected), so no add can be made today."""
+    Returns {activations, activate_ids, drop_ids, held, blocked, text}. `held`: players with no game today who wait on
+    IR (Dec 25 2026). `blocked`: no add can be made today, because someone is held or because an activation needs Mike
+    to choose the drop (every option is protected)."""
     acts = list(bd.get("ir_activations") or [])
-    done = [a for a in acts if not a.get("blocked")]
+    held = [a for a in acts if a.get("hold")]
+    done = [a for a in acts if not a.get("blocked") and not a.get("hold")]
     text = []
     for a in acts:
+        if a.get("hold"):
+            continue            # nothing to do in ESPN today
         if a.get("blocked"):
             text.append(f"choose a drop to move {a['player']['name']} off IR")
         else:
             text.append(f"{a['player']['name']} off IR" + (f" for {a['drop']['name']}" if a.get("drop") else ""))
     return {"activations": acts, "activate_ids": [str(a["player"]["id"]) for a in done],
             "drop_ids": [str(a["drop"]["id"]) for a in done if a.get("drop")],
-            "blocked": any(a.get("blocked") for a in acts), "text": text}
+            "held": [str(a["player"]["id"]) for a in held],
+            "blocked": any(a.get("blocked") or a.get("hold") for a in acts), "text": text}
 
 
 def select_moves(bd, wp, plan="daily"):

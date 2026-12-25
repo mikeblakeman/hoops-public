@@ -57,7 +57,10 @@ Follow `playbook/common.md` first.
    and if news rules out a planned add, promote the first healthy backup (its lineup card is in lineup_options).
    IR activations come first. A healthy player in an IR slot makes ESPN refuse EVERY add, so when
    `ir_activations` is not empty the brief's first action is "Drop X, then move Y off IR" (marked `activate`).
-   Never put an add ahead of it, and never write an add that needs a roster spot while a healthy player sits on IR.
+   Exception (since 2026-12-25): "Keep X on IR today. Make no adds." (marked `hold`) means X has no game left today
+   and bringing him back would cost players who fill slots tonight. Keep it as written: add nobody, activate nobody.
+   The "Plan ahead" line names his return day. If ESPN lists him out again, the hold no longer matters.
+   Never put an add ahead of an activation, and never write an add that needs a roster spot while a healthy player sits on IR.
    Before writing actions, check that each player in `lineup.ir` is still out (news or ESPN status). If one is
    healthy and the brief has no activation for him (the data run predates the news), make the activation the first
    action, pick the drop the same way (a non-protected player; ask `tools/ask.py` in interactive sessions), and

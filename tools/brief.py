@@ -315,9 +315,20 @@ def backup_text(bk, who="he"):
 
 
 def activation_actions(acts):
-    """The first actions of the day: move healthy players off IR (ESPN blocks every add until then)."""
+    """The first actions of the day: move healthy players off IR (ESPN blocks every add until then). Players with no
+    game left today are held on IR when bringing them back would not fill more slots (matchup.plan_activations)."""
     out = []
+    held = [a["player"]["name"] for a in acts or [] if a.get("hold")]
+    if held:
+        who = " and ".join([", ".join(held[:-1]), held[-1]] if len(held) > 1 else held)
+        out.append({"kind": "watch", "hold": True, "text": f"Keep {who} on IR today. Make no adds.",
+                    "why": f"ESPN no longer lists {'them' if len(held) > 1 else 'him'} as out, so every add is blocked "
+                           f"until {'they leave' if len(held) > 1 else 'he leaves'} IR. But there is no game left for "
+                           f"{'them' if len(held) > 1 else 'him'} today, and making room would cost you players who "
+                           "fill slots tonight. Wait for the next morning's brief."})
     for a in acts or []:
+        if a.get("hold"):
+            continue
         p = a["player"]
         who = f"{p['name']} ({p['team']})"
         if a.get("blocked"):
@@ -845,10 +856,10 @@ def build(snap, kind="morning", teams=None, plan="daily", pending=None, _nested=
         ir_ids, add_ids, drop_ids = strat["ir"], strat["adds"], strat["drops"]
         moves_txt, bench_ids = strategy_text(strat), strat["bench"]
         act_ids, act_drop_ids = strat.get("activate_ids", []), strat.get("activate_drop_ids", [])
-    if add_ids or drop_ids or ir_ids or bench_ids or act_ids:
+    if strat or add_ids or drop_ids or ir_ids or bench_ids or act_ids:   # a strategy with no moves still owns the card
         after = lineup_after(snap, bd["date"], add_ids, drop_ids, ir_ids, bench_ids, act_ids, act_drop_ids)
         if after:
-            lu = dict(after, after_moves=moves_txt)
+            lu = dict(after, after_moves=moves_txt or None)
             bd["lineup"] = lu   # the ledger logs the lineup the brief shows
         else:
             lu = dict(lu, after_moves=None)
@@ -874,7 +885,9 @@ def build(snap, kind="morning", teams=None, plan="daily", pending=None, _nested=
         room_left = int(room.get("empty") or 0) + len(room.get("via_ir") or []) - len(bd.get("fills") or [])
         if strat:
             room_left = int(room.get("empty") or 0) + len(strat["ir"]) - (len(strat["adds"]) - len(strat["drops"]))
-        if room_left > 0:
+        if any(a.get("hold") for a in act_first):
+            why = "ESPN blocks adds while a healthy player is on IR, and bringing him back today is not worth it."
+        elif room_left > 0:
             why = "You have an open roster spot: fill it with a free agent who plays today."
         elif step or top or (strat and strat["adds"]):
             why = ("Your roster is full, so filling them means dropping someone. The add above is the only drop "
@@ -1018,6 +1031,8 @@ def log_decisions(bd, kind, plan="daily"):
         new.append({"rec": "bench", "player_id": p["id"], "name": p["name"], "team": p["team"], "note": p.get("why", "")})
     acts = (bd.get("strategy_moves") or {}).get("activations") if bd.get("strategy_moves") else bd.get("ir_activations")
     for a in acts or []:
+        if a.get("hold"):
+            continue                # nothing to do today, so nothing to grade
         d = a.get("drop") or {}
         new.append({"rec": "ir_activate", "player_id": a["player"]["id"], "name": a["player"]["name"],
                     "team": a["player"]["team"], "related_id": d.get("id", ""),

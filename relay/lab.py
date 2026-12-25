@@ -213,7 +213,8 @@ def activate_ir(st, snap, day, scores=None):
         c = MU._context(D, d)
         if not c or not c["sps"] or not MU.ir_returns(D, d, c["sps"])["now"]:
             return [], False, None
-        acts, _D2, _c = MU.plan_activations(D, snap, d, c, st["protected"])
+        acts, _D2, _c = MU.plan_activations(D, snap, d, c, st["protected"],
+                                             fill=st.get("strategy") in ("fill_all", "smart_fill"))
     except Exception as e:  # noqa: BLE001
         return [f"activation rule failed ({type(e).__name__}); fallback used"] + normalize_ir(st, MU.Data(snap), day), \
             False, None
@@ -231,7 +232,8 @@ def activate_ir(st, snap, day, scores=None):
             r["slot"] = "BE"
     notes += [("activate: " + t) for t in am["text"]]
     if am["blocked"]:
-        notes.append("adds blocked: a healthy player is on IR and every drop is protected")
+        notes.append("no adds: " + ("held on IR today, no game" if am["held"] else
+                                    "a healthy player is on IR and every drop is protected"))
     return notes, am["blocked"], am
 
 
@@ -335,7 +337,9 @@ def activation_text(D, am):
     out = []
     for a in am["activations"]:
         n = a["player"]["name"]
-        if a.get("blocked"):
+        if a.get("hold"):
+            out.append(f"Keep {n} on IR today (no game)")
+        elif a.get("blocked"):
             out.append(f"Choose a drop to move {n} off IR")
         elif a.get("drop"):
             out.append(f"Drop {a['drop']['name']}, then move {n} off IR")
@@ -409,7 +413,8 @@ def decide_day(snap, day, lab=None, mode="live", run=None, missed=False):
             st["days"] = sorted(set(st.get("days", [])) | {day})
             st["last_date"] = day
             entry.update(decision={k: out.get(k, []) for k in ("ir", "adds", "drops", "bench")},
-                         activation=({"activate": am["activate_ids"], "drops": am["drop_ids"], "blocked": am["blocked"]}
+                         activation=({"activate": am["activate_ids"], "drops": am["drop_ids"], "blocked": am["blocked"],
+                                      "held": am["held"]}
                                      if am else None),
                          applied=applied, today=activation_text(Dp, am) + today_text(Dp, applied, out.get("notes", [])),
                          notes=entry["notes"] + out.get("notes", []) + notes,

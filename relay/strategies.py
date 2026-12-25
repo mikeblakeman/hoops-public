@@ -494,7 +494,7 @@ def real_decision(snap, day, sid):
     if final:
         out = final_week_upgrades(ctx, protected, out)
     if am["blocked"]:     # ESPN refuses every add while a healthy player sits on IR
-        out = dict(out, adds=[], drops=[], pairs=[], notes=out["notes"] + ["adds blocked until the IR activation"])
+        out = dict(out, adds=[], drops=[], pairs=[], notes=out["notes"] + ["no adds: ESPN blocks them while a healthy player is on IR"])
     out.update(activations=am["activations"], activate_ids=am["activate_ids"], activate_drop_ids=am["drop_ids"])
     Dx = ctx.data()
 

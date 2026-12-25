@@ -788,14 +788,56 @@ def choose_drop(D, roster, player, ctx, protected, empty=0):
                      if x["slot"] != "IR" and x["id"] != player["id"]), key=lambda t: -t[0])
     free = [(g, x) for g, x in scored if str(x["id"]) not in protected]
     if free:
-        return {"drop": free[0][1], "gain": free[0][0], "blocked": False, "options": []}
+        # ESPN will not drop a player whose game today has started
+        can = [(g, x) for g, x in free if not started(D, x, sps[0])]
+        if not can:
+            return {"drop": None, "gain": None, "blocked": False, "locked": True, "options": []}
+        return {"drop": can[0][1], "gain": can[0][0], "blocked": False, "options": []}
     return {"drop": None, "gain": None, "blocked": True, "options": scored[:2]}
 
 
-def plan_activations(D, snap, today, ctx=None, protected=None):
+def started(D, p, sp):
+    """Has his game on scoring period `sp` tipped already? Only ever true on the real current day."""
+    g = D.games.get((sp, p["team"]))
+    now = datetime.now(CT)
+    return bool(g and g.get("tip_ct") and D.sp_dates.get(sp) == now.date().isoformat()
+                and g["tip_ct"][:5] <= now.strftime("%H:%M"))
+
+
+def _starters(D, roster, sp, key):
+    return assign([p for p in roster if p["slot"] != "IR" and p["avail"] > 0 and plays(D, p, sp)], D.slots, key, True)[0]
+
+
+def _starters_with_adds(D, roster, sp, key, empty, protected, fill):
+    """How many lineup slots today's adds could fill from this roster. Room for adds: the empty roster spots, plus
+    the droppable players with no game today (a fill strategy) or one streaming spot (the one-spot plans)."""
+    idle = [p for p in roster if p["slot"] != "IR" and str(p["id"]) not in protected
+            and not (p["avail"] > 0 and plays(D, p, sp))]
+    room = max(0, empty) + (len(idle) if fill else 1)
+    pool = [p for pid, v in D.vals.items() if v.get("status") in FREE for p in [make_player(D, pid)] if p]
+    pool = sorted((p for p in pool if p["avail"] > 0 and plays(D, p, sp) and not started(D, p, sp)), key=key, reverse=True)
+    roster = list(roster)
+    n = len(_starters(D, roster, sp, key))
+    while room > 0 and n < len(D.slots):
+        x = next((x for x in pool if len(_starters(D, roster + [x], sp, key)) > n), None)
+        if x is None:
+            break
+        pool.remove(x)
+        roster.append(x)
+        n, room = n + 1, room - 1
+    return n
+
+
+def plan_activations(D, snap, today, ctx=None, protected=None, fill=None):
     """Healthy players stuck on IR today, each with the drop that frees his spot. Returns (activations, D after,
     ctx after). Activations are applied in order on the roster left by the ones before. A blocked one (every
-    possible drop is protected) changes nothing and blocks adds until Mike chooses."""
+    possible drop is protected) changes nothing and blocks adds until Mike chooses.
+
+    A player with no game left today can wait (`hold`): the only reason to bring him back is that ESPN blocks adds
+    until he leaves IR. So he is held, and no add is made, unless activating him and then adding fills more lineup
+    slots today than leaving the roster alone. Dec 25 2026: the brief said to drop three players with games that night
+    for Zion Williamson, Anthony Davis and Jamison Battle, who were all off. fill: today's adds can use every idle
+    unprotected player (default: whether D follows a fill strategy)."""
     ctx = ctx or _context(D, today)
     if not ctx or not ctx["sps"]:
         return [], D, ctx
@@ -803,30 +845,55 @@ def plan_activations(D, snap, today, ctx=None, protected=None):
     if not need:
         return [], D, ctx
     protected = {str(i) for i in (protected if protected is not None else protected_ids(snap, D))}
-    roster, O, sp0 = list(ctx["mine"]), ctx["O"], ctx["sps"][0]
-    empty = roster_room(D, [])[0]
-    acts, act_ids, drop_ids = [], [], []
-    for p in need:
-        ch = choose_drop(D, roster, p, ctx, protected, empty)
+    fill = getattr(D, "self_fill", False) if fill is None else fill
+    O, sp0, empty0 = ctx["O"], ctx["sps"][0], roster_room(D, [])[0]
+    status = lambda p: ((D.vals.get(p["id"]) or {}).get("injury_status") or "").upper()  # noqa: E731
+
+    def entry(p, **kw):
         g = D.games.get((sp0, p["team"]))
-        a = {"player": _pinfo(p, O, game=g), "drop": _pinfo(ch["drop"], O) if ch["drop"] else None,
-             "gain": None if ch["gain"] is None else round(ch["gain"], 3), "plays_today": bool(g),
-             "tip": g["tip_ct"] if g else None, "game": _game_words(g), "blocked": ch["blocked"],
-             "options": [dict(_pinfo(x, O), gain=round(gn, 3)) for gn, x in ch["options"]],
-             "status": ((D.vals.get(p["id"]) or {}).get("injury_status") or "").upper(),
-             "return_date": p.get("ret") or ""}
+        a = {"player": _pinfo(p, O, game=g), "drop": None, "gain": None, "plays_today": bool(g),
+             "tip": g["tip_ct"] if g else None, "game": _game_words(g), "blocked": False, "options": [],
+             "status": status(p), "return_date": p.get("ret") or ""}
         a["reason"] = ("ESPN shows him " + (a["status"].replace("_", " ").lower() or "active") +
                        (f" (return date {a['return_date']})" if a["return_date"] else "") +
                        ", so he cannot stay on IR, and ESPN blocks every add until he leaves it.")
-        acts.append(a)
-        if ch["blocked"]:
-            continue
-        roster = [dict(q, slot="BE") if q["id"] == p["id"] else q for q in roster if q is not ch["drop"]]
-        act_ids.append(p["id"])
-        if ch["drop"]:
-            drop_ids.append(ch["drop"]["id"])
-        else:
-            empty -= 1
+        return dict(a, **kw)
+
+    def bring_back(players):
+        """(entries, roster, empty spots, activated ids, dropped ids, players no drop is possible for today)"""
+        roster, empty, acts, act_ids, drop_ids, stuck = list(ctx["mine"]), empty0, [], [], [], []
+        for p in players:
+            ch = choose_drop(D, roster, p, ctx, protected, empty)
+            if ch.get("locked"):
+                stuck.append(p)
+                continue
+            acts.append(entry(p, drop=_pinfo(ch["drop"], O) if ch["drop"] else None,
+                              gain=None if ch["gain"] is None else round(ch["gain"], 3), blocked=ch["blocked"],
+                              options=[dict(_pinfo(x, O), gain=round(gn, 3)) for gn, x in ch["options"]]))
+            if ch["blocked"]:
+                continue
+            roster = [dict(q, slot="BE") if q["id"] == p["id"] else q for q in roster if q is not ch["drop"]]
+            act_ids.append(p["id"])
+            if ch["drop"]:
+                drop_ids.append(ch["drop"]["id"])
+            else:
+                empty -= 1
+        return acts, roster, empty, act_ids, drop_ids, stuck
+
+    can_play = [p for p in need if plays(D, p, sp0) and not started(D, p, sp0)
+                and max(p["avail"], avail_on(p, D.sp_dates.get(sp0, ""))) > 0]
+    waiting = [p for p in need if p not in can_play]
+    now_ = bring_back(can_play)
+    best, held = now_, waiting + now_[5]
+    if held and not now_[5] and not any(a["blocked"] for a in now_[0]):
+        everyone = bring_back(can_play + waiting)
+        blocked = any(a["blocked"] for a in everyone[0])      # someone would stay on IR: still no adds, so no gain
+        if not everyone[5] and not blocked and \
+                _starters_with_adds(D, everyone[1], sp0, ctx["key"], everyone[2], protected, fill) > \
+                len(_starters(D, now_[1], sp0, ctx["key"])):
+            best, held = everyone, []
+    acts, _roster, _empty, act_ids, drop_ids, _stuck = best
+    acts = acts + [entry(p, hold=True) for p in held]
     if not act_ids:
         return acts, D, ctx
     D2 = post_activation(D, act_ids, drop_ids)
@@ -838,7 +905,12 @@ def returns_later(D, snap, today, sps, stream_days=None, protected=None, players
     day's roster: today's open-spot adds (`add_ids`) kept, the players going to IR today on IR, and the streaming
     spot held by the plan's player that day. `players`: extra [(player, date)] for short IR stashes recommended
     today. Returns [{player, date, drop, gain, blocked, options}]."""
-    found = ir_returns(D, today, sps)["returning"] + list(players or [])
+    irs = ir_returns(D, today, sps)
+    # held on IR today (plan_activations): he comes back on the next day he plays, or the next day at the latest
+    later = [(sp, D.sp_dates[sp]) for sp in sps if D.sp_dates.get(sp, "") > today.isoformat()]
+    held = [(p, next((d for sp, d in later if plays(D, p, sp)), later[0][1])) for p in irs["now"]] if later else []
+    held_ids = {p["id"] for p, _d in held}
+    found = irs["returning"] + held + list(players or [])
     if not found:
         return []
     protected = {str(i) for i in (protected if protected is not None else protected_ids(snap, D))}
@@ -847,8 +919,8 @@ def returns_later(D, snap, today, sps, stream_days=None, protected=None, players
     if stream_days:
         d0 = stream_days[0]
         occ_now = d0.get("drop_id") if d0.get("swap") else d0.get("id")
-    out = []
-    for p, when in found:
+    out, back, gone = [], {}, set()       # who is back and who was dropped for him by then: one drop is used once
+    for p, when in sorted(found, key=lambda t: t[1]):
         c = _context(D, date.fromisoformat(when))
         if not c or not c["sps"]:
             continue
@@ -864,9 +936,17 @@ def returns_later(D, snap, today, sps, stream_days=None, protected=None, players
             x = make_player(D, holder)
             if x and not any(q["id"] == holder for q in roster):
                 roster.append(x)
+        roster = [dict(q, slot="BE", avail=max(q["avail"], avail_on(q, when))) if q["id"] in back else q
+                  for q in roster if q["id"] not in gone]
         cap_active = sum(int(v) for k, v in (D.settings.get("lineup_slots") or {}).items() if k != "IR")
         empty = max(0, cap_active - sum(1 for q in roster if q["slot"] != "IR"))
         ch = choose_drop(D, roster, p, c, protected, empty)
+        if ch["blocked"] and p["id"] in held_ids:
+            continue                          # today's action already asks Mike to choose
+        if not ch["blocked"]:
+            back[p["id"]] = when
+            if ch["drop"]:
+                gone.add(ch["drop"]["id"])
         out.append({"player": _pinfo(p, c["O"]), "date": when, "drop": _pinfo(ch["drop"], c["O"]) if ch["drop"] else None,
                     "gain": None if ch["gain"] is None else round(ch["gain"], 3), "blocked": ch["blocked"],
                     "options": [dict(_pinfo(x, c["O"]), gain=round(g, 3)) for g, x in ch["options"]]})
@@ -1034,7 +1114,7 @@ def build(snap, today=None, n_fa=60, n_moves=5, max_fills=4, D=None, with_trades
     if protected is None and ir_returns(D, today, ctx["sps"])["now"]:
         protected = protected_ids(snap, D, today)
     acts, D, ctx = plan_activations(D, snap, today, ctx, protected)
-    adds_blocked = any(a["blocked"] for a in acts)
+    adds_blocked = any(a["blocked"] or a.get("hold") for a in acts)
     mp, sps, prow, opp = ctx["mp"], ctx["sps"], ctx["prow"], ctx["opp"]
     mine, theirs, cur_m, cur_o = ctx["mine"], ctx["theirs"], ctx["cur_m"], ctx["cur_o"]
     opp_sim, O, gm, go, key = ctx["opp_sim"], ctx["O"], ctx["gm"], ctx["go"], ctx["key"]

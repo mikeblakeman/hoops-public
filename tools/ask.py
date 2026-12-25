@@ -184,7 +184,11 @@ class Ctx:
         self.activations = acts
         for x in acts:
             n = x["player"]["name"]
-            if x.get("blocked"):
+            if x.get("hold"):
+                self.notes.append(f"{n} is healthy but on IR with no game left today. Keep him there tonight and make no "
+                                  "adds: ESPN blocks every add until he leaves IR, and making room would cost you a "
+                                  "player who fills a slot tonight.")
+            elif x.get("blocked"):
                 opts = " or ".join(o["name"] for o in x.get("options") or []) or "someone"
                 self.notes.append(f"{n} is healthy but on IR, and every possible drop is protected. Choose: drop "
                                   f"{opts}, then move him off IR. ESPN blocks every add until then.")
@@ -192,7 +196,7 @@ class Ctx:
                 how = f"drop {x['drop']['name']}, then move him off IR" if x.get("drop") else "move him off IR"
                 self.notes.append(f"{n} is healthy but on IR. The brief's first move: {how} (ESPN blocks every add "
                                   "until then). These answers assume you did; pass --activate if you already have.")
-        if any(not x.get("blocked") for x in acts):
+        if any(not x.get("blocked") and not x.get("hold") for x in acts):
             self.D = D2
 
     def _pending(self, a):
