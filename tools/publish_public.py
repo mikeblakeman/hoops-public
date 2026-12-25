@@ -94,6 +94,11 @@ def main(snap, out):
     if (led / "lab" / "summary.json").exists():
         (out / "ledger" / "lab").mkdir()
         (out / "ledger" / "lab" / "summary.json").write_text(scrub((led / "lab" / "summary.json").read_text(), secrets))
+    # nightly audit roll-ups (team ids only), for the Monday review and interactive questions
+    for name in ("summary.json", "nights.csv"):
+        if (led / "audit" / name).exists():
+            (out / "ledger" / "audit").mkdir(exist_ok=True)
+            (out / "ledger" / "audit" / name).write_text(scrub((led / "audit" / name).read_text(), secrets))
     # daily category odds (no names), used for the brief page's week trend
     if (led / "context").exists():
         (out / "ledger" / "context").mkdir()

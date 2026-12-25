@@ -78,6 +78,15 @@ def yesterday_doc(snap):
         return None
 
 
+def audit_doc(day):
+    """The latest night's audit (relay/audit.py, written by the data job). Never breaks the brief."""
+    try:
+        from relay import audit
+        return audit.for_brief(LEDGER, day)
+    except Exception:  # noqa: BLE001
+        return None
+
+
 def model_check(snap):
     """How far the model has been off, and whether any correction is applied yet."""
     try:
@@ -906,6 +915,7 @@ def build(snap, kind="morning", teams=None, plan="daily", pending=None, _nested=
                      "previous": cfg["previous"], "followed": cfg["active"] if (strat or cfg["active"] == "current")
                      else "current"},
         "yesterday": yesterday_doc(snap),
+        "audit": audit_doc(bd["date"]),
         "model_check": model_check(snap),
         "opp_injuries": bd.get("opp_injuries", []),
         "injury_notes": [{"name": inj[i]["name"], "status": inj[i]["status"], "comment": inj[i]["comment"]}
@@ -1002,7 +1012,8 @@ def log_decisions(bd, kind, plan="daily"):
     mp = bd["matchup_period"]
     new = []
     for p in bd["lineup"]["starters"]:
-        new.append({"rec": "start", "player_id": p["id"], "name": p["name"], "team": p["team"]})
+        new.append({"rec": "start", "player_id": p["id"], "name": p["name"], "team": p["team"],
+                    "note": p.get("inj") or ""})     # the injury tag the brief saw (relay/audit.py)
     for p in bd["lineup"]["bench"]:
         new.append({"rec": "bench", "player_id": p["id"], "name": p["name"], "team": p["team"], "note": p.get("why", "")})
     acts = (bd.get("strategy_moves") or {}).get("activations") if bd.get("strategy_moves") else bd.get("ir_activations")

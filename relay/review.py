@@ -16,7 +16,7 @@ CATS = ["PTS", "FGM", "FTM", "3PM", "REB", "AST", "STL", "BLK", "DD", "FG%", "FT
 SHOW = ["PTS", "REB", "AST", "3PM", "STL", "BLK"]
 SID = {"PTS": "0", "BLK": "1", "STL": "2", "AST": "3", "REB": "6", "FGM": "13", "FGA": "14",
        "FTM": "15", "FTA": "16", "3PM": "17", "3PA": "18", "DD": "37"}
-OFF = {"BE", "IR"}
+OFF = {"BE", "IR", "LATE"}   # LATE: on the roster after the last saved lineup (night_rows)
 
 
 def _totals(t):
@@ -73,13 +73,22 @@ COST = ["PTS", "REB", "AST", "3PM", "STL", "BLK"]
 COST_ALL = COST + ["FGM", "FTM", "DD"]
 
 
-def brief_starters(ledger, day):
+PRELOCK_TIP = "17:00"   # games before this tip ahead of the pre-lock check: the morning brief was the plan
+
+
+def plan_order(D, sp):
+    """Which brief Mike acted on that night, first choice first."""
+    tips = [g.get("tip_ct") or "99" for (s, _t), g in D.games.items() if s == sp]
+    return ("morning", "prelock") if tips and min(tips) < PRELOCK_TIP else ("prelock", "morning")
+
+
+def brief_starters(ledger, day, order=("prelock", "morning")):
     """The brief's starters for `day` from the decision ledger (ledger/decisions.csv rec `start`): the pre-lock
-    build if it was logged, else the morning one. (None, None) when the ledger has neither."""
+    build if it was logged, else the morning one (`order`, see plan_order). (None, None) when the ledger has neither."""
     if not ledger:
         return None, None
     recs = [r for r in H.rows(Path(ledger) / "decisions.csv") if r.get("date") == day and r.get("rec") == "start"]
-    for kind in ("prelock", "morning"):
+    for kind in order:
         ids = [r["player_id"] for r in recs if r.get("kind") == kind]
         if ids:
             return ids, kind
@@ -95,26 +104,55 @@ def cost_text(cost):
 MATCH = ["PTS", "REB", "AST", "STL", "BLK", "3PM", "FGM", "FGA", "FTM", "FTA"]
 
 
-def _counted(played, official, saved_active):
-    """Which of Mike's players ESPN counted that day: the set of players who played whose lines add up to his
-    official daily totals, closest to the saved lineup. Mike can change his lineup after the last data run (Dec 16:
-    he moved Brunson, Zion and LaVine in after the 5:30 PM run), so the saved lineup alone overstates a miss.
-    None when no set matches (or there are too many players to search)."""
-    ids = sorted(played)
-    if len(ids) > 16:
-        return None
-    best = None
-    for mask in range(1 << len(ids)):
-        tot = dict.fromkeys(MATCH, 0.0)
-        pick = [ids[i] for i in range(len(ids)) if mask >> i & 1]
-        for pid in pick:
-            for k in MATCH:
-                tot[k] += played[pid].get(k, 0.0)
-        if all(abs(tot[k] - official.get(k, 0.0)) < 0.5 for k in MATCH):
-            moved = len(set(pick) ^ (saved_active & set(ids)))
-            if best is None or moved < best[0]:
-                best = (moved, set(pick))
-    return best[1] if best else None
+TOLERANCE = 3   # ESPN corrects single stats after the fact: total difference allowed over the ten stats in MATCH
+
+
+def counted(lines, official, active, tolerance=TOLERANCE):
+    """The players whose lines add up to `official` (within `tolerance` over the ten stats), as few changes as possible
+    from the saved lineup `active`. None when no set does."""
+    ids = sorted(lines, key=lambda p: -lines[p]["PTS"])
+    want = [official.get(k, 0.0) for k in MATCH]
+    vec = [[lines[p].get(k, 0.0) for k in MATCH] for p in ids]
+    left = [[0.0] * len(want) for _ in range(len(ids) + 1)]      # what the players still to be decided could add
+    for i in range(len(ids) - 1, -1, -1):
+        left[i] = [a + b for a, b in zip(left[i + 1], vec[i])]
+    best = [None]
+
+    def walk(i, got, pick):
+        if any(g > w + tolerance or g + r < w - tolerance for g, w, r in zip(got, want, left[i])):
+            return
+        if i == len(ids):
+            diff = sum(abs(g - w) for g, w in zip(got, want))
+            key = (diff, len(set(pick) ^ (active & set(ids))))
+            if diff <= tolerance and (best[0] is None or key < best[0][0]):
+                best[0] = (key, set(pick))
+            return
+        walk(i + 1, [g + v for g, v in zip(got, vec[i])], pick + [ids[i]])
+        walk(i + 1, got, pick)
+    walk(0, [0.0] * len(want), [])
+    return best[0][1] if best[0] else None
+
+
+def night_rows(snap, ledger, day, me):
+    """Mike's lineup rows for `day` plus the players it can miss, as bench rows: adds made after the last save (they
+    are in the next morning's lineup) and adds the brief called for (added late, dropped by morning)."""
+    snap = Path(snap)
+    nxt = (date.fromisoformat(day) + timedelta(days=1)).isoformat()
+    read = lambda d: [r for r in H.rows(snap / "history" / "lineups" / f"{d}.csv") if r["team_id"] == me]  # noqa: E731
+    out = read(day)
+    if not out:
+        return out
+    have = {r["player_id"] for r in out}
+    called = [r for r in H.rows(Path(ledger) / "decisions.csv") if r.get("date") == day
+              and r.get("rec") in ("add", "ir_activate")] if ledger else []
+    for r in [x for x in read(nxt) if x["slot"] != "IR"] + called:
+        if r["player_id"] not in have:
+            have.add(r["player_id"])
+            out.append({"team_id": me, "player_id": r["player_id"], "name": r.get("name", ""), "slot": "LATE",
+                        "pro_team": r.get("pro_team") or r.get("team") or ""})
+    # activated after the last save: ESPN's totals decide whether he counted
+    return [dict(r, slot="LATE") if r["slot"] == "IR" and any(c["player_id"] == r["player_id"] for c in called) else r
+            for r in out]
 
 
 def bench_misses(day_lines, my_rows, starters, n_slots, official=None):
@@ -134,14 +172,16 @@ def bench_misses(day_lines, my_rows, starters, n_slots, official=None):
     saved_active = {str(r["player_id"]) for r in rows if r.get("slot") not in OFF}
     if official and played and not any(official.get(k) for k in MATCH):
         official = None   # a scoreboard saved before ESPN processed the day (Dec 15 2026 read 0): not usable
-    counted = _counted(played, official, saved_active) if official else None
-    if counted is not None:
-        misses = [pid for pid in played if pid in st and pid not in counted]
+    cset = counted(played, official, saved_active) if official else None
+    if cset is not None:
+        # an add that was never made did not sit on the bench: the nightly audit lists it, this line does not
+        late = {str(r["player_id"]) for r in rows if r.get("slot") == "LATE"}
+        misses = [pid for pid in played if pid in st and pid not in cset and pid not in late]
         if not misses:
             return None
-        brief = [pid for pid in played if pid in st]
+        brief = [pid for pid in played if pid in st and (pid in cset or pid not in late)]
         cost = {k: sum(played[p].get(k, 0.0) for p in brief) - official.get(k, 0.0) for k in COST_ALL}
-        displaced = [pid for pid in counted if pid not in st]
+        displaced = [pid for pid in cset if pid not in st]
     else:
         misses = [str(r["player_id"]) for r in rows if r.get("slot") == "BE" and str(r["player_id"]) in st
                   and str(r["player_id"]) in played]
@@ -157,7 +197,7 @@ def bench_misses(day_lines, my_rows, starters, n_slots, official=None):
     cost = {k: round(v, 1) for k, v in cost.items()}
     return {"players": [{"name": name[p], "act": {k: round(played[p][k]) for k in SHOW}} for p in misses],
             "displaced": [name[p] for p in displaced], "cost": cost, "text": cost_text(cost),
-            "exact": counted is not None}
+            "exact": cset is not None}
 
 
 def official_day(D, snap, day, me=None):
@@ -200,10 +240,10 @@ def lineup_misses(snap, ledger, start, end, lines=None, D=None):
     D = D or MU.Data(snap)
     days, total, maybe = [], {k: 0.0 for k in COST_ALL}, []
     for day in sorted(d for d in lines if start <= d <= end):
-        ids, _kind = brief_starters(ledger, day)
+        ids, _kind = brief_starters(ledger, day, plan_order(D, next((s for s, d in D.sp_dates.items() if d == day), None)))
         if not ids:
             continue
-        my_rows = [r for r in H.rows(snap / "history" / "lineups" / f"{day}.csv") if r["team_id"] == D.my_tid]
+        my_rows = night_rows(snap, ledger, day, D.my_tid)
         if not my_rows:
             continue
         try:
@@ -339,10 +379,10 @@ def yesterday(snap, day=None, ledger=None):
         top = max(bench, key=lambda p: p["act"]["PTS"])
         notes.append(f"On your bench and played: {top['name']} ({top['act']['PTS']} PTS).")
     # bench cost: brief starters who sat on the ESPN bench and played (lineup-check-spec.md item 6)
-    ids, src = brief_starters(ledger, day)
+    ids, src = brief_starters(ledger, day, plan_order(D, sp))
     if not ids and lrows:
         ids, src = model_ids, "model"
-    bc = bench_misses(lines[day], [r for r in lrows if r["team_id"] == D.my_tid], ids, len(D.slots),
+    bc = bench_misses(lines[day], night_rows(snap, ledger, day, D.my_tid), ids, len(D.slots),
                       me_act) if ids else None
     if bc:
         who = "brief" if src != "model" else "best lineup"

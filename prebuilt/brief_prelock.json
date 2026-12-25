@@ -1,8 +1,8 @@
 {
  "date": "2026-12-25",
  "kind": "prelock",
- "generated_ct": "2026-12-25T10:17-06:00",
- "data_run_ct": "2026-12-25T10:16-06:00",
+ "generated_ct": "2026-12-25T10:30-06:00",
+ "data_run_ct": "2026-12-25T10:29-06:00",
  "headline": "",
  "summary": "",
  "matchup": {
@@ -38,7 +38,7 @@
     "now_theirs": 0.836,
     "p": 0.538,
     "label": "toss-up",
-    "weight": 11.60909,
+    "weight": 11.60916,
     "att_mine": 194.0
    },
    {
@@ -115,7 +115,7 @@
     "now_theirs": 15.0,
     "p": 0.781,
     "label": "favored",
-    "weight": 0.04558,
+    "weight": 0.04557,
     "att_mine": null
    },
    {
@@ -137,7 +137,7 @@
     "now_theirs": 16.0,
     "p": 0.997,
     "label": "safe",
-    "weight": 0.0014,
+    "weight": 0.00141,
     "att_mine": null
    },
    {
@@ -159,8 +159,8 @@
     "now_theirs": 0.439,
     "p": 0.753,
     "label": "favored",
-    "weight": 11.8897,
-    "att_mine": 597.3
+    "weight": 11.88978,
+    "att_mine": 597.4
    }
   ],
   "trend": [
@@ -331,7 +331,7 @@
     "matchup_value": 0.8953,
     "line": {
      "PTS": 29.58,
-     "REB": 12.56,
+     "REB": 12.57,
      "AST": 2.89,
      "STL": 1.25,
      "BLK": 3.37,
@@ -1090,7 +1090,7 @@
     },
     {
      "cat": "FGM",
-     "mine": 397.7,
+     "mine": 397.8,
      "theirs": 337.2,
      "p": 0.974,
      "label": "safe"
@@ -1126,7 +1126,7 @@
     {
      "cat": "STL",
      "mine": 70.8,
-     "theirs": 59.3,
+     "theirs": 59.4,
      "p": 0.852,
      "label": "safe"
     },
@@ -2357,38 +2357,137 @@
   "notes": [],
   "bench_cost": null
  },
+ "audit": {
+  "date": "2026-12-23",
+  "matchup_period": 10,
+  "opponent_team_id": "2",
+  "status": "verified",
+  "plan": "prelock",
+  "starters": 10,
+  "forecast": 9.304,
+  "total": -1.912,
+  "next_forecast": 7.471,
+  "unexplained": 0.079,
+  "steps": [
+   {
+    "key": "availability",
+    "label": "Who played",
+    "value": -0.221,
+    "text": "Anthony Davis did not play (the brief had an injury tag on him)."
+   },
+   {
+    "key": "performance",
+    "label": "How they played",
+    "value": -0.751,
+    "text": "Best: Jalen Brunson (9-for-9 FT) and Zach LaVine (25 PTS, +7.2); worst: Darius Garland (2 PTS, -16.7) and Victor Wembanyama (7-for-19 FG)."
+   },
+   {
+    "key": "execution",
+    "label": "Your lineup",
+    "value": -0.066,
+    "text": "Ja'Kobe Walter was on your ESPN bench (5 PTS)."
+   },
+   {
+    "key": "opponent",
+    "label": "Opponent",
+    "value": -0.874,
+    "text": "They scored 226 PTS, 29 more than expected."
+   }
+  ],
+  "minutes": -0.347,
+  "output": -0.404,
+  "not_counted": [
+   {
+    "name": "Ja'Kobe Walter",
+    "why": "on your ESPN bench",
+    "pts": 5
+   }
+  ],
+  "adds": null,
+  "mistakes": [
+   {
+    "cause": "lineup not set",
+    "expected_cost": 0.19,
+    "cost": 0.07,
+    "names": [
+     "Ja'Kobe Walter"
+    ],
+    "text": "Lineup not set: Ja'Kobe Walter sat on your bench and played."
+   }
+  ],
+  "note": null,
+  "headline": "Wed Dec 23: -1.9 categories, mostly a big night for your opponent. One small mistake: lineup not set: Ja'Kobe Walter sat on your bench and played.",
+  "week": {
+   "nights": 3,
+   "verified": 3,
+   "total": -1.66,
+   "steps": {
+    "availability": -0.22,
+    "performance": -1.22,
+    "execution": -0.01,
+    "opponent": -0.21
+   },
+   "typical": {
+    "availability": 0.07,
+    "performance": 0.41,
+    "execution": 0.25,
+    "opponent": 0.51
+   },
+   "adds": 10,
+   "adds_won": 8,
+   "mistakes": [
+    {
+     "date": "2026-12-23",
+     "cause": "lineup not set",
+     "cost": 0.07,
+     "names": [
+      "Ja'Kobe Walter"
+     ]
+    }
+   ]
+  },
+  "repeats": [
+   {
+    "cause": "lineup not set",
+    "dates": [
+     "2026-12-16",
+     "2026-12-23"
+    ]
+   }
+  ]
+ },
  "model_check": {
-  "through": "2026-12-24",
-  "days": 63,
-  "player_games": 9717,
+  "through": "2026-12-23",
+  "days": 62,
+  "player_games": 9716,
   "min_games_needed": 600,
   "active": true,
   "raw_ratio": {
-   "PTS": 0.9472,
-   "REB": 0.9528,
-   "AST": 0.9584,
-   "STL": 0.9576,
-   "BLK": 0.9249,
+   "PTS": 0.9473,
+   "REB": 0.9529,
+   "AST": 0.9585,
+   "STL": 0.9577,
+   "BLK": 0.925,
    "3PM": 0.9812,
-   "3PA": 0.9872,
+   "3PA": 0.9871,
    "FGM": 0.9375,
-   "FGA": 0.9513,
-   "FTM": 0.9669,
-   "FTA": 0.9691,
+   "FGA": 0.9514,
+   "FTM": 0.967,
+   "FTA": 0.9692,
    "DD": 0.9309
   },
   "factors": {
    "PTS": 0.9543,
-   "REB": 0.9591,
+   "REB": 0.9592,
    "AST": 0.964,
-   "STL": 0.9633,
-   "BLK": 0.9349,
+   "STL": 0.9634,
+   "BLK": 0.935,
    "3PM": 0.9837,
    "3PA": 0.9889,
-   "FGM": 0.9458,
-   "FGA": 0.9578,
-   "FTM": 0.9713,
-   "FTA": 0.9732,
+   "FGM": 0.9459,
+   "FGA": 0.9579,
+   "FTM": 0.9714,
+   "FTA": 0.9733,
    "DD": 0.9401
   }
  },
@@ -2462,24 +2561,24 @@
  ],
  "injury_notes": [
   {
-   "name": "Darius Garland",
-   "status": "Day-To-Day",
-   "comment": "Garland (ankle) appeared to tweak his ankle during Wednesday's 114-109 win over the Warriors, Farbod Esnaashari of SI.com reports."
-  },
-  {
    "name": "Anthony Davis",
    "status": "Day-To-Day",
    "comment": "Davis (back) has been ruled out for Wednesday's game against Cleveland."
   },
   {
-   "name": "Kawhi Leonard",
-   "status": "Out",
-   "comment": "Leonard (knee) will be sidelined until at least the All-Star break after undergoing arthroscopic surgery to address swelling, NBA reporter Marc Stein reports."
-  },
-  {
    "name": "Zion Williamson",
    "status": "Day-To-Day",
    "comment": "Williamson (personal) has been ruled out for Wednesday's game against Oklahoma City, according to the Pelicans."
+  },
+  {
+   "name": "Darius Garland",
+   "status": "Day-To-Day",
+   "comment": "Garland (ankle) appeared to tweak his ankle during Wednesday's 114-109 win over the Warriors, Farbod Esnaashari of SI.com reports."
+  },
+  {
+   "name": "Kawhi Leonard",
+   "status": "Out",
+   "comment": "Leonard (knee) will be sidelined until at least the All-Star break after undergoing arthroscopic surgery to address swelling, NBA reporter Marc Stein reports."
   }
  ],
  "news": [],
@@ -2509,7 +2608,7 @@
   ],
   "needed": false,
   "phase": "prelock",
-  "data_run_ct": "2026-12-25T10:16-06:00",
+  "data_run_ct": "2026-12-25T10:29-06:00",
   "source": "rosters.csv",
   "action": null,
   "tomorrow": null
@@ -2747,7 +2846,7 @@
      "matchup_value": 0.8953,
      "line": {
       "PTS": 29.58,
-      "REB": 12.56,
+      "REB": 12.57,
       "AST": 2.89,
       "STL": 1.25,
       "BLK": 3.37,
@@ -3134,7 +3233,7 @@
      "matchup_value": 0.8953,
      "line": {
       "PTS": 29.58,
-      "REB": 12.56,
+      "REB": 12.57,
       "AST": 2.89,
       "STL": 1.25,
       "BLK": 3.37,
@@ -3521,7 +3620,7 @@
      "matchup_value": 0.8953,
      "line": {
       "PTS": 29.58,
-      "REB": 12.56,
+      "REB": 12.57,
       "AST": 2.89,
       "STL": 1.25,
       "BLK": 3.37,
@@ -3908,7 +4007,7 @@
      "matchup_value": 0.8953,
      "line": {
       "PTS": 29.58,
-      "REB": 12.56,
+      "REB": 12.57,
       "AST": 2.89,
       "STL": 1.25,
       "BLK": 3.37,
@@ -4277,9 +4376,9 @@
  "prebuilt": {
   "for_date": "2026-12-25",
   "kind": "prelock",
-  "built_ct": "2026-12-25T10:17-06:00",
-  "clock_ct": "2026-12-25T10:17-06:00",
-  "data_run_ct": "2026-12-25T10:16-06:00",
+  "built_ct": "2026-12-25T10:30-06:00",
+  "clock_ct": "2026-12-25T10:30-06:00",
+  "data_run_ct": "2026-12-25T10:29-06:00",
   "error": null
  }
 }

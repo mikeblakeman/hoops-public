@@ -101,6 +101,12 @@ Follow `playbook/common.md` first.
    each strategy's edge and status. When the active strategy is not `current`, the actions come from that strategy
    and the Week ahead card shows no streaming plan; if news changes one of its moves, edit `actions` and `lineup`
    together as in step 2.
+4c. Nightly audit (since 2026-12-25): `audit` explains the latest night with games, in expected categories: who
+   played, how they played, the lineup and the opponent. Never edit it. Put one sentence from `audit.headline` in the
+   summary (its date matters when last night had no games). If `audit.mistakes` is not empty, say what to do
+   differently today; if `audit.repeats` is not empty, say it has happened more than once in two weeks. If
+   `audit.status` is `provisional`, say ESPN had not finished the night and draw no conclusion. One night is never a
+   reason to suggest a strategy change: performance and the opponent are mostly luck.
 5. Mondays (or the first day of a new matchup): weekly review. Skip it, and leave `weekly` null, until a matchup
    has finished (the brief's `matchup_period` is 2 or later and `ledger/summary.json` exists).
    - Decisions: read `ledger/summary.json` (graded by the data job): `add_win_rate`, `adds_graded`, `add_edge`,
@@ -115,6 +121,9 @@ Follow `playbook/common.md` first.
    - Lineup misses: `ledger/summary.json` `lineup_misses.last_week.text` (brief starters who sat on Mike's ESPN
      bench and played, and what it cost). Copy it as `weekly.lineup_misses`, word for word. If
      `lineup_misses.season.days` is 2 or more, one lesson names it as a repeat.
+   - Audit: on the first day of a matchup `audit.week` covers the whole matchup that just ended. One lesson may use it
+     (for example "most of the loss was the opponent's Sunday, plus one lineup mistake"). The season is in
+     `ledger/audit/summary.json`.
    - Fill `weekly`: `result` (last matchup's category score), `add_win_rate`, `adds_graded`, `misses`, `sources`,
      `lineup_misses`, and 1 to 3 `lessons` (patterns only, never one-off outcomes). Append one line summarizing the week to the
      project doc `claude/log/decisions.md`.
