@@ -207,6 +207,12 @@ class Data:
         self.status = json.loads((snap / "status.json").read_text())
         self.vals = {r["player_id"]: r for r in _rows(snap / "valuations.csv")}
         self.roster = _rows(snap / "rosters.csv")
+        # ESPN's player pool can still say free agent after a team has added him; the rosters are right (Dec 25 2026:
+        # the brief said to add Neemias Queta, on another team since Dec 22, and two of his backups were taken too)
+        for r in self.roster:
+            v = self.vals.get(r["player_id"])
+            if v and v.get("status") in FREE:
+                self.vals[r["player_id"]] = dict(v, status="ONTEAM", on_team_id=r["team_id"])
         self.teams = {r["team_id"]: r for r in _rows(snap / "teams.csv")}
         self.sched = _rows(snap / "schedule.csv")
         self.cal = _rows(snap / "matchup_calendar.csv")
