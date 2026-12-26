@@ -1,16 +1,16 @@
 {
- "updated_ct": "2026-12-25T05:34-06:00",
+ "updated_ct": "2026-12-26T05:33-06:00",
  "control": "current",
  "active": "fill_all",
  "since": "2026-11-23",
  "rule": "A test is flagged when it has 4+ weeks of evidence (2+ live), wins 0.5+ more categories a week than the previous plan, is 90% likely to be better, not lucky, and also wins 0.5+ more a week than the plan in use.",
  "week": {
   "matchup_period": 10,
-  "days_scored": 3,
+  "days_scored": 4,
   "opponent_team_id": "2",
   "opponent": "Team 2"
  },
- "decided": "2026-12-25",
+ "decided": "2026-12-26",
  "decision_mode": "live",
  "strategies": [
   {
@@ -20,8 +20,8 @@
    "effort": "About 1 add a day",
    "is_control": true,
    "week": {
-    "cats_won": 3.5,
-    "days": 3
+    "cats_won": 3.0,
+    "days": 4
    },
    "season": {
     "weeks": 7,
@@ -32,14 +32,15 @@
     "smooth_edge": 0.0,
     "worst_week": 0.0
    },
-   "adds_per_day": 1.08,
+   "adds_per_day": 1.1,
    "status": "control",
    "today": [
-    "Move Zion Williamson to IR",
-    "Move Anthony Davis to IR",
-    "Move Naji Marshall to IR",
-    "Add Day'Ron Sharpe",
-    "Add Charles Bassey for Daniss Jenkins"
+    "Drop Cameron Johnson, then move Zion Williamson off IR",
+    "Drop Quentin Grimes, then move Jakob Poeltl off IR",
+    "Move Darius Garland to IR",
+    "Move Jakob Poeltl to IR",
+    "Add Aaron Gordon",
+    "Add Kelly Oubre Jr."
    ]
   },
   {
@@ -49,8 +50,8 @@
    "effort": "2 to 5 adds a day",
    "is_control": false,
    "week": {
-    "cats_won": 6.0,
-    "days": 3
+    "cats_won": 7.0,
+    "days": 4
    },
    "season": {
     "weeks": 7,
@@ -61,17 +62,18 @@
     "smooth_edge": 1.842,
     "worst_week": -1.0
    },
-   "adds_per_day": 3.36,
+   "adds_per_day": 3.4,
    "status": "proven",
    "today": [
-    "Move Zion Williamson to IR",
-    "Move Anthony Davis to IR",
-    "Add Tobias Harris",
-    "Add Charles Bassey",
-    "Add VJ Edgecombe for Ja'Kobe Walter",
-    "Add Baylor Scheierman for Naji Marshall",
-    "Add Quentin Grimes for Zaccharie Risacher",
-    "Add Derrick Jones Jr. for Isaiah Joe"
+    "Drop Brandon Williams, then move Zion Williamson off IR",
+    "Drop Charles Bassey, then move Anthony Davis off IR",
+    "Move Darius Garland to IR",
+    "Add Brook Lopez",
+    "Add Duncan Robinson for Baylor Scheierman",
+    "Add Kevin Porter Jr. for Derrick Jones Jr.",
+    "Add Day'Ron Sharpe for Quentin Grimes",
+    "Add Egor Demin for VJ Edgecombe",
+    "Add Jerami Grant for Tobias Harris"
    ]
   },
   {
@@ -81,8 +83,8 @@
    "effort": "1 to 3 adds a day",
    "is_control": false,
    "week": {
-    "cats_won": 3.5,
-    "days": 3
+    "cats_won": 4.0,
+    "days": 4
    },
    "season": {
     "weeks": 7,
@@ -93,14 +95,15 @@
     "smooth_edge": 1.085,
     "worst_week": -5.0
    },
-   "adds_per_day": 2.05,
+   "adds_per_day": 2.06,
    "status": "ahead",
    "today": [
-    "Move Zion Williamson to IR",
-    "Move Anthony Davis to IR",
-    "Add Charles Bassey",
-    "Add Tobias Harris",
-    "Add Derrick Jones Jr. for Naji Marshall"
+    "Drop Quentin Grimes, then move Zion Williamson off IR",
+    "Drop Derrick Jones Jr., then move Anthony Davis off IR",
+    "Move Darius Garland to IR",
+    "Add Day'Ron Sharpe for Charles Bassey",
+    "Add Aaron Gordon",
+    "Add Kelly Oubre Jr. for Tobias Harris"
    ]
   },
   {
@@ -110,8 +113,8 @@
    "effort": "About 2 adds a day",
    "is_control": false,
    "week": {
-    "cats_won": 3.5,
-    "days": 3
+    "cats_won": 3.0,
+    "days": 4
    },
    "season": {
     "weeks": 7,
@@ -122,15 +125,15 @@
     "smooth_edge": 0.603,
     "worst_week": -1.0
    },
-   "adds_per_day": 1.61,
+   "adds_per_day": 1.63,
    "status": "trails_active",
    "today": [
-    "Move Zion Williamson to IR",
-    "Move Anthony Davis to IR",
-    "Add Jusuf Nurkic",
-    "Add Tobias Harris",
-    "Add Charles Bassey for Daniss Jenkins",
-    "Spot B: add Baylor Scheierman"
+    "Drop Cameron Johnson, then move Zion Williamson off IR",
+    "Drop Quentin Grimes, then move Anthony Davis off IR",
+    "Move Darius Garland to IR",
+    "Add Kelly Oubre Jr.",
+    "Add Danny Wolf for Charles Bassey",
+    "Spot B: add Khaman Maluach"
    ]
   },
   {
@@ -163,8 +166,8 @@
    "effort": "Under 1 add a week",
    "is_control": false,
    "week": {
-    "cats_won": 3.5,
-    "days": 3
+    "cats_won": 4.0,
+    "days": 4
    },
    "season": {
     "weeks": 7,
@@ -175,13 +178,13 @@
     "smooth_edge": -0.383,
     "worst_week": -3.0
    },
-   "adds_per_day": 0.38,
+   "adds_per_day": 0.4,
    "status": "reference",
    "today": [
-    "Move Zion Williamson to IR",
-    "Move Anthony Davis to IR",
-    "Add Day'Ron Sharpe",
-    "Add Tobias Harris"
+    "Drop Cameron Johnson, then move Zion Williamson off IR",
+    "Drop Quentin Grimes, then move Anthony Davis off IR",
+    "Move Darius Garland to IR",
+    "Add Aaron Gordon"
    ]
   }
  ],
