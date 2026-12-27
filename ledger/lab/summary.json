@@ -1,16 +1,16 @@
 {
- "updated_ct": "2026-12-26T05:33-06:00",
+ "updated_ct": "2026-12-27T05:33-06:00",
  "control": "current",
  "active": "fill_all",
  "since": "2026-11-23",
  "rule": "A test is flagged when it has 4+ weeks of evidence (2+ live), wins 0.5+ more categories a week than the previous plan, is 90% likely to be better, not lucky, and also wins 0.5+ more a week than the plan in use.",
  "week": {
   "matchup_period": 10,
-  "days_scored": 4,
+  "days_scored": 5,
   "opponent_team_id": "2",
   "opponent": "Team 2"
  },
- "decided": "2026-12-26",
+ "decided": "2026-12-27",
  "decision_mode": "live",
  "strategies": [
   {
@@ -20,8 +20,8 @@
    "effort": "About 1 add a day",
    "is_control": true,
    "week": {
-    "cats_won": 3.0,
-    "days": 4
+    "cats_won": 4.0,
+    "days": 5
    },
    "season": {
     "weeks": 7,
@@ -32,15 +32,11 @@
     "smooth_edge": 0.0,
     "worst_week": 0.0
    },
-   "adds_per_day": 1.1,
+   "adds_per_day": 1.11,
    "status": "control",
    "today": [
-    "Drop Cameron Johnson, then move Zion Williamson off IR",
-    "Drop Quentin Grimes, then move Jakob Poeltl off IR",
-    "Move Darius Garland to IR",
-    "Move Jakob Poeltl to IR",
-    "Add Aaron Gordon",
-    "Add Kelly Oubre Jr."
+    "Drop Naji Marshall, then move Darius Garland off IR",
+    "Keep Jakob Poeltl on IR today (no game)"
    ]
   },
   {
@@ -50,8 +46,8 @@
    "effort": "2 to 5 adds a day",
    "is_control": false,
    "week": {
-    "cats_won": 7.0,
-    "days": 4
+    "cats_won": 9.5,
+    "days": 5
    },
    "season": {
     "weeks": 7,
@@ -62,18 +58,10 @@
     "smooth_edge": 1.842,
     "worst_week": -1.0
    },
-   "adds_per_day": 3.4,
+   "adds_per_day": 3.44,
    "status": "proven",
    "today": [
-    "Drop Brandon Williams, then move Zion Williamson off IR",
-    "Drop Charles Bassey, then move Anthony Davis off IR",
-    "Move Darius Garland to IR",
-    "Add Brook Lopez",
-    "Add Duncan Robinson for Baylor Scheierman",
-    "Add Kevin Porter Jr. for Derrick Jones Jr.",
-    "Add Day'Ron Sharpe for Quentin Grimes",
-    "Add Egor Demin for VJ Edgecombe",
-    "Add Jerami Grant for Tobias Harris"
+    "Drop Brook Lopez, then move Darius Garland off IR"
    ]
   },
   {
@@ -83,8 +71,8 @@
    "effort": "1 to 3 adds a day",
    "is_control": false,
    "week": {
-    "cats_won": 4.0,
-    "days": 4
+    "cats_won": 5.0,
+    "days": 5
    },
    "season": {
     "weeks": 7,
@@ -95,15 +83,10 @@
     "smooth_edge": 1.085,
     "worst_week": -5.0
    },
-   "adds_per_day": 2.06,
+   "adds_per_day": 2.08,
    "status": "ahead",
    "today": [
-    "Drop Quentin Grimes, then move Zion Williamson off IR",
-    "Drop Derrick Jones Jr., then move Anthony Davis off IR",
-    "Move Darius Garland to IR",
-    "Add Day'Ron Sharpe for Charles Bassey",
-    "Add Aaron Gordon",
-    "Add Kelly Oubre Jr. for Tobias Harris"
+    "Drop Kevin Porter Jr., then move Darius Garland off IR"
    ]
   },
   {
@@ -113,8 +96,8 @@
    "effort": "About 2 adds a day",
    "is_control": false,
    "week": {
-    "cats_won": 3.0,
-    "days": 4
+    "cats_won": 5.0,
+    "days": 5
    },
    "season": {
     "weeks": 7,
@@ -128,12 +111,10 @@
    "adds_per_day": 1.63,
    "status": "trails_active",
    "today": [
-    "Drop Cameron Johnson, then move Zion Williamson off IR",
-    "Drop Quentin Grimes, then move Anthony Davis off IR",
-    "Move Darius Garland to IR",
-    "Add Kelly Oubre Jr.",
-    "Add Danny Wolf for Charles Bassey",
-    "Spot B: add Khaman Maluach"
+    "Drop Kevin Porter Jr., then move Darius Garland off IR",
+    "Move Jusuf Nurkic to IR",
+    "Add Tari Eason",
+    "Spot B: add Ryan Kalkbrenner"
    ]
   },
   {
@@ -166,8 +147,8 @@
    "effort": "Under 1 add a week",
    "is_control": false,
    "week": {
-    "cats_won": 4.0,
-    "days": 4
+    "cats_won": 5.0,
+    "days": 5
    },
    "season": {
     "weeks": 7,
@@ -178,13 +159,10 @@
     "smooth_edge": -0.383,
     "worst_week": -3.0
    },
-   "adds_per_day": 0.4,
+   "adds_per_day": 0.41,
    "status": "reference",
    "today": [
-    "Drop Cameron Johnson, then move Zion Williamson off IR",
-    "Drop Quentin Grimes, then move Anthony Davis off IR",
-    "Move Darius Garland to IR",
-    "Add Aaron Gordon"
+    "Drop Kevin Porter Jr., then move Darius Garland off IR"
    ]
   }
  ],
