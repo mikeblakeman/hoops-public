@@ -128,9 +128,9 @@ def check(snap, now):
     today = now.astimezone(CT).date()
     day = today.isoformat()
     D0 = MU.Data(snap)
-    out = {"checked_ct": now.astimezone(CT).isoformat(timespec="minutes"), "day": day, "games": 0, "ok": True,
+    out = {"checked_ct": now.astimezone(CT).isoformat(timespec="seconds"), "day": day, "games": 0, "ok": True,
            "ir": [], "ir_hold": [], "lineup": [], "too_late": [], "empty": [], "adds": [], "to_ir": [], "watch": [],
-           "slots": [], "notes": [], "deadline": None}
+           "slots": [], "roster": [], "notes": [], "deadline": None}
     sp = next((s for s, d in D0.sp_dates.items() if d == day), None)
     out["games"] = sum(1 for (s, _t) in D0.games if s == sp) // 2
     if not out["games"]:
@@ -219,7 +219,6 @@ def check(snap, now):
                "blocked": bool(a.get("blocked")), "options": [o["name"] for o in a.get("options") or []]}
         out["ir_hold" if a.get("hold") else "ir"].append(row)
     if out["empty"]:
-        out["to_ir"] = [p["name"] for p in dec["ir_players"]]
         games = {t: g for (s, t), g in D.games.items() if s == sp}
         for m in dec["moves"]:
             tip = (games.get(m["add"]["team"]) or {}).get("tip_ct") or ""
@@ -233,6 +232,10 @@ def check(snap, now):
     rank = {s: i for i, s in enumerate(MU.SLOT_ORDER)}
     out["slots"] = [dict(info(p), slot=s, started=p["id"] in fixed, change=p["id"] not in fixed and saved[p["id"]] != s)
                     for s, p in sorted(by_slot, key=lambda t: (rank[t[0]], info(t[1])["tip"]))]
+    # who is on the roster now, so the brief page can tick off adds and drops already made
+    out["roster"] = [{"id": str(x["player_id"]), "name": x.get("name"), "slot": x.get("slot")} for x in D0.roster
+                     if str(x["team_id"]) == D0.my_tid]
+    out["to_ir"] = [p["name"] for p in dec["ir_players"]]
     due = [m["tip"] for m in out["ir"] + out["lineup"] if m["tip"]]
     out["deadline"] = min(due) if due else None
     out["ok"] = not (out["ir"] or out["lineup"])
@@ -277,7 +280,7 @@ def lines(r):
                         + (f", in for {m['replaces']}" if m.get("replaces") else "") + f" (tips {LC.tip_label(m['tip'])})"))
         for m in bench:
             out.append(("item", f"{m['name']}: {m['frm']} to bench ({m['why']})"))
-    if r["adds"] or r["to_ir"]:
+    if r["adds"]:
         out.append(("sub", f"Still empty after that: {', '.join(r['empty'])}. The brief's adds"))
         for x in r["to_ir"]:
             out.append(("item", f"Move {x} to IR first, if ESPN still shows him Out"))
@@ -376,6 +379,9 @@ def main():
                 f.write(f"# ⚠️ {msg}\n")
         sys.exit(1)
     print("===== LINEUP CHECK =====\n" + text(r) + "\n===== END =====")
+    # one line for the Daily Brief page's "Check my lineup" button (its task saves this as lineup/latest)
+    r["head"] = lines(r)[0][1]
+    print("LINEUP_JSON " + json.dumps(r, separators=(",", ":")))
     if a.json:
         Path(a.json).write_text(json.dumps(r, indent=1))
     if a.md:

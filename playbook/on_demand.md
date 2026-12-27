@@ -11,6 +11,13 @@ Follow `playbook/common.md` first.
   players to start (and their tip times) and to bench. Lead the answer with it when it lists anyone. Morning data
   comes before his moves, so say to check again after the adds; moves passed with --added/--dropped are applied
   (an added player sits on the bench until he is started, as in ESPN).
+- "Check my lineup" (since 2026-12-26): the live answer, not the last data run. Never ask Mike for a screenshot. Add
+  the private repo to the session (push access), run `gh workflow run check-lineup.yml -R <private repo> --ref main`
+  (its full name is in the operating manual; never write it here, the mirror's leak scan blocks the publish), wait
+  about 20 seconds, then read the text between "===== LINEUP CHECK =====" and "===== END =====" in
+  `gh run view <id> -R <private repo> --log`. Pass on its first line and its fixes in order. It is read-only.
+  Player values come from the last data run; rosters, slots and injury tags are live. Mike can also start it himself:
+  Actions, Check my lineup, Run workflow; the answer is on the run's page. Code: `tools/check_lineup.py`.
 - Lineup check: before any "what should I do today" answer, check `lineup_check` in the brief doc (or ask.py
   `today`). A brief starter on Mike's ESPN bench is the first thing to fix, ahead of adds. Never answer "no moves
   today" while it lists anyone.
