@@ -1,16 +1,16 @@
 {
- "updated_ct": "2026-12-27T05:33-06:00",
+ "updated_ct": "2026-12-28T05:33-06:00",
  "control": "current",
  "active": "fill_all",
  "since": "2026-11-23",
  "rule": "A test is flagged when it has 4+ weeks of evidence (2+ live), wins 0.5+ more categories a week than the previous plan, is 90% likely to be better, not lucky, and also wins 0.5+ more a week than the plan in use.",
  "week": {
-  "matchup_period": 10,
-  "days_scored": 5,
-  "opponent_team_id": "2",
-  "opponent": "Team 2"
+  "matchup_period": 11,
+  "days_scored": 0,
+  "opponent_team_id": "5",
+  "opponent": "Team 5"
  },
- "decided": "2026-12-27",
+ "decided": "2026-12-28",
  "decision_mode": "live",
  "strategies": [
   {
@@ -20,23 +20,24 @@
    "effort": "About 1 add a day",
    "is_control": true,
    "week": {
-    "cats_won": 4.0,
-    "days": 5
+    "cats_won": null,
+    "days": 0
    },
    "season": {
     "weeks": 7,
     "live_weeks": 5,
-    "avg_cats_won": 7.07,
+    "avg_cats_won": 6.43,
     "edge": 0.0,
     "confidence": null,
     "smooth_edge": 0.0,
     "worst_week": 0.0
    },
-   "adds_per_day": 1.11,
+   "adds_per_day": 1.09,
    "status": "control",
    "today": [
-    "Drop Naji Marshall, then move Darius Garland off IR",
-    "Keep Jakob Poeltl on IR today (no game)"
+    "Add Grayson Allen",
+    "Add Quentin Grimes",
+    "Add Khaman Maluach for Jerami Grant"
    ]
   },
   {
@@ -46,22 +47,28 @@
    "effort": "2 to 5 adds a day",
    "is_control": false,
    "week": {
-    "cats_won": 9.5,
-    "days": 5
+    "cats_won": null,
+    "days": 0
    },
    "season": {
     "weeks": 7,
     "live_weeks": 5,
-    "avg_cats_won": 9.07,
-    "edge": 2.0,
-    "confidence": 0.986,
-    "smooth_edge": 1.842,
+    "avg_cats_won": 8.79,
+    "edge": 2.36,
+    "confidence": 0.995,
+    "smooth_edge": 2.239,
     "worst_week": -1.0
    },
-   "adds_per_day": 3.44,
+   "adds_per_day": 3.39,
    "status": "proven",
    "today": [
-    "Drop Brook Lopez, then move Darius Garland off IR"
+    "Add Collin Gillespie",
+    "Add Jakob Poeltl",
+    "Add Dejounte Murray for Jerami Grant",
+    "Add Christian Braun for Egor Demin",
+    "Add Sam Merrill for Duncan Robinson",
+    "Add Brandon Williams for Kevin Porter Jr.",
+    "Add Baylor Scheierman for Brook Lopez"
    ]
   },
   {
@@ -71,22 +78,25 @@
    "effort": "1 to 3 adds a day",
    "is_control": false,
    "week": {
-    "cats_won": 5.0,
-    "days": 5
+    "cats_won": null,
+    "days": 0
    },
    "season": {
     "weeks": 7,
     "live_weeks": 5,
-    "avg_cats_won": 7.57,
-    "edge": 0.5,
-    "confidence": 0.877,
-    "smooth_edge": 1.085,
+    "avg_cats_won": 6.86,
+    "edge": 0.43,
+    "confidence": 0.911,
+    "smooth_edge": 1.262,
     "worst_week": -5.0
    },
-   "adds_per_day": 2.08,
+   "adds_per_day": 2.05,
    "status": "ahead",
    "today": [
-    "Drop Kevin Porter Jr., then move Darius Garland off IR"
+    "Add Khaman Maluach",
+    "Add Sam Merrill",
+    "Add Baylor Scheierman for Jerami Grant",
+    "Add Christian Braun for Egor Demin"
    ]
   },
   {
@@ -96,25 +106,25 @@
    "effort": "About 2 adds a day",
    "is_control": false,
    "week": {
-    "cats_won": 5.0,
-    "days": 5
+    "cats_won": null,
+    "days": 0
    },
    "season": {
     "weeks": 7,
     "live_weeks": 5,
-    "avg_cats_won": 7.86,
-    "edge": 0.79,
-    "confidence": 0.948,
-    "smooth_edge": 0.603,
+    "avg_cats_won": 7.14,
+    "edge": 0.71,
+    "confidence": 0.942,
+    "smooth_edge": 0.588,
     "worst_week": -1.0
    },
-   "adds_per_day": 1.63,
+   "adds_per_day": 1.62,
    "status": "trails_active",
    "today": [
-    "Drop Kevin Porter Jr., then move Darius Garland off IR",
-    "Move Jusuf Nurkic to IR",
-    "Add Tari Eason",
-    "Spot B: add Ryan Kalkbrenner"
+    "Add Grayson Allen",
+    "Add Quentin Grimes",
+    "Add Khaman Maluach for Jerami Grant",
+    "Spot B: add Baylor Scheierman for Egor Demin"
    ]
   },
   {
@@ -132,8 +142,8 @@
     "live_weeks": 2,
     "avg_cats_won": 6.25,
     "edge": -1.12,
-    "confidence": 0.099,
-    "smooth_edge": -0.83,
+    "confidence": 0.1,
+    "smooth_edge": -0.831,
     "worst_week": -3.0
    },
    "adds_per_day": 0.68,
@@ -147,29 +157,30 @@
    "effort": "Under 1 add a week",
    "is_control": false,
    "week": {
-    "cats_won": 5.0,
-    "days": 5
+    "cats_won": null,
+    "days": 0
    },
    "season": {
     "weeks": 7,
     "live_weeks": 5,
-    "avg_cats_won": 6.57,
-    "edge": -0.5,
-    "confidence": 0.068,
-    "smooth_edge": -0.383,
+    "avg_cats_won": 6.0,
+    "edge": -0.43,
+    "confidence": 0.289,
+    "smooth_edge": -0.121,
     "worst_week": -3.0
    },
    "adds_per_day": 0.41,
    "status": "reference",
    "today": [
-    "Drop Kevin Porter Jr., then move Darius Garland off IR"
+    "Add Grayson Allen",
+    "Add Quentin Grimes"
    ]
   }
  ],
  "ready": null,
  "switch_back": null,
  "notes": [
-  "Weeks 1, 2, 3, 6 were replayed from saved data (backtest). At most 2 backtest weeks count as evidence.",
+  "Weeks 1, 2, 3, 6, 10 were replayed from saved data (backtest). At most 2 backtest weeks count as evidence.",
   "Limits: other managers do not react to paper moves, paper teams cannot react to late news the way the 5:03 PM check can, and paper totals will differ from your real results. These apply to every paper team equally, so the comparison stays fair."
  ]
 }
