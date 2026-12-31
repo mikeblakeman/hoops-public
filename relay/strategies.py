@@ -496,7 +496,7 @@ def cut_from_ir(out):
                 activate_drop_ids=[i for i in out["activate_drop_ids"] if i not in freed])
 
 
-def real_decision(snap, day, sid):
+def real_decision(snap, day, sid, ctx_cls=None):
     """Today's moves for Mike's REAL roster under strategy `sid` (the brief uses this when relay/strategy.json makes
     `sid` active). The paper lab keeps state across a week; the real team uses stateless versions of it:
     two_spots' spot B is recomputed each day and schedule_stack stacks only on the matchup's first day.
@@ -515,7 +515,7 @@ def real_decision(snap, day, sid):
         state["spot_b"] = spot_b_of(D, protected)
     if sid == "schedule_stack" and prow and day.isoformat() != prow["start"]:
         state["stacked"] = mp
-    ctx = Ctx(snap, day, rows, state=state)
+    ctx = (ctx_cls or Ctx)(snap, day, rows, state=state)     # ctx_cls: relay.pickup_trial's what-if view
     out = decide(sid, ctx, rows, protected, day)
     final = MV.final_week_on(day, sid)
     if final:

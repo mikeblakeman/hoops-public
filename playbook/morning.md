@@ -23,7 +23,7 @@ Follow `playbook/common.md` first.
    `trades.offers` are open trade offers from ESPN (since 2026-11-24): `kind` `offer_received` (another team proposed
    it; Mike has not answered) or `offer_sent` (Mike proposed it). An offer is NOT an accepted trade: never plan
    around it, never call it "pending" or say it will process. brief.py puts a "Trade offer" action first (kind
-   `trade_offer`) with the model's verdict (accept, close call or decline), the rest-of-season gain for each side, the
+   `trade_offer`) with the model's verdict (accept, close call or decline), the gain for each side (Mike's is scored mostly on the title weeks), the
    categories it moves, any keeper-four change, the best counter idea with that team, and when it lapses. Keep that
    action as written; if news changes a player in it (new long injury), add one sentence to its `why`.
 1c. Next opponent (last 3 days of a matchup only): `out/brief.json` has a `next_opponent` block (forecast vs next

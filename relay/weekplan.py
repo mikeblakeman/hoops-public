@@ -11,7 +11,7 @@ today's lineup. This module adds the day-by-day view:
   A second streaming spot is evaluated by freeing the cheapest rank 60+ non-keeper.
 - trades: league-wide 1-for-1, 2-for-1, 1-for-2 and 2-for-2 search, scored as each side's expected
   category wins per week from the first matchup a trade agreed today could count in through the fantasy
-  playoffs (playoff weeks count double); only deals that clearly help both sides reach `top`.
+  playoffs, mostly on the title weeks for Mike (TRADE_TITLE_SHARE); only deals that clearly help both sides reach `top`.
 
 Differences from matchup.py: availability is by day (injury return dates from
 injuries.csv) instead of one flat factor, and days of the current matchup that
@@ -196,18 +196,24 @@ def dp_path(sps, gain, top, occ_id, swap_cost):
 # ------------------------------------------------------------------ trades
 # Trade ideas for the brief's Trades card. A trade takes days to agree and ESPN holds it 48 hours for review, so the
 # search scores rest-of-season value, not this week: every full matchup from the first one a trade agreed today could
-# count in (TRADE_LEAD_DAYS) through the fantasy playoffs, with playoff weeks counting TRADE_PLAYOFF_WEIGHT times.
+# count in (TRADE_LEAD_DAYS) through the fantasy playoffs.
+# Weights (Mike approved 2026-12-31): the title weeks (every playoff round after the first, which the top two seeds
+# skip) carry TRADE_TITLE_SHARE of Mike's score, and all other weeks share the rest. Before, each playoff week counted
+# double and the two title weeks got 25%, although the season model had the bye at 99.9%. If the bye is ever in doubt,
+# lower TRADE_TITLE_SHARE. The partner has no such cushion, so his side keeps the old weights: every week once,
+# playoff weeks TRADE_PLAYOFF_WEIGHT times.
 # Each matchup is scored on its own (expected categories won against every other team that week, from day-by-day
 # lineups and injury return dates), then averaged, so the result reads "categories won a week".
 # Every 1-for-1, 2-for-1, 1-for-2 and 2-for-2 deal with each other team is screened on three sample weeks, and the
 # best TRADE_SCREEN are scored on the full season. Only deals that clearly help Mike (TRADE_SHOW_MIN) AND clearly
 # help the partner (TRADE_PARTNER_MIN) reach `top`; the closest misses are kept in `near`.
 TRADE_LEAD_DAYS = 4        # about 2 days to agree, plus ESPN's 48-hour review
-TRADE_PLAYOFF_WEIGHT = 2.0 # each fantasy playoff week counts double: the title is won there
+TRADE_TITLE_SHARE = 0.8    # share of Mike's score on the title weeks (semifinal and final)
+TRADE_PLAYOFF_WEIGHT = 2.0 # partner's side: each fantasy playoff week counts double
 TRADE_THIN_WEEK = 0.6      # weeks with under 60% of the usual NBA games (NBA Cup dates not set yet) are skipped
 TRADE_SCREEN = 80          # deals rescored on the full season after the quick screen
 TRADE_TARGETS = 14         # each partner's best players considered
-TRADE_SHOW_MIN = 0.20      # cats per week for Mike, rest of season (about 3 to 4 more category wins by the playoffs)
+TRADE_SHOW_MIN = 0.20      # cats per week for Mike, with his weights (mostly the title weeks)
 TRADE_PARTNER_MIN = 0.10   # cats per week for the partner: the offer must clearly help them too
 TRADE_FAIR = 0.85          # the partner gets at least this share of the value over replacement they give up ...
 TRADE_OVERPAY = (1.6, 1.5) # ... and Mike never gives more than 1.6x + 1.5 of the value he gets
@@ -331,12 +337,15 @@ def keeper_four(D, players):
 def trade_horizon(D, today):
     """The matchups a trade agreed today would count in: full matchups starting on or after today +
     TRADE_LEAD_DAYS, through the last playoff week. Thin weeks (NBA Cup dates not yet on the schedule) are skipped.
-    Returns (periods, info); each period is {mp, sps, weight, playoffs, start, end}."""
+    Returns (periods, info); each period is {mp, sps, weight, season_weight, playoffs, title, start, end}. `weight` is
+    Mike's (mostly the title weeks), `season_weight` the rest-of-season view used for the partner."""
     land = today + timedelta(days=TRADE_LEAD_DAYS)
     rows = sorted(D.cal, key=lambda r: int(r["matchup_period"]))
     future = [r for r in rows if (r.get("start") or "") >= land.isoformat()]
     games = sorted(int(MU._num(r.get("nba_games"), 0)) for r in rows if int(MU._num(r.get("nba_games"), 0)) > 0)
     typical = games[len(games) // 2] if games else 0
+    po_mps = [int(r["matchup_period"]) for r in rows if str(r.get("playoffs")) == "True"]
+    title_mps = set(po_mps[1:] or po_mps)      # round 1 is skipped with a bye
     periods, skipped = [], []
     for r in future:
         sps = [sp for sp in range(int(r["first_sp"]), int(r["last_sp"]) + 1) if sp in D.sp_dates]
@@ -348,24 +357,27 @@ def trade_horizon(D, today):
             continue
         po = str(r.get("playoffs")) == "True"
         periods.append({"mp": int(r["matchup_period"]), "sps": sps, "playoffs": po,
-                        "weight": TRADE_PLAYOFF_WEIGHT if po else 1.0, "start": r.get("start"), "end": r.get("end")})
+                        "title": int(r["matchup_period"]) in title_mps, "weight": 1.0,
+                        "season_weight": TRADE_PLAYOFF_WEIGHT if po else 1.0,
+                        "start": r.get("start"), "end": r.get("end")})
+    n_title = sum(1 for x in periods if x["title"])
+    if 0 < n_title < len(periods):
+        for x in periods:
+            x["weight"] = TRADE_TITLE_SHARE / n_title if x["title"] else (1 - TRADE_TITLE_SHARE) / (len(periods) - n_title)
     info = {"lands_by": land.isoformat(), "matchups": [x["mp"] for x in periods],
             "from_matchup": periods[0]["mp"] if periods else None, "from_date": periods[0]["start"] if periods else None,
             "to_matchup": periods[-1]["mp"] if periods else None, "weeks": len(periods),
             "playoff_weeks": sum(1 for x in periods if x["playoffs"]), "playoff_weight": TRADE_PLAYOFF_WEIGHT,
+            "title_matchups": [x["mp"] for x in periods if x["title"]], "title_share": TRADE_TITLE_SHARE,
             "skipped": skipped, "days": sum(len(x["sps"]) for x in periods)}
     return periods, info
 
 
 def _screen_periods(periods):
-    """Three sample weeks for the quick screen: the first, the middle of the regular season, and a playoff week."""
-    reg = [x for x in periods if not x["playoffs"]]
-    po = [x for x in periods if x["playoffs"]]
-    pick = []
-    for x in (reg[:1] + reg[len(reg) // 2:len(reg) // 2 + 1] + po[len(po) // 2:len(po) // 2 + 1]):
-        if x not in pick:
-            pick.append(x)
-    return pick or periods[:3]
+    """Sample weeks for the quick screen: the next full matchup and the title weeks (else the first three)."""
+    title = [x for x in periods if x["title"]]
+    other = [x for x in periods if not x["title"]]
+    return other[:1] + title if title else periods[:3]
 
 
 def offer_verdict(mine, keeper):
@@ -445,9 +457,11 @@ def trade_search(D, X, top_n=6, today=None, fill=None, offers=None, accepted_tx=
             out.append((mean, var))
         return out
 
-    def by_cat(t, tt, pers):
+    def by_cat(t, tt, pers, w=None):
         """Weighted average over the weeks of the chance to win each category against every other team.
-        Returns (all weeks, playoff weeks only or None)."""
+        Returns (all weeks, playoff weeks only or None). w: which weights (default: Mike's own for Mike, the
+        rest-of-season view for everyone else)."""
+        w = w or ("weight" if t == me else "season_weight")
         acc, accp, wsum, np_ = {}, {}, 0.0, 0
         for i, x in enumerate(pers):
             wk = {}
@@ -457,16 +471,16 @@ def trade_search(D, X, top_n=6, today=None, fill=None, offers=None, accepted_tx=
                     for c, y in O.items():
                         wk[c] = wk.get(c, 0.0) + y["p"] / (len(tt) - 1)
             for c, v in wk.items():
-                acc[c] = acc.get(c, 0.0) + x["weight"] * v
+                acc[c] = acc.get(c, 0.0) + x[w] * v
                 if x["playoffs"]:
                     accp[c] = accp.get(c, 0.0) + v
-            wsum += x["weight"]
+            wsum += x[w]
             np_ += 1 if x["playoffs"] else 0
         return ({c: v / wsum for c, v in acc.items()},
                 {c: v / np_ for c, v in accp.items()} if np_ else None)
 
-    def strength(t, tt, pers):
-        a, po = by_cat(t, tt, pers)
+    def strength(t, tt, pers, w=None):
+        a, po = by_cat(t, tt, pers, w)
         return sum(a.values()), (sum(po.values()) if po is not None else None)
 
     protected = {p["id"] for p in teams[me] if p["id"] in X.keepers}
@@ -558,6 +572,7 @@ def trade_search(D, X, top_n=6, today=None, fill=None, offers=None, accepted_tx=
     T = {t: totals(pl, periods, t) for t, pl in teams.items()}
     base = {t: strength(t, T, periods) for t in T}
     base_cat = {t: by_cat(t, T, periods)[0] for t in T}
+    base_season = strength(me, T, periods, "season_weight")[0]
     res = []
     for _sc, ot, outs, ins, give_v, get_v in screened[:TRADE_SCREEN]:
         new_mine, their_new, my_drop, their_drop = rosters_after(ot, outs, ins)
@@ -600,6 +615,8 @@ def trade_search(D, X, top_n=6, today=None, fill=None, offers=None, accepted_tx=
             "shape": f"{len(r['outs'])}-for-{len(r['ins'])}",
             "my_cats_per_week": round(r["mine"], 3),
             "their_cats_per_week": round(r["theirs"], 3),
+            # the same deal over the rest of the season, regular weeks included (what it costs before the title weeks)
+            "my_season_cats_per_week": round(strength(me, T2, periods, "season_weight")[0] - base_season, 3),
             "my_playoff_cats_per_week": rnd(r["mine_po"]),
             "their_playoff_cats_per_week": rnd(r["theirs_po"]),
             "my_categories": cat_moves(base_cat[me], by_cat(me, T2, periods)[0]),

@@ -153,9 +153,9 @@ def offer_actions(tdoc, drop_ids=()):
         cats = o.get("my_categories") or []
         up = [c["cat"] for c in cats if c["delta"] > 0][:3]
         down = [c["cat"] for c in sorted(cats, key=lambda c: c["delta"]) if c["delta"] < 0][:3]
-        why = [f"Rest of season: {mine:+.2f} categories won a week for you, {theirs:+.2f} for them"
-               + (f" (playoff weeks {o['my_playoff_cats_per_week']:+.2f} for you)"
-                  if o.get("my_playoff_cats_per_week") is not None else "") + "."]
+        why = [f"Scored mostly on the title weeks: {mine:+.2f} categories won a week for you. Rest of season: "
+               + (f"{o['my_season_cats_per_week']:+.2f} for you, " if o.get("my_season_cats_per_week") is not None else "")
+               + f"{theirs:+.2f} for them."]
         if down:
             why.append("Hurts " + ", ".join(down) + ("; helps " + ", ".join(up) if up else "") + ".")
         elif up:
