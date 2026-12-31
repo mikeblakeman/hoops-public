@@ -25,9 +25,10 @@ from relay.moves import IDLE_GAIN, activation_moves, defer_idle_swap, load_final
 LEDGER = ROOT / "ledger"
 DEC_FIELDS = ["date", "kind", "matchup_period", "rec", "player_id", "name", "team",
               "related_id", "related_name", "gain", "note"]
-# When a day's log stops changing: the 7:23 AM brief and the 5:03 PM pre-lock check are what Mike acts on. A later run
+# When a day's log stops changing: the 7:23 AM brief and the pre-lock check (starts 5:13 PM, on the page by 5:20
+# since 2026-12-31) are what Mike acts on. A later run
 # sees his adds already made, so it would log a day with no adds (55 of 98 adds were lost that way, Nov 24 to Dec 24).
-LOG_FREEZE = {"morning": (7, 23), "prelock": (17, 3)}
+LOG_FREEZE = {"morning": (7, 23), "prelock": (17, 20)}
 # the brief page renders every pickup as "Add X ... Drop Y"; a fill drops no one
 OPEN_SPOT = {"id": "", "name": "no one (open spot)", "team": "", "pos": "", "inj": "", "line": {}, "helps": []}
 

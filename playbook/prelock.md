@@ -4,7 +4,7 @@ Follow `playbook/common.md` first.
 
 1. ArtifactData get `brief/latest` on the brief page (note its version).
 1b. LINEUP CHECK FIRST (since 2026-12-21; Dec 16 cost about 58 points, 22 rebounds and 21 assists). The pre-lock
-   build's `lineup_check` compares Mike's saved ESPN lineup (the 4:21 PM data) with the brief's lineup. When
+   build's `lineup_check` compares Mike's saved ESPN lineup (from the data run just before this check) with the brief's lineup. When
    `lineup_check.needed` is true, the build's first action (kind `lineup`, right after any IR activation) reads
    "Set your lineup in ESPN: start X (tip), ...; bench Y, ...". Then:
    - the FIRST prelock note is that action's text, word for word (every player with his tip time);
@@ -19,6 +19,10 @@ Follow `playbook/common.md` first.
    the lineup check. Replace the morning's `actions`, `moves` and `alternatives` with the pre-lock build's, and suggest
    no pickup or IR move in steps 2b, 3, 3b or 3c, only lineup swaps. If an action is marked `early_tomorrow`, its text
    is always a note, closed or not.
+1d. EARLY CHECK (since 2026-12-31): on days whose first tip comes before the evening check, an extra run starts about
+   75 minutes before that tip. It is the last chance for roster moves that day, so it lists every add, drop and IR move
+   still to make, in order, with backups and the deadline. It saves `briefs/<date>-early`. The evening check still
+   runs, for lineup swaps only.
 2. Fresh pre-lock build: `~/out/prelock.json` (from `prebuilt/brief_prelock.json` with names restored, see
    common.md 3b; built by the newest data run with the `daily` plan). If `brief/latest` used another
    `week.plan_used`, keep the morning's actions and week card and use the pre-lock build only for injuries and the

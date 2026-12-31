@@ -842,7 +842,7 @@ def started(D, p, sp):
 # ESPN closes adds, drops and IR moves for the whole day when the day's FIRST game tips (roster_lock
 # FIRSTGAME_SCORINGPERIOD); later ones count from tomorrow. Lineup slots still lock player by player. Dec 31 2026: the
 # first tip was 12:00 PM CT, and the brief was still telling Mike at 12:40 to add players whose games were later.
-EARLY_TIP = "17:30"     # a first tip before this comes ahead of (or on top of) the 5:03 PM pre-lock check
+EARLY_TIP = "17:30"     # a first tip before this comes ahead of (or on top of) the 5:13 PM pre-lock check
 
 
 def roster_deadline(D, sp):

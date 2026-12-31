@@ -50,7 +50,7 @@ WEEK_FIELDS = ["matchup_period", "strategy", "mode", "start", "end", "days", "de
 RULE = ("A test is flagged when it has 4+ weeks of evidence (2+ live), wins 0.5+ more categories a week than the "
         "previous plan, is 90% likely to be better, not lucky, and also wins 0.5+ more a week than the plan in use.")
 LIMITS = ("Limits: other managers do not react to paper moves, paper teams cannot react to late news the way the "
-          "5:03 PM check can, and paper totals will differ from your real results. These apply to every paper team "
+          "5:13 PM check can, and paper totals will differ from your real results. These apply to every paper team "
           "equally, so the comparison stays fair.")
 MIN_WEEKS, MIN_LIVE, MAX_BACKTEST, MIN_EDGE, MAX_P, DISASTER = 4, 2, 2, 0.5, 0.10, 2.0
 SWITCH_BACK_WEEKS = 3
