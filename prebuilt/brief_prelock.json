@@ -1,9 +1,9 @@
 {
  "date": "2026-12-31",
  "kind": "prelock",
- "generated_ct": "2026-12-31T10:50-06:00",
- "data_run_ct": "2026-12-31T10:48-06:00",
- "headline": "Set your lineup in ESPN: start Victor Wembanyama (12:00 PM), Aaron Nesmith (2:00 PM), Donovan Mitchell (2:00 PM), Zach LaVine (5:00 PM); bench Isaiah Joe, Trae Young. Your saved lineup has them on the bench.",
+ "generated_ct": "2026-12-31T12:00-06:00",
+ "data_run_ct": "2026-12-31T11:58-06:00",
+ "headline": "Set your lineup in ESPN: start Aaron Nesmith (2:00 PM), Donovan Mitchell (2:00 PM), Zach LaVine (5:00 PM); bench Isaiah Joe, Trae Young. Your saved lineup has them on the bench.",
  "summary": "",
  "matchup": {
   "matchup_period": 11,
@@ -259,8 +259,8 @@
   },
   {
    "kind": "lineup",
-   "text": "Set your lineup in ESPN: start Victor Wembanyama (12:00 PM), Aaron Nesmith (2:00 PM), Donovan Mitchell (2:00 PM), Zach LaVine (5:00 PM); bench Isaiah Joe, Trae Young. Your saved lineup has them on the bench.",
-   "why": "ESPN keeps your lineup from day to day, so it does not move anyone back in for you. In the 10:48 AM CT data, Victor Wembanyama, Aaron Nesmith, Donovan Mitchell, Zach LaVine are on your bench with a game tonight. 4 active slots are empty. Isaiah Joe, Trae Young have no game (or are out), so their slots can go to a starter. Each player locks at his own tip.",
+   "text": "Set your lineup in ESPN: start Aaron Nesmith (2:00 PM), Donovan Mitchell (2:00 PM), Zach LaVine (5:00 PM); bench Isaiah Joe, Trae Young. Your saved lineup has them on the bench.",
+   "why": "ESPN keeps your lineup from day to day, so it does not move anyone back in for you. In the 11:58 AM CT data, Aaron Nesmith, Donovan Mitchell, Zach LaVine are on your bench with a game tonight. 4 active slots are empty. Isaiah Joe, Trae Young have no game (or are out), so their slots can go to a starter. Already locked (game started): Victor Wembanyama. Each player locks at his own tip.",
    "lineup_check": true
   },
   {
@@ -2296,14 +2296,14 @@
  ],
  "injury_notes": [
   {
-   "name": "Anthony Davis",
-   "status": "Day-To-Day",
-   "comment": "Davis (trade pending) will not play in Wednesday's game against the Rockets, Anthony Slater of ESPN.com reports."
-  },
-  {
    "name": "Darius Garland",
    "status": "Out",
    "comment": "Garland (ankle) is questionable for Thursday's game in Cleveland."
+  },
+  {
+   "name": "Anthony Davis",
+   "status": "Day-To-Day",
+   "comment": "Davis (trade pending) will not play in Wednesday's game against the Rockets, Anthony Slater of ESPN.com reports."
   },
   {
    "name": "Kawhi Leonard",
@@ -2325,18 +2325,6 @@
  "lineup_check": {
   "day": "2026-12-31",
   "bench_should_start": [
-   {
-    "id": "5104157",
-    "name": "Victor Wembanyama",
-    "team": "SAS",
-    "slot": "BE",
-    "tip": "12:00",
-    "opp": "CHA",
-    "locked": false,
-    "game": true,
-    "out": false,
-    "brief_slot": "C"
-   },
    {
     "id": "4396909",
     "name": "Aaron Nesmith",
@@ -2432,7 +2420,20 @@
     "why": "no game"
    }
   ],
-  "too_late": [],
+  "too_late": [
+   {
+    "id": "5104157",
+    "name": "Victor Wembanyama",
+    "team": "SAS",
+    "slot": "BE",
+    "tip": "12:00",
+    "opp": "CHA",
+    "locked": true,
+    "game": true,
+    "out": false,
+    "brief_slot": "C"
+   }
+  ],
   "adds_to_start": [
    {
     "id": "5101761",
@@ -2449,9 +2450,9 @@
   ],
   "needed": true,
   "phase": "prelock",
-  "data_run_ct": "2026-12-31T10:48-06:00",
+  "data_run_ct": "2026-12-31T11:58-06:00",
   "source": "rosters.csv",
-  "action": "Set your lineup in ESPN: start Victor Wembanyama (12:00 PM), Aaron Nesmith (2:00 PM), Donovan Mitchell (2:00 PM), Zach LaVine (5:00 PM); bench Isaiah Joe, Trae Young. Your saved lineup has them on the bench.",
+  "action": "Set your lineup in ESPN: start Aaron Nesmith (2:00 PM), Donovan Mitchell (2:00 PM), Zach LaVine (5:00 PM); bench Isaiah Joe, Trae Young. Your saved lineup has them on the bench.",
   "tomorrow": null
  },
  "lab": {
@@ -5855,9 +5856,9 @@
  "prebuilt": {
   "for_date": "2026-12-31",
   "kind": "prelock",
-  "built_ct": "2026-12-31T10:50-06:00",
-  "clock_ct": "2026-12-31T10:50-06:00",
-  "data_run_ct": "2026-12-31T10:48-06:00",
+  "built_ct": "2026-12-31T12:00-06:00",
+  "clock_ct": "2026-12-31T12:00-06:00",
+  "data_run_ct": "2026-12-31T11:58-06:00",
   "error": null
  }
 }
