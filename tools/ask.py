@@ -171,6 +171,11 @@ class Ctx:
         if over:
             self.notes.append(f"That roster has more than {self.D.pos_caps[over[0]]} players with default position "
                               f"{over[0]}; ESPN refuses it. Pass --dropped NAME for the {over[0]} you cut.")
+        rd = MU.deadline_info(self.D, self.now.date().isoformat(), self.now)
+        if rd["closed"] and self.day == self.now.date():
+            self.notes.append(f"Roster moves closed for today at {tip_label(rd['tip'])}, the day's first tip. An add, drop "
+                              "or IR move made now counts from tomorrow; only lineup slots of players who have not "
+                              "tipped can change. For pickups, ask again with --date tomorrow.")
         self._auto_activate()
 
     def _auto_activate(self):

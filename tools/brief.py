@@ -354,6 +354,50 @@ def activation_actions(acts):
     return out
 
 
+def roster_deadline(snap, day):
+    """relay.matchup.deadline_info for the brief's day; {} if it fails, so the brief stands."""
+    try:
+        from relay import matchup
+        return matchup.deadline_info(matchup.Data(snap), day)
+    except Exception:  # noqa: BLE001
+        return {}
+
+
+def deadline_action(rd, has_moves):
+    """The first action when ESPN's roster deadline (the day's first tip) has passed, or comes early in the day and
+    there are moves to make. None on a normal evening: the block `roster_deadline` still names the time."""
+    if not rd.get("tip"):
+        return None
+    at = _clock(rd["tip"])
+    if rd["closed"]:
+        return {"kind": "watch", "deadline": True,
+                "text": f"No roster moves today: ESPN closed adds, drops and IR moves at {at} CT, the day's first tip.",
+                "why": "Anything you do now counts from tomorrow, so wait for tomorrow morning's brief. You can still "
+                       "change the lineup slots of players whose games have not started."}
+    if rd["early"] and has_moves:
+        return {"kind": "watch", "deadline": True,
+                "text": f"Early deadline: make every add, drop and IR move before {at} CT, the day's first tip.",
+                "why": "ESPN closes all roster moves then, even for players whose games are later. Lineup slots lock "
+                       "player by player."}
+    return None
+
+
+def early_tomorrow_action(rd):
+    t = rd.get("tomorrow") or {}
+    if not t.get("early"):
+        return None
+    return {"kind": "watch", "early_tomorrow": True,
+            "text": f"Early games tomorrow: {_dow(t['date'])} starts at {_clock(t['tip'])} CT. Make your moves and set your "
+                    "lineup before then.",
+            "why": "ESPN closes adds, drops and IR moves for the whole day at the first tip. The morning brief is ready by "
+                   "8:00 AM."}
+
+
+def _clock(tip):
+    h, m = (int(x) for x in tip.split(":")[:2])
+    return f"{(h - 1) % 12 + 1}:{m:02d} {'AM' if h < 12 else 'PM'}"
+
+
 def ir_drop_actions(cuts):
     """IR players the strategy lets go today (relay.strategies.cut_from_ir): dropped straight from IR, before any add."""
     return [{"kind": "ir", "activate": True, "text": f"Drop {x['player']['name']} ({x['player']['team']}) from IR.",
@@ -723,6 +767,10 @@ def build(snap, kind="morning", teams=None, plan="daily", pending=None, _nested=
             return res
     bd = json.loads((snap / "brief_data.json").read_text())
     bd, rebuilt_from = fresh_brief_data(snap, bd)
+    rd = roster_deadline(snap, bd["date"])
+    if rd.get("closed"):      # the stored build can predate the first tip
+        bd = dict(bd, adds_blocked=True, fills=[], fill_alternatives=[], moves=[], alternatives=[], ir_moves=[],
+                  ir_activations=[])
     if teams:
         for side in ("me", "opponent"):
             t = teams.get(str(bd.get(side, {}).get("team_id")))
@@ -882,6 +930,8 @@ def build(snap, kind="morning", teams=None, plan="daily", pending=None, _nested=
                           "why": "If he is ruled out, start your best bench player with a game instead."})
     for p in lu.get("due_back") or []:
         on_ir = any(q["id"] == p["id"] for q in lu["ir"])
+        if on_ir and rd.get("closed"):
+            continue                      # he cannot leave IR today, so his status changes nothing tonight
         first.append({"kind": "watch", "due_back": True, "player_id": str(p["id"]),
                       "text": f"Check {p['name']} before tip ({p['game']}): Out, but due back today.",
                       "why": "The plan does not count on him. Players listed this way played 45% of the time this season. "
@@ -905,7 +955,9 @@ def build(snap, kind="morning", teams=None, plan="daily", pending=None, _nested=
             # a player cut straight from IR opens no active spot
             room_left = int(room.get("empty") or 0) + len(strat["ir"]) - (
                 len(strat["adds"]) - len(strat["drops"]) + len(strat.get("ir_drops") or []))
-        if any(a.get("hold") for a in act_first):
+        if rd.get("closed"):
+            why = "ESPN closed roster moves for today at the first tip, so leave them open."
+        elif any(a.get("hold") for a in act_first):
             why = "ESPN blocks adds while a healthy player is on IR, and bringing him back today is not worth it."
         elif room_left > 0:
             why = "You have an open roster spot: fill it with a free agent who plays today."
@@ -982,6 +1034,15 @@ def build(snap, kind="morning", teams=None, plan="daily", pending=None, _nested=
         doc["headline"] = lc_act["text"]
     if lc_warn:
         doc["actions"].append(lc_warn)
+    # ESPN's roster deadline goes above everything: past it, or on an early day, it decides what can still be done
+    doc["roster_deadline"] = rd or None
+    dl = deadline_action(rd, bool(add_ids or drop_ids or ir_ids or act_ids or act_drop_ids))
+    if dl:
+        doc["actions"].insert(0, dl)
+        doc["headline"] = " ".join(t for t in (dl["text"], doc["headline"]) if t)
+    tm = early_tomorrow_action(rd)
+    if tm:
+        doc["actions"].append(tm)
     doc["matchup"]["trend"] = trend_doc(bd)
     doc["lab"] = lab
     # ids behind the lineup card, so tools/prebuild.py can rebuild the card for an alternative add

@@ -522,6 +522,9 @@ def real_decision(snap, day, sid, ctx_cls=None):
         out = final_week_upgrades(ctx, protected, out)
     if am["blocked"]:     # ESPN refuses every add while a healthy player sits on IR
         out = dict(out, adds=[], drops=[], pairs=[], notes=out["notes"] + ["no adds: ESPN blocks them while a healthy player is on IR"])
+    if sps and MU.roster_closed(D, sps[0]):     # past the day's first tip: only lineup slots can still change
+        out = dict(out, ir=[], adds=[], drops=[], pairs=[], backups={}, upgrades=[],
+                   notes=out["notes"] + ["no roster moves: ESPN closed them at the day's first tip"])
     out.update(activations=am["activations"], activate_ids=am["activate_ids"], activate_drop_ids=am["drop_ids"])
     out = cut_from_ir(out)
     Dx = ctx.data()

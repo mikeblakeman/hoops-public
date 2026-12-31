@@ -839,6 +839,35 @@ def started(D, p, sp):
                 and g["tip_ct"][:5] <= now.strftime("%H:%M"))
 
 
+# ESPN closes adds, drops and IR moves for the whole day when the day's FIRST game tips (roster_lock
+# FIRSTGAME_SCORINGPERIOD); later ones count from tomorrow. Lineup slots still lock player by player. Dec 31 2026: the
+# first tip was 12:00 PM CT, and the brief was still telling Mike at 12:40 to add players whose games were later.
+EARLY_TIP = "17:30"     # a first tip before this comes ahead of (or on top of) the 5:03 PM pre-lock check
+
+
+def roster_deadline(D, sp):
+    """'HH:MM' CT when ESPN closes roster moves on scoring period `sp`; None without games or without that rule."""
+    if (D.settings or {}).get("roster_lock") != "FIRSTGAME_SCORINGPERIOD":
+        return None
+    return min((g["tip_ct"][:5] for (s, _t), g in D.games.items() if s == sp and g.get("tip_ct")), default=None)
+
+
+def roster_closed(D, sp, now=None):
+    """Are roster moves closed for today? Only ever true on the real current day (see `started`)."""
+    tip = roster_deadline(D, sp)
+    now = now or datetime.now(CT)
+    return bool(tip and D.sp_dates.get(sp) == now.date().isoformat() and tip <= now.strftime("%H:%M"))
+
+
+def deadline_info(D, day, now=None):
+    """{date, tip, closed, early, tomorrow: {date, tip, early} or None} for ISO `day`."""
+    at = {d: sp for sp, d in D.sp_dates.items()}
+    nxt = (date.fromisoformat(day) + timedelta(days=1)).isoformat()
+    tip, tip2 = (roster_deadline(D, at.get(x)) for x in (day, nxt))
+    return {"date": day, "tip": tip, "closed": roster_closed(D, at.get(day), now), "early": bool(tip and tip < EARLY_TIP),
+            "tomorrow": {"date": nxt, "tip": tip2, "early": tip2 < EARLY_TIP} if tip2 else None}
+
+
 def _starters(D, roster, sp, key):
     return assign([p for p in roster if p["slot"] != "IR" and p["avail"] > 0 and plays(D, p, sp)], D.slots, key, True)[0]
 
@@ -877,7 +906,7 @@ def plan_activations(D, snap, today, ctx=None, protected=None, fill=None):
     if not ctx or not ctx["sps"]:
         return [], D, ctx
     need = ir_returns(D, today, ctx["sps"])["now"]
-    if not need:
+    if not need or roster_closed(D, ctx["sps"][0]):      # after the day's first tip nobody can leave IR today
         return [], D, ctx
     protected = {str(i) for i in (protected if protected is not None else protected_ids(snap, D))}
     fill = getattr(D, "self_fill", False) if fill is None else fill
@@ -1158,7 +1187,8 @@ def build(snap, today=None, n_fa=60, n_moves=5, max_fills=4, D=None, with_trades
     if protected is None and ir_returns(D, today, ctx["sps"])["now"]:
         protected = protected_ids(snap, D, today)
     acts, D, ctx = plan_activations(D, snap, today, ctx, protected)
-    adds_blocked = any(a["blocked"] or a.get("hold") for a in acts)
+    closed = bool(ctx["sps"]) and roster_closed(D, ctx["sps"][0])
+    adds_blocked = closed or any(a["blocked"] or a.get("hold") for a in acts)
     mp, sps, prow, opp = ctx["mp"], ctx["sps"], ctx["prow"], ctx["opp"]
     mine, theirs, cur_m, cur_o = ctx["mine"], ctx["theirs"], ctx["cur_m"], ctx["cur_o"]
     opp_sim, O, gm, go, key = ctx["opp_sim"], ctx["O"], ctx["gm"], ctx["go"], ctx["key"]
@@ -1173,7 +1203,7 @@ def build(snap, today=None, n_fa=60, n_moves=5, max_fills=4, D=None, with_trades
     droppable = [p for p in mine if p["slot"] != "IR" and p["rank"] > 100]
     droppable.sort(key=lambda p: (p["value"]))
     drops = droppable[:3]
-    ir_moves = [p for p in mine if p["slot"] != "IR" and p["avail"] == 0]
+    ir_moves = [] if closed else [p for p in mine if p["slot"] != "IR" and p["avail"] == 0]
     fa = [make_player(D, pid) for pid, v in D.vals.items() if v.get("status") in ("FREEAGENT", "WAIVERS")]
     fa = [p for p in fa if p and p["avail"] > 0 and any(plays(D, p, sp) for sp in sps)]
     fa.sort(key=lambda p: -key(p) * sum(1 for sp in sps if plays(D, p, sp)))
@@ -1278,6 +1308,7 @@ def build(snap, today=None, n_fa=60, n_moves=5, max_fills=4, D=None, with_trades
         "opp_injuries": [_pinfo(p, O) for p in theirs if p["inj"]],
         "ir_activations": acts,
         "adds_blocked": adds_blocked,
+        "roster_deadline": deadline_info(D, today.isoformat()),
     }
     # day-by-day plan for the whole matchup (coverage, streaming spot, trades); advisory,
     # so a failure here must never cost the daily brief

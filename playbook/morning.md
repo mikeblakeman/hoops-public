@@ -61,6 +61,9 @@ Follow `playbook/common.md` first.
    and never activated. That opens no active spot, so the add below it still names its own drop. Keep both.
    ESPN's tag decides who is healthy: a player ESPN still tags Out may stay on IR even when his listed return date
    has arrived, so do not write an activation for him until the tag changes.
+   An action marked `deadline` (early first tip, or moves already closed) stays first, above everything, and its time
+   goes in the headline and summary. When `roster_deadline.closed` is true, add no roster move of your own. Keep an
+   action marked `early_tomorrow` too.
    "Check X before tip: Out, but due back today." (marked `due_back`, since 2026-12-31) names a player the plan does
    not count on. Keep it, and put his latest status in its `why` if the news check finds one.
    Exception (since 2026-12-25): "Keep X on IR today. Make no adds." (marked `hold`) means X has no game left today

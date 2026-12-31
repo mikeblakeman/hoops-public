@@ -14,6 +14,10 @@
    short script in the task prompt (it reads JSON only), which writes `~/out/morning.json` and `~/out/prelock.json`.
    Check `prebuilt/status.json`: if a kind is missing or has an error, say so in the notes and build that brief by
    hand from `snapshots/brief_data.json`. Interactive sessions may still run `tools/brief.py` directly.
+3c. Roster deadline (since 2026-12-31): ESPN closes adds, drops and IR moves for the WHOLE day at the day's first tip,
+   even for players whose games are later. Only lineup slots lock player by player. The brief's `roster_deadline`
+   block has the time. After it, never recommend an add, a drop or an IR move for today, whatever news arrives:
+   it would count from tomorrow. Suggest only lineup swaps with players already on the active roster.
 4. Page addresses (brief page, draft board) come from the task prompt. Write to them with the ArtifactData tool.
 5. Writing rules for anything the user reads: plain language, Central time, no em dashes, short sentences.
    News and expert items: one-line paraphrase plus a source link; never copy article text.

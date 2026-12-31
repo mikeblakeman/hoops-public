@@ -14,6 +14,11 @@ Follow `playbook/common.md` first.
      and add a second note with the change.
    Players in `lineup_check.too_late` already tipped: mention them only in the action's why. When `needed` is false,
    copy `lineup_check` as it is and add nothing.
+1c. ROSTER DEADLINE (since 2026-12-31): when the pre-lock build's `roster_deadline.closed` is true, the day's first
+   game has tipped and no add, drop or IR move can count today. The first note is the `deadline` action's text, then
+   the lineup check. Replace the morning's `actions`, `moves` and `alternatives` with the pre-lock build's, and suggest
+   no pickup or IR move in steps 2b, 3, 3b or 3c, only lineup swaps. If an action is marked `early_tomorrow`, its text
+   is always a note, closed or not.
 2. Fresh pre-lock build: `~/out/prelock.json` (from `prebuilt/brief_prelock.json` with names restored, see
    common.md 3b; built by the newest data run with the `daily` plan). If `brief/latest` used another
    `week.plan_used`, keep the morning's actions and week card and use the pre-lock build only for injuries and the

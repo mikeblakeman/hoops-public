@@ -132,6 +132,8 @@ def check(snap, now):
            "ir": [], "ir_hold": [], "ir_cut": [], "lineup": [], "too_late": [], "empty": [], "adds": [], "to_ir": [],
            "watch": [], "slots": [], "roster": [], "notes": [], "deadline": None}
     sp = next((s for s, d in D0.sp_dates.items() if d == day), None)
+    rd = MU.deadline_info(D0, day, now.astimezone(CT))
+    out["roster_deadline"], out["roster_closed"] = rd["tip"], rd["closed"]
     out["games"] = sum(1 for (s, _t) in D0.games if s == sp) // 2
     if not out["games"]:
         return out
@@ -220,6 +222,11 @@ def check(snap, now):
         row = {"name": a["player"]["name"], "tip": a.get("tip") or "", "drop": (a.get("drop") or {}).get("name"),
                "blocked": bool(a.get("blocked")), "options": [o["name"] for o in a.get("options") or []]}
         out["ir_hold" if a.get("hold") else "ir"].append(row)
+    if rd["closed"]:        # adds, drops and IR moves count from tomorrow now
+        dec = dict(dec, moves=[], ir_players=[], ir_drops=[], activations=[])
+        out["ir"] = []
+        out["notes"].append(f"No roster moves today: ESPN closed adds, drops and IR moves at {LC.tip_label(rd['tip'])}, "
+                            "the day's first tip. Anything you do now counts from tomorrow.")
     out["ir_cut"] = [x["player"]["name"] for x in dec["ir_drops"]]
     if out["empty"]:
         games = {t: g for (s, t), g in D.games.items() if s == sp}
@@ -230,7 +237,8 @@ def check(snap, now):
                                     "drop": (m.get("drop") or {}).get("name"),
                                     "backups": [b["name"] for b in m.get("backups") or []]})
     out["watch"] = [info(p) for p in starters if (p["inj"] or "").upper() in WATCH] + [
-        dict(info(p), due=True) for p in MU.due_back(D, mine, sp) if p["id"] not in locked]
+        dict(info(p), due=True) for p in MU.due_back(D, mine, sp) if p["id"] not in locked
+        and not (rd["closed"] and saved.get(p["id"]) == "IR")]
 
     by_slot = [(s, p) for p in mine for s in [fixed.get(p["id"]) or seats.get(p["id"])] if s]
     rank = {s: i for i, s in enumerate(MU.SLOT_ORDER)}
@@ -241,6 +249,8 @@ def check(snap, now):
                      if str(x["team_id"]) == D0.my_tid]
     out["to_ir"] = [p["name"] for p in dec["ir_players"]]
     due = [m["tip"] for m in out["ir"] + out["lineup"] if m["tip"]]
+    if out["ir"] and rd["tip"]:
+        due.append(rd["tip"])
     out["deadline"] = min(due) if due else None
     out["ok"] = not (out["ir"] or out["lineup"])
     return out
@@ -285,7 +295,8 @@ def lines(r):
         for m in bench:
             out.append(("item", f"{m['name']}: {m['frm']} to bench ({m['why']})"))
     if r["adds"]:
-        out.append(("sub", f"Still empty after that: {', '.join(r['empty'])}. The brief's adds"))
+        by = f" (make them before {LC.tip_label(r['roster_deadline'])}, the day's first tip)" if r["roster_deadline"] else ""
+        out.append(("sub", f"Still empty after that: {', '.join(r['empty'])}. The brief's adds{by}"))
         for x in r["ir_cut"]:
             out.append(("item", f"Drop {x} from IR first (ESPN blocks adds until he leaves it)"))
         for x in r["to_ir"]:

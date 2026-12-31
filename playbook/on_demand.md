@@ -21,6 +21,8 @@ Follow `playbook/common.md` first.
 - Lineup check: before any "what should I do today" answer, check `lineup_check` in the brief doc (or ask.py
   `today`). A brief starter on Mike's ESPN bench is the first thing to fix, ahead of adds. Never answer "no moves
   today" while it lists anyone.
+- Roster deadline: adds, drops and IR moves close for the whole day at the day's first tip (`roster_deadline` in the
+  brief doc; ask.py says so in a note). After it, answer with lineup swaps only and save pickups for tomorrow.
 - IR first: before any add/drop answer, check that every player in Mike's IR slots is still out. A healthy player on
   IR blocks every add in ESPN, so the answer starts with "drop X, then move him off IR" (`ir_activations` in
   brief_data.json names X). An entry marked `hold` means the opposite for today: he has no game left, so keep him on
