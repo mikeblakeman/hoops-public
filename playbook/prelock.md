@@ -29,7 +29,7 @@ Follow `playbook/common.md` first.
 3b. Check the week plan in the rebuilt brief: if tomorrow has a planned add, confirm the player is healthy and note it
    so Mike can add him in the morning (adds should be made before the first tip). If today's planned add was not made
    and the player tips later tonight, say so.
-3c. IR check: confirm every player in `lineup.ir` is still out. If one is healthy now (or the pre-lock build has an
+3c. IR check: confirm every player in `lineup.ir` is still out (ESPN's tag decides, not his listed return date). If one is healthy now (or the pre-lock build has an
    `activate` action the morning did not), the first note is "Drop X, then move Y off IR" (the pre-lock build names
    X). ESPN blocks every add until that is done, so never put an add ahead of it. If the pre-lock build says "Keep X
    on IR today" (marked `hold`), that is the first note instead: no activation and no adds tonight. If a "Plan ahead: <day>: X is

@@ -136,8 +136,11 @@ class Night:
     def avail(self, pid, tag=None):
         """Chance he plays, as the forecast had it. tag: the injury status the brief saw for its own starter
         (decisions.csv `note`); without one, that morning's report. A starter listed out was due back that day, which
-        the engine counts as 85%."""
-        a = MU.availability(self.status.get(pid) if tag is None else tag)
+        the engine counted as 85% (until 2026-12-31). Day-to-day was 75% in the forecasts through that day."""
+        tag_ = self.status.get(pid) if tag is None else tag
+        a = MU.availability(tag_)
+        if (tag_ or "").upper() == "DAY_TO_DAY" and self.day <= "2026-12-31":
+            a = 0.75
         return (0.85 if tag is not None and a == 0 else a) * self.play.get(pid, 1.0)
 
     def has_game(self, pid, row=None):

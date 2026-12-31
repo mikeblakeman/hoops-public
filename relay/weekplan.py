@@ -389,6 +389,7 @@ def trade_search(D, X, top_n=6, today=None, fill=None, offers=None, accepted_tx=
         fill = MV.load_strategy()["active"] in FILL_STRATEGIES
     if isinstance(today, str):
         today = date.fromisoformat(today)
+    D.set_day(today)
     periods, hinfo = trade_horizon(D, today)
     teams = {r["team_id"]: [] for r in D.roster}
     me = D.my_tid
@@ -816,6 +817,7 @@ def plan(snap, today=None, D=None, with_trades=True, with_next=True, my_roster=N
     if isinstance(today, str):
         today = date.fromisoformat(today)
     t = today.isoformat()
+    D.set_day(t)
     S = setup(D, X, today)
     if S is None:
         return {"error": "no remaining days in the matchup", "date": t}

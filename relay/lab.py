@@ -208,7 +208,7 @@ def activate_ir(st, snap, day, scores=None):
     possible drop is protected, so the player stays on IR and the paper team makes no add today (ESPN's rule).
     If the engine cannot run, falls back to normalize_ir."""
     try:
-        D = MU.Data(snap, my_roster=st["roster"], my_scores=scores, free_ids=st["dropped"])
+        D = MU.Data(snap, my_roster=st["roster"], my_scores=scores, free_ids=st["dropped"]).set_day(day)
         d = date.fromisoformat(day)
         c = MU._context(D, d)
         if not c or not c["sps"] or not MU.ir_returns(D, d, c["sps"])["now"]:
@@ -304,7 +304,7 @@ def apply_moves(st, out, D, day):
 def paper_lineup(snap, day, st, scores, bench=()):
     """Today's lineup for the paper roster: the engine's assign() with the matchup key, after today's moves."""
     D = MU.Data(snap, my_roster=st["roster"], my_scores=scores, free_ids=st["dropped"])
-    c = MU._context(D, date.fromisoformat(day))
+    c = MU._context(D.set_day(day), date.fromisoformat(day))
     if not c or not c["sps"] or D.sp_dates.get(c["sps"][0]) != day:
         return []
     sp0, bench = c["sps"][0], set(bench)

@@ -37,7 +37,9 @@ COMPONENTS = ["PTS", "REB", "AST", "STL", "BLK", "3PM", "3PA", "FGM", "FGA", "FT
 GAME_CV = {"PTS": 0.45, "REB": 0.45, "AST": 0.55, "STL": 0.9, "BLK": 1.0, "3PM": 0.75,
            "FGM": 0.45, "FTM": 0.7, "TO": 0.6}
 SHOT_INFLATE = 1.3
-AVAIL = {"OUT": 0.0, "SUSPENSION": 0.0, "INJURY_RESERVE": 0.0, "DAY_TO_DAY": 0.75,
+# DAY_TO_DAY was 0.75 until 2026-12-31. Measured on ESPN's first tag of the day, Oct 20 to Dec 30 2026: 57% of top-150
+# players tagged day-to-day played that day (134 of 234; 49% of all players), and 6% of players tagged out.
+AVAIL = {"OUT": 0.0, "SUSPENSION": 0.0, "INJURY_RESERVE": 0.0, "DAY_TO_DAY": 0.57,
          "QUESTIONABLE": 0.6, "DOUBTFUL": 0.25, "PROBABLE": 0.9}
 SLOT_ELIG = {"PG": {"PG"}, "SG": {"SG"}, "SF": {"SF"}, "PF": {"PF"}, "C": {"C"},
              "G": {"PG", "SG"}, "F": {"SF", "PF"}, "UT": {"PG", "SG", "SF", "PF", "C"}}
@@ -205,6 +207,8 @@ class Data:
             self.self_fill = False
         self.settings = json.loads((snap / "league_settings.json").read_text())
         self.status = json.loads((snap / "status.json").read_text())
+        # the day the injury tags describe (avail_on): the data run's day, or the day being planned (set_day)
+        self.asof = str(self.status.get("run_ct") or "")[:10]
         self.vals = {r["player_id"]: r for r in _rows(snap / "valuations.csv")}
         self.roster = _rows(snap / "rosters.csv")
         # ESPN's player pool can still say free agent after a team has added him; the rosters are right (Dec 25 2026:
@@ -250,6 +254,11 @@ class Data:
         if my_scores is not None:
             self.scores = dict(self.scores)
             self.scores[self.my_tid] = scores_by_stat(my_scores)
+
+    def set_day(self, today):
+        """The day being planned. Never call it with a later day of the matchup: return dates apply after it."""
+        self.asof = today.isoformat() if hasattr(today, "isoformat") else str(today)
+        return self
 
     def _override_roster(self, rows, free_ids=()):
         me = self.my_tid
@@ -308,8 +317,10 @@ HARD_OUT = {"OUT", "SUSPENSION", "INJURY_RESERVE"}
 
 
 def avail_on(p, d):
-    """Availability on ISO date d, using the injury report's return date when there is one, times his playing-time
-    rate (`play`, 1 when unknown)."""
+    """Availability on ISO date d, times his playing-time rate (`play`, 1 when unknown). Up to today (`asof`) ESPN's
+    tag decides alone: an Out player is out and a day-to-day one is a coin flip, whatever return date is listed
+    (Dec 31 2026: Darius Garland, tagged Out, counted as 85% because his listed return date had arrived). The injury
+    report's return date only decides later days."""
     return _avail_status(p, d) * p.get("play", 1.0)
 
 
@@ -318,6 +329,8 @@ def _avail_status(p, d):
     if not st:
         return 1.0
     rd = p.get("ret") or ""
+    if d <= (p.get("asof") or ""):
+        return AVAIL.get(st, 1.0)
     if st in HARD_OUT:
         return 0.85 if rd and d >= rd else 0.0
     if rd and d > rd:
@@ -345,7 +358,8 @@ def make_player(D, pid, slot=None):
             "line": calibrated(D, player_line(v)), "play": play,
             "avail": availability(inj) * play, "inj": inj if inj not in ("ACTIVE", "NORMAL") else "",
             "value": _num(v.get("value"), -99), "rank": int(_num(v.get("rank"), 999)),
-            "slot": slot, "status": v.get("status"), "ret": getattr(D, "ret", {}).get(str(pid), "")}
+            "slot": slot, "status": v.get("status"), "ret": getattr(D, "ret", {}).get(str(pid), ""),
+            "asof": getattr(D, "asof", "")}
 
 
 def unvalued_player(D, pid, slot=None):
@@ -717,9 +731,10 @@ SHORT_STASH_DAYS = 2   # an IR move whose return date is this close says the add
 
 def ir_returns(D, day, sps=None):
     """My IR-slot players who must come off IR. {"now": [player], "returning": [(player, iso date)]}.
-    now: not IR-eligible on `day` (valuations status not OUT or INJURY_RESERVE, or the injury report's return date
-    is on or before `day`). returning: still eligible today, but the return date falls on a later remaining day of
-    this matchup (`sps`); the date is the first of those days on or after the return date.
+    now: ESPN no longer tags him OUT or INJURY_RESERVE, so he may not sit there. The tag alone decides: a return date
+    that has arrived changes nothing while ESPN still says Out (Dec 31 2026: the brief said Darius Garland, tagged Out
+    and due back that day, blocked every add). returning: still tagged out, with a return date up to the last day of
+    this matchup (`sps`); the date is the first later day on or after it (tomorrow when it has already arrived).
     rosters.csv injury_status is NORMAL for every row, so it is never used; make_player reads valuations.csv."""
     d = day.isoformat() if hasattr(day, "isoformat") else str(day)
     later = sorted(D.sp_dates[sp] for sp in (sps or []) if D.sp_dates.get(sp, "") > d)
@@ -732,7 +747,7 @@ def ir_returns(D, day, sps=None):
             continue
         st = ((D.vals.get(p["id"]) or {}).get("injury_status") or "").upper()
         rd = p.get("ret") or ""
-        if st not in IR_OK or (rd and rd <= d):
+        if st not in IR_OK:
             now.append(p)
         elif rd and later and rd <= later[-1]:
             returning.append((p, next(x for x in later if x >= rd)))
@@ -966,7 +981,7 @@ def returns_after(snap, today, add_ids=(), drop_ids=(), ir_ids=(), activate_ids=
     plan's roster, which the brief no longer follows, so the brief asks here instead (spec items 5 and 6).
     Returns [{player, date, drop, gain, blocked, options, short}]; `short` marks a player moved to IR today who is
     due back within SHORT_STASH_DAYS (the IR action says the stash is temporary)."""
-    D = post_activation(Data(snap), activate_ids, activate_drop_ids)
+    D = post_activation(Data(snap).set_day(today), activate_ids, activate_drop_ids)
     ctx = _context(D, today)
     if not ctx or not ctx["sps"]:
         return []
@@ -1054,7 +1069,7 @@ def lineup_after(snap, today, add_ids=(), drop_ids=(), ir_ids=(), bench_ids=(), 
     so the page's lineup card shows the same players as its actions. None if it cannot be built.
     activate_ids / activate_drop_ids: today's IR activations and the drops that make room for them (applied first,
     the same post-activation roster build() uses)."""
-    D = post_activation(Data(snap), activate_ids, activate_drop_ids)
+    D = post_activation(Data(snap).set_day(today), activate_ids, activate_drop_ids)
     ctx = _context(D, today)
     if not ctx or not ctx["sps"]:
         return None
@@ -1070,7 +1085,7 @@ def coverage_after(snap, today, add_ids=(), drop_ids=(), ir_ids=(), current_stre
     due back later this matchup, [{id, date, drop_id}]; from that date he is active and drop_id is gone. Today's
     row uses the same availability rule as the lineup card, so the two always agree. Returns [{date, my_starters,
     my_open_slots, my_no_slot, starters}] or None."""
-    D = post_activation(Data(snap), activate_ids, activate_drop_ids)
+    D = post_activation(Data(snap).set_day(today), activate_ids, activate_drop_ids)
     ctx = _context(D, today)
     if not ctx or not ctx["sps"]:
         return None
@@ -1112,8 +1127,8 @@ def build(snap, today=None, n_fa=60, n_moves=5, max_fills=4, D=None, with_trades
 
     A healthy player in an IR slot blocks every add in ESPN, so he comes off IR first (plan_activations) and
     everything below (lineup, fills, moves, week plan, next opponent, trades) is built on the roster after it."""
-    D = D or Data(snap)
     today = today or today_ct()
+    D = (D or Data(snap)).set_day(today)
     ctx = _context(D, today)
     if ctx is None:
         return {"error": "no matchup period found", "date": today.isoformat()}

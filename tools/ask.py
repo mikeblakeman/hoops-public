@@ -122,7 +122,7 @@ class Ctx:
         self.notes = []
         self.orig_snap = self.snap
         self.snap = self._pending(a)
-        self.D = MU.Data(self.snap)
+        self.D = MU.Data(self.snap).set_day(self.now.date())
         self.X = WP.Extra(self.snap)
         self.day = parse_day(a.date, self.now)
         a.activate = getattr(a, "activate", None)

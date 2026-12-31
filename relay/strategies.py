@@ -56,7 +56,8 @@ class Ctx:
 
     def data(self):
         if self._D is None:
-            self._D = MU.Data(self.snap, my_roster=self.roster, my_scores=self.scores, free_ids=self.free_ids)
+            self._D = MU.Data(self.snap, my_roster=self.roster, my_scores=self.scores,
+                              free_ids=self.free_ids).set_day(self.day)
         return self._D
 
     def build(self):
@@ -469,12 +470,38 @@ def spot_b_of(D, protected):
     return min(cand, key=lambda p: p["value"])["id"] if cand else None
 
 
+def cut_from_ir(out):
+    """A player brought off IR only to be dropped by an add the same morning is cut straight from IR instead (Dec 31
+    2026: "Drop Duncan Robinson, then move Fred VanVleet off IR", then "Add Mikel Brown Jr., drop Fred VanVleet").
+    Cutting him from IR opens no active spot, so the add takes the spot of the player the activation would have
+    dropped: "Drop VanVleet from IR", then "Add Brown, drop Robinson". Same roster at the end, one move fewer.
+    An activation into an open spot (no drop) is left alone: there the add can drop him straight from IR.
+    `ir_drops`: [(player cut from IR, the player whose active spot the add takes)]."""
+    spot = {str(a["player"]["id"]): str(a["drop"]["id"]) for a in out.get("activations") or []
+            if a.get("drop") and not a.get("blocked") and not a.get("hold")}
+    pairs, cuts = [], []
+    for a, d in out.get("pairs") or []:
+        if d in spot:
+            cuts.append((d, spot[d]))
+            d = spot[d]
+        pairs.append([a, d])
+    if not cuts:
+        return dict(out, ir_drops=[])
+    gone, freed = {p for p, _z in cuts}, {z for _p, z in cuts}
+    return dict(out, pairs=pairs, ir_drops=cuts,
+                drops=[p for p, _z in cuts] + [z for z in freed if z not in out["drops"]]
+                + [i for i in out["drops"] if i not in gone],
+                activations=[a for a in out["activations"] if str(a["player"]["id"]) not in gone],
+                activate_ids=[i for i in out["activate_ids"] if i not in gone],
+                activate_drop_ids=[i for i in out["activate_drop_ids"] if i not in freed])
+
+
 def real_decision(snap, day, sid):
     """Today's moves for Mike's REAL roster under strategy `sid` (the brief uses this when relay/strategy.json makes
     `sid` active). The paper lab keeps state across a week; the real team uses stateless versions of it:
     two_spots' spot B is recomputed each day and schedule_stack stacks only on the matchup's first day.
     Returns the decision plus readable `moves` ({add, drop}), `ir_players` and `bench_players`."""
-    D = MU.Data(snap)
+    D = MU.Data(snap).set_day(day)
     rows = real_rows(D)
     protected = set(protected_set(snap, D, rows, day))
     # healthy players on IR come off it first, by the brief's rule (relay.matchup.plan_activations)
@@ -496,6 +523,7 @@ def real_decision(snap, day, sid):
     if am["blocked"]:     # ESPN refuses every add while a healthy player sits on IR
         out = dict(out, adds=[], drops=[], pairs=[], notes=out["notes"] + ["no adds: ESPN blocks them while a healthy player is on IR"])
     out.update(activations=am["activations"], activate_ids=am["activate_ids"], activate_drop_ids=am["drop_ids"])
+    out = cut_from_ir(out)
     Dx = ctx.data()
 
     def info(pid):
@@ -510,6 +538,7 @@ def real_decision(snap, day, sid):
     out["moves"] = [{"add": info(a), "drop": info(d), "backups": [info(b) for b in bk.get(str(a), [])],
                      "upgrade": str(a) in ups} for a, d in out.get("pairs", [])]
     out["final_week"] = {"protected": [info(i) for i in sorted(protected)]} if final else None
+    out["ir_drops"] = [{"player": info(p), "spot": info(z)} for p, z in out["ir_drops"]]
     out["ir_players"] = [info(i) for i in out["ir"]]
     out["bench_players"] = [info(i) for i in out["bench"]]
     out["strategy"] = sid

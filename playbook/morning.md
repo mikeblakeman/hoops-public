@@ -57,6 +57,10 @@ Follow `playbook/common.md` first.
    and if news rules out a planned add, promote the first healthy backup (its lineup card is in lineup_options).
    IR activations come first. A healthy player in an IR slot makes ESPN refuse EVERY add, so when
    `ir_activations` is not empty the brief's first action is "Drop X, then move Y off IR" (marked `activate`).
+   "Drop Y from IR." (also marked `activate`, since 2026-12-31) means today's plan does not keep Y: he is cut from IR
+   and never activated. That opens no active spot, so the add below it still names its own drop. Keep both.
+   ESPN's tag decides who is healthy: a player ESPN still tags Out may stay on IR even when his listed return date
+   has arrived, so do not write an activation for him until the tag changes.
    Exception (since 2026-12-25): "Keep X on IR today. Make no adds." (marked `hold`) means X has no game left today
    and bringing him back would cost players who fill slots tonight. Keep it as written: add nobody, activate nobody.
    The "Plan ahead" line names his return day. If ESPN lists him out again, the hold no longer matters.

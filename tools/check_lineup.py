@@ -127,10 +127,10 @@ def check(snap, now):
     snap = Path(snap)
     today = now.astimezone(CT).date()
     day = today.isoformat()
-    D0 = MU.Data(snap)
+    D0 = MU.Data(snap).set_day(today)
     out = {"checked_ct": now.astimezone(CT).isoformat(timespec="seconds"), "day": day, "games": 0, "ok": True,
-           "ir": [], "ir_hold": [], "lineup": [], "too_late": [], "empty": [], "adds": [], "to_ir": [], "watch": [],
-           "slots": [], "roster": [], "notes": [], "deadline": None}
+           "ir": [], "ir_hold": [], "ir_cut": [], "lineup": [], "too_late": [], "empty": [], "adds": [], "to_ir": [],
+           "watch": [], "slots": [], "roster": [], "notes": [], "deadline": None}
     sp = next((s for s, d in D0.sp_dates.items() if d == day), None)
     out["games"] = sum(1 for (s, _t) in D0.games if s == sp) // 2
     if not out["games"]:
@@ -139,13 +139,15 @@ def check(snap, now):
     # the brief's own rules decide the moves: healthy players off IR, then a free agent into every empty slot
     from relay import strategies as S
     sid = MV.load_strategy()["active"]
-    dec = {"activations": [], "moves": [], "ir_players": [], "bench": [], "activate_ids": [], "activate_drop_ids": []}
+    dec = {"activations": [], "moves": [], "ir_players": [], "bench": [], "activate_ids": [], "activate_drop_ids": [],
+           "ir_drops": []}
     try:
         dec = S.real_decision(snap, today, sid)
     except Exception as e:  # noqa: BLE001  the lineup answer still stands without the add list
         out["notes"].append(f"Could not work out IR moves and adds ({type(e).__name__}). The lineup part still holds.")
 
-    D = MU.post_activation(D0, dec["activate_ids"], dec["activate_drop_ids"])
+    cuts = [x[k]["id"] for x in dec["ir_drops"] for k in ("player", "spot")]
+    D = MU.post_activation(D0, dec["activate_ids"], dec["activate_drop_ids"] + cuts)
     ctx = MU._context(D, today)
     if ctx is None:
         raise RuntimeError(f"no matchup covers {day}")
@@ -218,6 +220,7 @@ def check(snap, now):
         row = {"name": a["player"]["name"], "tip": a.get("tip") or "", "drop": (a.get("drop") or {}).get("name"),
                "blocked": bool(a.get("blocked")), "options": [o["name"] for o in a.get("options") or []]}
         out["ir_hold" if a.get("hold") else "ir"].append(row)
+    out["ir_cut"] = [x["player"]["name"] for x in dec["ir_drops"]]
     if out["empty"]:
         games = {t: g for (s, t), g in D.games.items() if s == sp}
         for m in dec["moves"]:
@@ -282,6 +285,8 @@ def lines(r):
             out.append(("item", f"{m['name']}: {m['frm']} to bench ({m['why']})"))
     if r["adds"]:
         out.append(("sub", f"Still empty after that: {', '.join(r['empty'])}. The brief's adds"))
+        for x in r["ir_cut"]:
+            out.append(("item", f"Drop {x} from IR first (ESPN blocks adds until he leaves it)"))
         for x in r["to_ir"]:
             out.append(("item", f"Move {x} to IR first, if ESPN still shows him Out"))
         for a in r["adds"]:

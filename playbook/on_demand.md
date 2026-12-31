@@ -24,7 +24,8 @@ Follow `playbook/common.md` first.
 - IR first: before any add/drop answer, check that every player in Mike's IR slots is still out. A healthy player on
   IR blocks every add in ESPN, so the answer starts with "drop X, then move him off IR" (`ir_activations` in
   brief_data.json names X). An entry marked `hold` means the opposite for today: he has no game left, so keep him on
-  IR and make no adds. Never recommend an add ahead of an IR activation.
+  IR and make no adds. A player ESPN still tags Out may stay on IR even after his listed return date. Dropping a player
+  straight from IR opens no active spot, so the add still needs its own drop. Never recommend an add ahead of an IR activation.
 - Who to start / what to do today: `python tools/brief.py snapshots out/brief.json --no-log --teams ~/teams.json`;
   check news for any starter listed as day-to-day.
 - Week planning: `snapshots/brief_data.json` `week_plan` has slot coverage for every remaining day, the day-by-day

@@ -354,6 +354,14 @@ def activation_actions(acts):
     return out
 
 
+def ir_drop_actions(cuts):
+    """IR players the strategy lets go today (relay.strategies.cut_from_ir): dropped straight from IR, before any add."""
+    return [{"kind": "ir", "activate": True, "text": f"Drop {x['player']['name']} ({x['player']['team']}) from IR.",
+             "why": "ESPN no longer lists him as out, so every add is blocked until he leaves IR, and today's plan does "
+                    "not keep him. This opens no active spot, so the add below still drops "
+                    f"{x['spot']['name']}."} for x in cuts or []]
+
+
 def return_actions(bd):
     """'Plan ahead' actions for IR players expected back later this matchup (and short IR stashes made today)."""
     rets = list(bd.get("ir_returns_later") or []) + [
@@ -578,6 +586,7 @@ def final_week_doc(day, strat):
 
 def strategy_text(dec):
     return (activation_moves({"ir_activations": dec.get("activations")})["text"] +
+            [f"drop {x['player']['name']} from IR" for x in dec.get("ir_drops") or []] +
             [f"{p['name']} to IR" for p in dec.get("ir_players", []) if p] +
             [f"add {m['add']['name']}" + (f" for {m['drop']['name']}" if m.get("drop") else "")
              for m in dec.get("moves", [])])
@@ -774,12 +783,14 @@ def build(snap, kind="morning", teams=None, plan="daily", pending=None, _nested=
                 if r:
                     p["return"] = {"date": r["date"], "drop": r["drop"], "blocked": r["blocked"]}
             actions = strategy_actions(strat, inj, cfg)
-            # a player the strategy activates and then drops the same morning is simply dropped from IR (Nov 24
-            # build: "Move Aday Mara off IR", then "Add Jalen Suggs, drop Aday Mara"); the add's text already says it
+            # a player the strategy activates into an open spot and then drops the same morning is simply dropped from
+            # IR (Nov 24 build: "Move Aday Mara off IR", then "Add Jalen Suggs, drop Aday Mara"); the add's text already
+            # says it. With a full roster the drop is its own first action (ir_drops)
             gone = set(strat.get("drops") or [])
             act_first = activation_actions([a for a in strat.get("activations") or []
                                             if a.get("drop") or a.get("blocked")
                                             or str((a.get("player") or {}).get("id")) not in gone])
+            act_first += ir_drop_actions(strat.get("ir_drops"))
             for a in actions:
                 if a["kind"] == "add" and any(f"drop {x['player']['name']}" in a["text"]
                                               for x in strat.get("activations") or []
@@ -884,7 +895,9 @@ def build(snap, kind="morning", teams=None, plan="daily", pending=None, _nested=
         room = bd.get("roster_room") or {}
         room_left = int(room.get("empty") or 0) + len(room.get("via_ir") or []) - len(bd.get("fills") or [])
         if strat:
-            room_left = int(room.get("empty") or 0) + len(strat["ir"]) - (len(strat["adds"]) - len(strat["drops"]))
+            # a player cut straight from IR opens no active spot
+            room_left = int(room.get("empty") or 0) + len(strat["ir"]) - (
+                len(strat["adds"]) - len(strat["drops"]) + len(strat.get("ir_drops") or []))
         if any(a.get("hold") for a in act_first):
             why = "ESPN blocks adds while a healthy player is on IR, and bringing him back today is not worth it."
         elif room_left > 0:
