@@ -880,6 +880,13 @@ def build(snap, kind="morning", teams=None, plan="daily", pending=None, _nested=
         if p.get("inj"):
             first.append({"kind": "watch", "text": f"Check {p['name']} before tip ({p['inj'].replace('_', ' ').lower()}).",
                           "why": "If he is ruled out, start your best bench player with a game instead."})
+    for p in lu.get("due_back") or []:
+        on_ir = any(q["id"] == p["id"] for q in lu["ir"])
+        first.append({"kind": "watch", "due_back": True, "player_id": str(p["id"]),
+                      "text": f"Check {p['name']} before tip ({p['game']}): Out, but due back today.",
+                      "why": "The plan does not count on him. Players listed this way played 45% of the time this season. "
+                             + ("If ESPN changes his tag, he has to come off IR before you can make any add, so make "
+                                "today's adds first." if on_ir else "If he is cleared, start him.")})
     for p in lu["bench"]:
         if p.get("why") == "negative":
             first.append({"kind": "bench", "text": sentence(f"Bench {p['name']} today"),

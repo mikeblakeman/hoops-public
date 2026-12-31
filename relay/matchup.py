@@ -314,6 +314,20 @@ def availability(status):
 
 
 HARD_OUT = {"OUT", "SUSPENSION", "INJURY_RESERVE"}
+# Chance that a player tagged Out plays, by days since the injury report's listed return date (first day of the step,
+# chance). It was a flat 85% until 2026-12-31. Measured Oct 20 to Dec 30 2026 on the first data pull of each day: 29% on
+# the date (418 of 1,443) and 44% in the days after it (850 of 1,927, looking 1 to 6 days ahead), then 58% in the second
+# week, 64% in weeks 3 and 4 and 68% later. The later steps matter only to the trade search and the season page.
+RETURN_AVAIL = ((15, 0.66), (8, 0.58), (1, 0.44), (0, 0.29))
+
+
+def return_avail(ret, d):
+    """RETURN_AVAIL on ISO date d for a player tagged out with listed return date `ret` (0 before it or without one)."""
+    try:
+        days = (date.fromisoformat(d) - date.fromisoformat(ret)).days
+    except (TypeError, ValueError):
+        return 0.0
+    return next((a for n, a in RETURN_AVAIL if days >= n), 0.0)
 
 
 def avail_on(p, d):
@@ -332,7 +346,7 @@ def _avail_status(p, d):
     if d <= (p.get("asof") or ""):
         return AVAIL.get(st, 1.0)
     if st in HARD_OUT:
-        return 0.85 if rd and d >= rd else 0.0
+        return return_avail(rd, d)
     if rd and d > rd:
         return 1.0
     return AVAIL.get(st, 1.0)
@@ -1018,6 +1032,13 @@ def _context(D, today):
                 opp_sim=opp_sim, O=O, gm=gm, go=go, key=key)
 
 
+def due_back(D, roster, sp0):
+    """Players ESPN still tags Out whose listed return date is today and whose game has not started. They are not
+    counted on, but 45% of them played (114 of 253, Oct 20 to Dec 30 2026), so the brief says to check them."""
+    return [p for p in roster if (p.get("inj") or "").upper() == "OUT" and p.get("ret") == D.sp_dates.get(sp0)
+            and plays(D, p, sp0) and not started(D, p, sp0)]
+
+
 def _lineup(D, roster, sp0, key, O, bench_ids=()):
     """Best lineup for one day from `roster` (IR players stay on IR). bench_ids: players a strategy sits today
     (shown on the bench as hurting close categories)."""
@@ -1042,6 +1063,8 @@ def _lineup(D, roster, sp0, key, O, bench_ids=()):
             why = "out" if p["avail"] == 0 else "no game"
             lineup["no_game"].append(_pinfo(p, O, why=why))
     lineup["ir"] = [_pinfo(p, O) for p in roster if p["slot"] == "IR"]
+    lineup["due_back"] = [dict(_pinfo(p, O, game=g), game=_game_words(g))
+                          for p in due_back(D, roster, sp0) for g in [D.games[(sp0, p["team"])]]]
     return lineup
 
 

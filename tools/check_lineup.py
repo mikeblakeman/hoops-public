@@ -229,7 +229,8 @@ def check(snap, now):
                 out["adds"].append({"name": m["add"]["name"], "team": m["add"]["team"], "tip": tip,
                                     "drop": (m.get("drop") or {}).get("name"),
                                     "backups": [b["name"] for b in m.get("backups") or []]})
-    out["watch"] = [info(p) for p in starters if (p["inj"] or "").upper() in WATCH]
+    out["watch"] = [info(p) for p in starters if (p["inj"] or "").upper() in WATCH] + [
+        dict(info(p), due=True) for p in MU.due_back(D, mine, sp) if p["id"] not in locked]
 
     by_slot = [(s, p) for p in mine for s in [fixed.get(p["id"]) or seats.get(p["id"])] if s]
     rank = {s: i for i, s in enumerate(MU.SLOT_ORDER)}
@@ -301,7 +302,7 @@ def lines(r):
                     + ". ESPN blocks adds while they are there."))
     if r["watch"]:
         out.append(("plain", "Check before tip: " + ", ".join(
-            f"{p['name']} ({p['inj'].replace('_', ' ').lower()}, {LC.tip_label(p['tip'])})" for p in r["watch"]) + "."))
+            f"{p['name']} ({p['inj'].replace('_', ' ').lower()}{' but due back today' if p.get('due') else ''}, {LC.tip_label(p['tip'])})" for p in r["watch"]) + "."))
     if r["too_late"]:
         out.append(("plain", "Too late, already started on your bench: " + ", ".join(p["name"] for p in r["too_late"]) + "."))
     for t in r["notes"]:
