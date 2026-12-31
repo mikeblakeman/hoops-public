@@ -1,16 +1,16 @@
 {
- "updated_ct": "2026-12-30T05:33-06:00",
+ "updated_ct": "2026-12-31T05:33-06:00",
  "control": "current",
  "active": "fill_all",
  "since": "2026-11-23",
  "rule": "A test is flagged when it has 4+ weeks of evidence (2+ live), wins 0.5+ more categories a week than the previous plan, is 90% likely to be better, not lucky, and also wins 0.5+ more a week than the plan in use.",
  "week": {
   "matchup_period": 11,
-  "days_scored": 2,
+  "days_scored": 3,
   "opponent_team_id": "5",
   "opponent": "Team 5"
  },
- "decided": "2026-12-30",
+ "decided": "2026-12-31",
  "decision_mode": "live",
  "strategies": [
   {
@@ -21,7 +21,7 @@
    "is_control": true,
    "week": {
     "cats_won": 2.0,
-    "days": 2
+    "days": 3
    },
    "season": {
     "weeks": 7,
@@ -32,13 +32,14 @@
     "smooth_edge": 0.0,
     "worst_week": 0.0
    },
-   "adds_per_day": 1.12,
+   "adds_per_day": 1.13,
    "status": "control",
    "today": [
+    "Drop Egor Demin, then move Darius Garland off IR",
+    "Drop Neemias Queta, then move Anthony Davis off IR",
     "Move Darius Garland to IR",
-    "Move Anthony Davis to IR",
-    "Add Neemias Queta",
-    "Add Isaiah Joe"
+    "Add Peyton Watson",
+    "Add Klay Thompson for Isaiah Joe"
    ]
   },
   {
@@ -49,7 +50,7 @@
    "is_control": false,
    "week": {
     "cats_won": 7.0,
-    "days": 2
+    "days": 3
    },
    "season": {
     "weeks": 7,
@@ -60,17 +61,14 @@
     "smooth_edge": 2.239,
     "worst_week": -1.0
    },
-   "adds_per_day": 3.47,
+   "adds_per_day": 3.51,
    "status": "proven",
    "today": [
-    "Move Darius Garland to IR",
-    "Move Anthony Davis to IR",
-    "Add Fred VanVleet",
-    "Add Daniss Jenkins",
-    "Add Duncan Robinson for Daniel Gafford",
-    "Add Isaiah Joe for Mikel Brown Jr.",
-    "Add Neemias Queta for Kevin Porter Jr.",
-    "Add Dejounte Murray for Ryan Rollins"
+    "Drop Fred VanVleet, then move Darius Garland off IR",
+    "Drop Neemias Queta, then move Anthony Davis off IR",
+    "Add Jalen Suggs for Daniss Jenkins",
+    "Add Kingston Flemings for Duncan Robinson",
+    "Add Quentin Grimes for Isaiah Joe"
    ]
   },
   {
@@ -80,8 +78,8 @@
    "effort": "1 to 3 adds a day",
    "is_control": false,
    "week": {
-    "cats_won": 2.0,
-    "days": 2
+    "cats_won": 3.0,
+    "days": 3
    },
    "season": {
     "weeks": 7,
@@ -92,16 +90,13 @@
     "smooth_edge": 1.262,
     "worst_week": -5.0
    },
-   "adds_per_day": 2.08,
+   "adds_per_day": 2.12,
    "status": "ahead",
    "today": [
-    "Move Darius Garland to IR",
-    "Move Anthony Davis to IR",
-    "Add Isaiah Joe",
-    "Add Neemias Queta",
-    "Add Jalen Green for Aaron Nesmith",
-    "Add Fred VanVleet for Kevin Porter Jr.",
-    "Add Daniss Jenkins for Ryan Rollins"
+    "Drop Fred VanVleet, then move Darius Garland off IR",
+    "Drop Neemias Queta, then move Anthony Davis off IR",
+    "Add Grayson Allen for Daniss Jenkins",
+    "Add Quentin Grimes for Duncan Robinson"
    ]
   },
   {
@@ -112,7 +107,7 @@
    "is_control": false,
    "week": {
     "cats_won": 2.0,
-    "days": 2
+    "days": 3
    },
    "season": {
     "weeks": 7,
@@ -123,14 +118,15 @@
     "smooth_edge": 0.588,
     "worst_week": -1.0
    },
-   "adds_per_day": 1.67,
+   "adds_per_day": 1.69,
    "status": "trails_active",
    "today": [
+    "Drop Mikel Brown Jr., then move Darius Garland off IR",
+    "Drop Paul Reed, then move Anthony Davis off IR",
     "Move Darius Garland to IR",
-    "Move Anthony Davis to IR",
-    "Add Neemias Queta",
-    "Add Duncan Robinson",
-    "Spot B: add Paul Reed for Ryan Rollins"
+    "Add Julian Champagnie",
+    "Add Quentin Grimes for Duncan Robinson",
+    "Spot B: add Kelly Oubre Jr."
    ]
   },
   {
@@ -163,8 +159,8 @@
    "effort": "Under 1 add a week",
    "is_control": false,
    "week": {
-    "cats_won": 2.5,
-    "days": 2
+    "cats_won": 1.0,
+    "days": 3
    },
    "season": {
     "weeks": 7,
@@ -175,13 +171,13 @@
     "smooth_edge": -0.121,
     "worst_week": -3.0
    },
-   "adds_per_day": 0.42,
+   "adds_per_day": 0.45,
    "status": "reference",
    "today": [
+    "Drop Egor Demin, then move Darius Garland off IR",
+    "Drop Neemias Queta, then move Anthony Davis off IR",
     "Move Darius Garland to IR",
-    "Move Anthony Davis to IR",
-    "Add Neemias Queta",
-    "Add Tari Eason"
+    "Add Jalen Suggs"
    ]
   }
  ],
