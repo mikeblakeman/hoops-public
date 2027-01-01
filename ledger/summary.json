@@ -1,29 +1,29 @@
 {
- "through": "2026-12-31",
+ "through": "2027-01-01",
  "since": "2026-10-20",
  "adds_since": "2026-11-23",
- "adds_recommended": 142,
- "adds_made": 112,
- "adds_graded": 141,
- "adds_beat_alternatives": 83,
- "add_win_rate": 0.589,
+ "adds_recommended": 144,
+ "adds_made": 114,
+ "adds_graded": 143,
+ "adds_beat_alternatives": 85,
+ "add_win_rate": 0.594,
  "add_edge": 0.06,
- "add_edge_se": 0.017,
- "add_nights": 29,
+ "add_edge_se": 0.016,
+ "add_nights": 30,
  "add_baseline": "the average of the add's own backups that night (expected categories)",
  "adds_season": {
-  "adds_recommended": 177,
-  "adds_made": 114,
-  "adds_graded": 175,
-  "adds_beat_alternatives": 95,
-  "add_win_rate": 0.543,
-  "add_edge": 0.04,
+  "adds_recommended": 179,
+  "adds_made": 116,
+  "adds_graded": 177,
+  "adds_beat_alternatives": 97,
+  "add_win_rate": 0.548,
+  "add_edge": 0.041,
   "add_edge_se": 0.016,
-  "add_nights": 51,
+  "add_nights": 52,
   "add_baseline": "the average of the add's own backups that night (expected categories)"
  },
- "ir_activations_graded": 22,
- "ir_activation_win_rate": 0.682,
+ "ir_activations_graded": 25,
+ "ir_activation_win_rate": 0.72,
  "misses": [
   {
    "date": "2026-10-25",
@@ -111,36 +111,56 @@
   },
   "this_week": {
    "start": "2026-12-28",
-   "end": "2026-12-31",
-   "days": [],
+   "end": "2027-01-01",
+   "days": [
+    {
+     "date": "2026-12-31",
+     "names": [
+      "Victor Wembanyama"
+     ],
+     "cost": {
+      "PTS": 31.0,
+      "REB": 13.0,
+      "AST": 3.0,
+      "3PM": 3.0,
+      "STL": 1.0,
+      "BLK": 4.0,
+      "FGM": 12.0,
+      "FTM": 4.0,
+      "DD": 1.0
+     },
+     "text": "Bench cost: about 31 PTS, 13 REB, 3 AST, 3 3PM, 1 STL, 4 BLK",
+     "exact": true
+    }
+   ],
    "unchecked": [],
-   "count": 0,
+   "count": 1,
    "cost": {
-    "PTS": 0.0,
-    "REB": 0.0,
-    "AST": 0.0,
-    "3PM": 0.0,
-    "STL": 0.0,
-    "BLK": 0.0,
-    "FGM": 0.0,
-    "FTM": 0.0,
-    "DD": 0.0
+    "PTS": 31.0,
+    "REB": 13.0,
+    "AST": 3.0,
+    "3PM": 3.0,
+    "STL": 1.0,
+    "BLK": 4.0,
+    "FGM": 12.0,
+    "FTM": 4.0,
+    "DD": 1.0
    },
-   "text": "Lineup misses: none found. Every brief starter who played counted in ESPN.",
+   "text": "Lineup misses: 1 day (Thu 12/31) with brief starters on your bench who played. Cost: about 31 PTS, 13 REB, 3 AST, 3 3PM, 1 STL, 4 BLK.",
    "matchup_period": 11
   },
   "season": {
-   "days": 6,
+   "days": 7,
    "cost": {
-    "PTS": 89.0,
-    "REB": 38.0,
-    "AST": 29.0,
-    "3PM": 5.0,
-    "STL": 10.0,
-    "BLK": 1.0,
-    "FGM": 29.0,
-    "FTM": 26.0,
-    "DD": 2.0
+    "PTS": 120.0,
+    "REB": 51.0,
+    "AST": 32.0,
+    "3PM": 8.0,
+    "STL": 11.0,
+    "BLK": 5.0,
+    "FGM": 41.0,
+    "FTM": 30.0,
+    "DD": 3.0
    },
    "dates": [
     "2026-10-20",
@@ -148,7 +168,8 @@
     "2026-11-02",
     "2026-11-13",
     "2026-12-16",
-    "2026-12-23"
+    "2026-12-23",
+    "2026-12-31"
    ]
   }
  }
