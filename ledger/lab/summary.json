@@ -1,16 +1,16 @@
 {
- "updated_ct": "2027-01-01T05:34-06:00",
+ "updated_ct": "2027-01-02T05:34-06:00",
  "control": "current",
  "active": "fill_all",
  "since": "2026-11-23",
  "rule": "A test is flagged when it has 4+ weeks of evidence (2+ live), wins 0.5+ more categories a week than the previous plan, is 90% likely to be better, not lucky, and also wins 0.5+ more a week than the plan in use.",
  "week": {
   "matchup_period": 11,
-  "days_scored": 4,
+  "days_scored": 5,
   "opponent_team_id": "5",
   "opponent": "Team 5"
  },
- "decided": "2027-01-01",
+ "decided": "2027-01-02",
  "decision_mode": "live",
  "strategies": [
   {
@@ -21,7 +21,7 @@
    "is_control": true,
    "week": {
     "cats_won": 2.0,
-    "days": 4
+    "days": 5
    },
    "season": {
     "weeks": 7,
@@ -32,11 +32,11 @@
     "smooth_edge": 0.0,
     "worst_week": 0.0
    },
-   "adds_per_day": 1.15,
+   "adds_per_day": 1.14,
    "status": "control",
    "today": [
-    "Drop Klay Thompson, then move Darius Garland off IR",
-    "Add Isaiah Joe for Peyton Watson"
+    "Move Darius Garland to IR",
+    "Add Matisse Thybulle"
    ]
   },
   {
@@ -47,7 +47,7 @@
    "is_control": false,
    "week": {
     "cats_won": 8.0,
-    "days": 4
+    "days": 5
    },
    "season": {
     "weeks": 7,
@@ -58,13 +58,14 @@
     "smooth_edge": 2.239,
     "worst_week": -1.0
    },
-   "adds_per_day": 3.5,
+   "adds_per_day": 3.51,
    "status": "proven",
    "today": [
-    "Add Isaiah Joe for Dejounte Murray",
-    "Add Duncan Robinson for Kingston Flemings",
-    "Add Fred VanVleet for Quentin Grimes",
-    "Add Kevin Porter Jr. for Grayson Allen"
+    "Move Darius Garland to IR",
+    "Add Mikel Brown Jr.",
+    "Add Grayson Allen for Fred VanVleet",
+    "Add Collin Gillespie for Duncan Robinson",
+    "Add Dejounte Murray for Kevin Porter Jr."
    ]
   },
   {
@@ -74,8 +75,8 @@
    "effort": "1 to 3 adds a day",
    "is_control": false,
    "week": {
-    "cats_won": 5.5,
-    "days": 4
+    "cats_won": 3.0,
+    "days": 5
    },
    "season": {
     "weeks": 7,
@@ -89,8 +90,10 @@
    "adds_per_day": 2.12,
    "status": "ahead",
    "today": [
-    "Add Tristan da Silva for Jalen Green",
-    "Add Duncan Robinson for Quentin Grimes"
+    "Move Darius Garland to IR",
+    "Add Quentin Grimes",
+    "Add Cameron Johnson for Tristan da Silva",
+    "Add Alex Caruso for Duncan Robinson"
    ]
   },
   {
@@ -100,8 +103,8 @@
    "effort": "About 2 adds a day",
    "is_control": false,
    "week": {
-    "cats_won": 2.0,
-    "days": 4
+    "cats_won": 1.0,
+    "days": 5
    },
    "season": {
     "weeks": 7,
@@ -112,12 +115,12 @@
     "smooth_edge": 0.588,
     "worst_week": -1.0
    },
-   "adds_per_day": 1.69,
+   "adds_per_day": 1.68,
    "status": "trails_active",
    "today": [
-    "Drop Neemias Queta, then move Darius Garland off IR",
-    "Add Duncan Robinson for Quentin Grimes",
-    "Spot B: add Reed Sheppard"
+    "Move Darius Garland to IR",
+    "Add Matisse Thybulle",
+    "Spot B: add Christian Braun"
    ]
   },
   {
@@ -150,8 +153,8 @@
    "effort": "Under 1 add a week",
    "is_control": false,
    "week": {
-    "cats_won": 2.5,
-    "days": 4
+    "cats_won": 2.0,
+    "days": 5
    },
    "season": {
     "weeks": 7,
@@ -162,10 +165,11 @@
     "smooth_edge": -0.121,
     "worst_week": -3.0
    },
-   "adds_per_day": 0.46,
+   "adds_per_day": 0.45,
    "status": "reference",
    "today": [
-    "Drop Quentin Grimes, then move Darius Garland off IR"
+    "Move Darius Garland to IR",
+    "Add Matisse Thybulle"
    ]
   }
  ],
